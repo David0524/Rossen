@@ -53,3 +53,10 @@ The producer doesn't want the open built on the Delaware clip ("I don't know why
 3. **Then one or two promises from the show** (generic people, nothing a clip pays off), and the one-rule promise. Keep it short: about the length it is now or shorter.
 4. **Case 1 now carries Delaware fresh.** Make sure its first lines don't repeat what the new open says, and that the open doesn't pre-tell case 1's moments.
 5. Nothing else changes.
+
+## Director note on draft_v6 (cold open)
+
+The open now starts on the scam, as asked. Two fixes:
+1. **Sequence.** It opens on the end (the real phone, the bill), then backs up to the call, then "THEN COMES A SECOND CALL" lands after the command line, so "then" has nothing to follow. Tell it in order as a grabbing run (the call and the reward, the phone really shows up, the second call, the bill), and put the command after the run, not in the middle of it. The first two lines still have to grab.
+2. **Plural overclaim.** Only one man called the real company to check. Make that promise singular and generic.
+Keep it at or under 80 words.
