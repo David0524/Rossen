@@ -21,3 +21,16 @@ Strong draft: every required company response is on air, RED FLAG said once, the
 11. **Headers run long.** Several are 15–17 words. Tighten to what Jeff can read at a glance.
 
 Everything else stays: the bridges, the responses, the two-step protection list, the close, the JEFF notes, the three open decisions.
+
+## Round 2 (on draft_v2.md)
+
+Big improvement: the tease is short, the tags are gone, the lead-in gathers the whole show, and the return from the break connects. A short tightening pass:
+
+1. **Two runways still hand the clip its own punch.**
+   - Case 5 lists everything the "rep" knew (name, address, card digits, lines, watches), then says "listen to how much he knew," and the clip is that same list. Let the clip deliver the list; the runway only needs that he knew things only AT&T should know, and the question about the bill.
+   - Case 2 walks through the call-back, the app, the delivery and the return before the clip shows exactly those beats. Keep the voicemail promise, who he is, and that he started recording; let the clip carry the rest.
+2. **Case 5's header gives away its payoff.** "…AND THE PHONES GO TO THEM, NOT YOU" is what the clip reveals. Lead the header with what they knew (the watches is the hook), hold where the phones went.
+3. **Case 1's "I'VE WARNED YOU" line breaks the story mid-setup.** It sits between "don't mention it at the store" and the boxes. Put it where it frames the case without interrupting the sequence: the top of the case, or the button after the clip.
+4. **"UNREAL" twice in eight lines in case 4** (the lead-in and the button). Keep one.
+
+Nothing else. After this, the draft goes to the review loop.
