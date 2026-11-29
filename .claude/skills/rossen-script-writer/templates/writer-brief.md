@@ -17,7 +17,9 @@ yourself.
 1. `<repo>/CLAUDE.md`.
 2. The skill: `<skill dir>/SKILL.md`, and every file it marks "every draft",
    plus `references/clip-contract.md`, `running-orders.md` and `docx-format.md`.
-3. Voice. Read these for how Jeff actually talks, not for rules:
+3. Voice. First read `references/examples/voice-2026-team-bibles.md` (the team's
+   own edited bibles across 2026: the register to match), then these for how Jeff
+   actually talks, not for rules:
    `references/producer-kit/rossen-voice.md` (all of it), and the aired livestream
    transcripts in the rossen-pre-bible skill's `references/transcripts/`:
    `Gh1ueu7ovlQ.txt`, `SjaMwcIQXyU.txt` and `<topic match>.txt`. Notice his

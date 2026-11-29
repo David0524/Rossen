@@ -73,8 +73,10 @@ pass. These are written into the document.
   11/04)** — not on a run of statistics.
 - **Open each story on a hook, not a rewrite of its title.** If the header is
   `YOUR PLAN IS "ENDING?"`, the first line is not `-INSURERS ARE ENDING PLANS`.
-- **Short lines.** One thought per line; over 16 words is almost always two
-  lines or a cut. The bible is a reference for Jeff, not a script.
+- **Short lines, with room to breathe.** One thought per line; over 16 words is
+  usually two lines or a cut. But it's a guide, not a wall (producer, 11/29): the
+  team lets lines run on with ellipses the way Jeff talks. The bible is a reference
+  for Jeff, not a script.
 - **Figures ride on something on screen.** Clips, graphics and screenshots can
   carry numbers. With nothing on screen, one number, then move on. Background
   numbers he should know go in a `JEFF PLEASE NOTE` comment
@@ -125,19 +127,22 @@ pass. These are written into the document.
   **The close is the exception (Ryan, 10/9): write it**, three short beats
   before `-END OF SHOW` (share it with someone it protects, the next video, see
   you next time). See "Seed the chat and write the close" in SKILL.md.
-- **First person: one or two lines per document, hard cap.** Lived, not
-  editorial — `I HATE SCAMMERS, BUT I LOVE IT WHEN THEY GET BUSTED`. **Exempt:**
-  Jeff's own reporting history, which the producer *adds* when it exists
+- **First person: Jeff's point of view throughout (producer, 11/29; replaces the
+  old one-or-two-line cap).** Reactions, opinions and a personal stake at each
+  turn — `I HATE SCAMMERS, BUT I LOVE IT WHEN THEY GET BUSTED`, `THIS ONE MAKES ME
+  ANGRY` — see "Jeff's point of view" in SKILL.md. Never invent his life, accounts,
+  habits or past reports. Jeff's own reporting history is added by the producer
+  when it exists
   (10/28: `-I'VE BEEN WARNING YOU ABOUT ONLINE CARD DECLINE SCAMS, BUT THEY STILL
   HAPPEN IN BRICK AND MORTAR STORES.` / `I REPORTED ON A SIMILAR ONLINE VERSION
   OF THIS SCAM LAST YEAR`), the stock sponsor bridge, and `I PROMISED YOU`
   payoffs. Only write a reporting-history line when the outline or research
   shows the earlier coverage.
-- **Reaction lines are optional by design.** `I LOVE IT WHEN SOMEBODY STEPS IN`
-  can stay, but Jeff trims them — his reactions are his own riffs (Ryan, Oct 8,
-  2026). So a reaction line never carries a fact, a figure or a transition the
-  next line depends on; if he skips it, nothing is lost. Spend the line budget on
-  specifics and red flags instead.
+- **Reaction lines never carry the load.** `I LOVE IT WHEN SOMEBODY STEPS IN`
+  stays; Jeff may riff past it (Ryan, Oct 8, 2026). So a reaction line never
+  carries a fact, a figure or a transition the next line depends on; if he skips
+  it, nothing is lost. But write them: the producer's 11/29 note is that a bible
+  without them doesn't sound like Jeff.
 - **Never invent a fact about Jeff's life.** His habits, accounts, family,
   possessions, what he has tried — none of it goes in unless the user supplied it
   or a producer confirmed it. Otherwise write it as an open decision:
@@ -166,7 +171,8 @@ illustrates; inconsistent guest credentials; old footage sitting under a
   COUPLE OF YEARS AGO`, `ON STORES LIKE THESE` all came out. Attribution (`SHE
   SAYS`) carries the legal weight; the rest goes in a JEFF note.
 - **Name the scam in plain words** once: `-IT'S A CLASSIC PHISHING SCAM`.
-- **Reaction beats are welcome, one or two a story:** `UNREAL!`, `HAH! OKAY`.
+- **Reaction beats are welcome at every turn:** `UNREAL!`, `HAH! OKAY`, `THIS IS
+  INFURIATING!!`.
   They never carry a fact (see "Reaction lines are optional by design").
 - **`RED FLAG` about once a story.** Other takeaways are plain rules: `-WHEN YOUR
   BANK FLAGS A CHARGE AS FRAUD… BELIEVE YOUR BANK. NOT THE CLERK.`

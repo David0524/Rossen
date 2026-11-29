@@ -40,7 +40,7 @@ T = {
     "excl_rate": (0.08, 0.20),           # aired documents 0.114-0.150
     "runway_min": 6,                     # 6-10 dash lines above a marker
     "runway_exceptions": 1,              # aired lead story has one short runway
-    "first_person": (1, 3),
+    "first_person": (1, 40),             # producer 11/29: Jeff's POV throughout; warn only on a runaway count
     "open_decisions": (2, 3),
     # Wednesday bands are per story and scale with --stories. Derived from the
     # four-story per-block rows in measurements.md; provisional until aired

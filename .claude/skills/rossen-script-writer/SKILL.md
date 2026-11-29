@@ -14,6 +14,7 @@ description: Write or revise a Bible Script for the Jeff Rossen show (Rossen Rep
 | `templates/writer-brief.md` | Briefing the writer subagent. |
 | `references/line-rules.md` | **Every draft and every voice pass.** The team's line-level rules: open, clip in/out, tips, hedging, first person. |
 | `references/jeff-notes.md` | **Every draft.** What goes in a JEFF PLEASE NOTE comment instead of the copy. |
+| `references/examples/voice-2026-team-bibles.md` | **Every draft, before writing a line.** The team's own edited bibles across 2026 (5/6, 6/17, hand-written 7/1–7/22, Kyle's 11/25 V2, TJ's 12/2 edits): the register to match. Read with "Jeff's point of view" below. |
 | `references/producer-kit/rossen-voice.md` | **Every draft, all of it, before writing a line**, with three aired livestream transcripts (`writing-team.md`, step 2). Jeff's voice from five livestreams and the 12-point checklist. |
 | `references/clip-contract.md` | Placing clip beats; any marker error from the checker. DRAFT/FINAL markers, BROLL, orientation, lead-ins. |
 | `running-orders.md` | Laying out a document. Skeletons for every show shape and the Friday walkthrough. |
@@ -176,8 +177,11 @@ David's notes (Oct 2026): condense the longer lines. Jeff glances at the
 prompter mid-sentence; a long line makes him read instead of talk.
 
 - **One short thought per line.** If a line needs a comma and an `AND`, it is
-  two lines — or one line and a cut. The checker warns on any spoken line over
-  16 words.
+  usually two lines — or one line and a cut. The checker warns on any spoken line
+  over 16 words; treat that as a guide, not a wall (producer, 11/29). The team's
+  bibles let lines run on with ellipses, the way Jeff talks (`THEY LOAD YOUR STUFF
+  ON THE TRUCK… AND HOLD IT HOSTAGE… UNTIL YOU PAY THOUSANDS MORE!`). Punchy
+  fragments are for punches; a bible made only of fragments reads telegraphic.
 - **Data only where something is on screen.** A figure lands when a clip, a
   graphic or a screenshot carries it. With nothing on screen, give the one
   number that matters and stop; a run of stats read cold is wordy and hard to
@@ -401,9 +405,12 @@ Identify people by who they are (age, situation), which still satisfies the
 people rule. **The
 accused keep their full names**, with the police department and the charge.
 
-**Locate by state, not by town.** `IN FLORIDA…` / `AND IN ARIZONA…` / `BUT IN
-WASHINGTON STATE…` as the victim headers, so the geography does the escalating.
-Cities, the victim's home state of origin and street-level detail come out.
+**No places on people (producer, 11/29; replaces "locate by state").** `THIS MAN`,
+`THIS WOMAN`, `THIS MOM`, `THIS SCHOOL BUS DRIVER`: no state, province or country
+attached to a person (`THIS MAN IN GEORGIA` → `THIS MAN`). Towns, states and
+countries go in the JEFF notes and the source log. A place stays in spoken copy only
+when it is the story itself (a state's law, a police department's arrest, a scale
+figure tied to an agency), never as a victim's address.
 
 **Cut what Jeff won't say.** The producer cut product model names (`GENESIS
 Z`, `SAPPHIRE X`), timelines with dates (`MARCH 2024… APRIL 17TH…` became
@@ -433,8 +440,13 @@ loses the hedge (`SHE SAYS THE CHARGES WERE DROPPED` became `THE CHARGES WERE
 LATER DROPPED BUT STILL…`), and a quote the family gave on camera does not need
 `HER FAMILY SAYS`. A trailing `BUT STILL…` hands Jeff the riff.
 
-**Lead-ins are short:** `LISTEN TO THIS.` / `LOOK AT THIS.` / `WATCH WHAT
-HAPPENED.` The question above carries the setup.
+**Lead-ins are short, and they carry feeling.** `WATCH THIS. THIS IS CRAZY.` /
+`LISTEN TO THIS. THIS IS HEARTBREAKING.` / `CHECK THIS OUT. THIS IS CREEPY.` / `WATCH
+THIS. THIS IS SICK.` The question above carries the setup; the tag tells the
+viewer how to feel about what's coming. Vary it to fit each clip and don't hang the
+same tag on every one (the checker errors on any lead-in phrase used more than
+twice), but don't strip them: on the 12/16 draft a director note removed every
+tag as a formula, and the producer said the bible had lost something (11/29).
 
 **The tease and the "next" lines hide the payoff.**
 - `HIS CAREGIVER ANSWERS: YOUR DAD DIED` became `HIS CAREGIVER ANSWERS… WITH
@@ -486,7 +498,7 @@ changed:
   IN BRICK AND MORTAR STORES.`), and propose his video as that beat's clip ahead
   of any third-party explainer: `(((ROLL JEFF VIDEO - DEC 15, 2025 SHORT)))`
   (see `references/clip-contract.md`). His reporting history doesn't count
-  against the first-person cap. Never bury it in a JEFF note as "say so if you
+  against anything (it is always welcome). Never bury it in a JEFF note as "say so if you
   like."
 - **Give one safety line in the intro, not the answer.** The draft held it
   back for the "one move" payoff; the team put it in the intro (`-BEFORE YOU
@@ -520,7 +532,8 @@ changed:
   takeaways as rules. The checker warns past one per story.
 - **Name the scam in plain words, and let Jeff react.** Added: `-IT'S A CLASSIC
   PHISHING SCAM`, which also sets up the guest. Added: `UNREAL!` and `HAH! OKAY`.
-  One or two reaction beats per story; they never carry a fact.
+  Reaction beats are welcome at every turn now (see "Jeff's point of view");
+  they never carry a fact.
 - **Viewer segments close with thanks and the tip line.** First name, when they
   sent it, then `-THANK YOU [NAME] FOR SHARING YOUR STORY. VIEWERS CAN SHARE TIPS
   WITH US AT INFO@ROSSENMEDIA.COM`. If the name isn't in yet, write `XXX` in the
@@ -626,14 +639,18 @@ regardless:
   outcome a clip reveals, no "the letter is real, the call isn't" payoff. If a
   viewer could skip the show after the tease, it gave too much away. The
   checker warns when a tease line repeats a body red flag or protection step.
-- **The super tease's first lines match the packaging.** The top of the tease
-  runs over the opening video package, so its first two or three lines describe
-  what that video shows — the moment, the person, the object on screen — not a
-  general statement about the topic. They are the hardest-hitting lines in the
-  show (Jeff, 11/11: grab people), and a person in them is someone the viewer
-  is `GOING TO SEE`, not `THIS FAMILY`. Build them from the A story's lead clip
-  (the outline names it); if the package isn't known, say so in the reply and
-  write them from the lead clip.
+- **The super tease's first two lines grab (Jeff, 11/11).** They are the
+  hardest-hitting lines in the show. **Default (producer, 11/29): Jeff straight to
+  camera on the scam itself** — the most unsettling thing about it and what it
+  means for you (`YOUR PHONE COMPANY CALLS WITH A "REWARD"… IT'S A TRAP!! / THE
+  PHONE THAT SHOWS UP AT YOUR DOOR IS REAL… AND YOU GET THE BILL!!`). Write the
+  open over a clip (describing what the package shows) only when the outline or
+  the producer names an open package and that clip shows something startling; on
+  12/16 the producer rejected an open built on the lead case's clip ("I don't know
+  why you keep leaning on it"). Either way a person in the tease is someone the
+  viewer is `GOING TO SEE`, not `THIS FAMILY`. Then a quick run of the cases, one
+  line each, the viewer's objection turned around (`AND BEFORE YOU'RE LIKE, "I'D
+  JUST SAY NO"… YOU'RE GOING TO MEET A MAN WHO DID.`), and the payoff promise.
 - **Frame the scam as broadly as its cases are.** Every noun in a story's header
   and tease lines has to be true of every case in it. When the cases come in
   different ways — one through a free sample, one through a cheap facial — name
@@ -890,8 +907,45 @@ Full rules in `references/line-rules.md`; corpus tables in `measurements.md`.
 - **Tone: not PG, not bleak.** Grim material, deaths included, is allowed when it
   is genuinely the story — but don't build unbroken dread. He swears
   occasionally; don't sanitize his voice and don't manufacture profanity.
-- On air, soften the most violent verbs; don't locate victims below the state
-  level unless the place is the story.
+- On air, soften the most violent verbs. No place names on people (see "No
+  places on people").
+
+### Jeff's point of view (producer, 11/29/2026)
+
+The 12/16 bible came out accurate and well built, and the producer said it didn't
+sound like our bibles: "something is missing." Set beside the team's own edited
+bibles from across 2026 (`references/examples/voice-2026-team-bibles.md`), what was
+missing was Jeff. The rules that kept drafts careful (a first-person cap, short
+lines, cutting tags, three-line company responses) had sanded him out. Write these
+in every bible; they replace the old first-person cap.
+
+- **Jeff takes a side, all the way through.** Anger at the crooks, delight when
+  they're caught, a personal stake, a "you and me" moment: `I HATE SCAMMERS, BUT I
+  LOVE IT WHEN THEY GET BUSTED`, `I LOVE SHOPPING AT COSTCO. SO THIS ONE MAKES ME
+  ANGRY.`, `THIS SCAM IS GENIUS… AND EVIL`, `PEOPLE LIKE YOU AND ME HAVE HAD ENOUGH.`
+  A reaction at each turn, specific to that case. Never invent his life, his
+  accounts, his habits or a past report he didn't do.
+- **Say the genius of the scam out loud, once, early.** The team explains the
+  psychology: `THIS IS THE GENIUS OF THE SCAM… ZELLE REALLY DOES HAVE TRANSFER
+  LIMITS… IT'S PSYCHOLOGY. THEY'VE TOLD YOU SOMETHING TRUE… SO YOU ASSUME THE NEXT
+  THING THEY TELL YOU IS TRUE, TOO!` Find the true thing the scam leans on (the
+  phone is real; the email really comes from PayPal) and name it.
+- **One "here's how it works" run.** Early, second person, step by step (`YOU GET
+  A QUOTE, PAY THE FEE… THEN ON MOVING DAY…`). Then the cases show each twist.
+- **Lead-ins carry a tag** (see "Lead-ins are short, and they carry feeling").
+- **Re-entry lines react, then say what it means.** The bold first line after a
+  clip is a gut reaction plus the meaning: `THEY BLOCKED THEM IN!! THAT'S NOT ONE
+  THIEF. THAT'S A CREW!!` / `30 MINUTES!! THAT'S HOW FAST YOUR MONEY CAN BE GONE!!`
+  Not a restated number alone.
+- **Company responses in one line.** `THEY'RE CHARGED… NOT CONVICTED.` / `COMCAST
+  CREDITED THE MONEY BACK… AND SAYS IT ADDRESSED THE EMPLOYEE.` Every required
+  response still airs; it just doesn't take three lines.
+- **A scale line.** `THIS ISN'T ONE COUPLE. IN LOS ANGELES, POLICE COUNTED MORE
+  THAN 140 VICTIMS!!` / `IT'S EXPLODING… IT'S HAPPENING EVERYWHERE!!`, built on a
+  sourced figure, scoped to what the figure covers.
+- **Headers short and hot, ending on `!!` where it fits:** `SAY NO TO THESE
+  CREWS… AND THEY CAN TURN ON YOU!!`, `HERE'S WHERE IT REALLY GETS DANGEROUS!`
+  Still no spoilers.
 
 ## Leave the document open
 
@@ -1028,9 +1082,11 @@ script can't see:
 - No unbooked expert named in black copy; guest names match between copy and
   cues.
 - Every aphorism candidate the checker named has had the paraphrase test.
-- First person: one or two lines, nothing invented about Jeff's life. Jeff's own
-  reporting history (`I'VE BEEN WARNING YOU…`, `I REPORTED ON…`) and the stock
-  sponsor bridge don't count against it.
+- Jeff's point of view at every turn ("Jeff's point of view"): reactions,
+  opinions, a personal stake, nothing invented about his life, his accounts or his
+  habits. The genius of the scam named once, a "here's how it works" run, re-entry
+  lines that react and then say what it means, one-line company responses, a scale
+  line. Read against `references/examples/voice-2026-team-bibles.md`.
 - Two or three open decisions left for the team.
 - Lines are short; no stat runs with nothing on screen; every story opens on a
   hook, not its title.

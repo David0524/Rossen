@@ -40,3 +40,11 @@ Hard stop after round 2. **Still blocking: none.**
 - sources.md lists clip 7's captions as uploaded; they're auto-captions.
 - Unchecked: the 9/25 livestream framing (confirmed by the director against its transcript) and the 12/16 OmniWatch spot (producer to confirm).
 - 13 JEFF notes; $5,128 repeats between tease and body (fine); no clip watched by anyone in the pipeline.
+
+## Voice pass (draft_v8.md, producer note 11/29) — review round on the changed lines
+
+No BLOCKERs. Checked: the two new scale lines (FTC $3.5B / most reported fraud, scoped to imposter scams generally; Canadian Anti-Fraud Centre $17M in six months), every new reaction and re-entry line against its transcript, and every company response compressed to one line.
+- WARNING (fixed in the source log, not the copy): S1's row now carries the FTC release URL.
+- NOTE: "$17 million" is presumably Canadian dollars; Jeff may say "Canadian."
+- NOTE: the tease no longer describes clip 1's package (producer's choice).
+- From the earlier list, still for the producer: Comcast "who missed the signs" drops the reporter's "apparently" (attributed with "says").

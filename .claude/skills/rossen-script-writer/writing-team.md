@@ -121,6 +121,13 @@ without touching the previous one.
    button. Tease about 180 words at most. Don't cut to hit a word band; cut what
    is said twice.
 10. **Lines lifted from the brief or the packet.** Rewrite them.
+11. **Voice (producer, 11/29).** Read the draft beside
+    `references/examples/voice-2026-team-bibles.md`. Does Jeff take a side at each
+    turn? Is the genius of the scam named, is there a "here's how it works" run, do
+    the re-entry lines react and then say what it means, are company responses one
+    line, is there a scale line? Don't send notes that strip reaction tags or
+    flatten lines into fragments: on 12/16 that is exactly what made the producer
+    say "something is missing."
 
 Stop after the third round even if small things remain, and list what's left for
 the producer. Usually round 1 carries most of the notes, round 2 is a tightening
