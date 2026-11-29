@@ -1,0 +1,23 @@
+# Director notes: F2 Wed 12/16
+
+## Round 1 (on draft_v1.md)
+
+Strong draft: every required company response is on air, RED FLAG said once, the one-rule promise pays off by name, the bridges name the next twist, and the lead-in grows out of the story. Notes, most important first.
+
+1. **Tease: shorter, and stop repeating.** The producer wants us into the story fast. Cut it to roughly 60–80 words. "YOU'LL MEET" opens two lines; "AND IT GETS SCARIER WITH EVERY CASE" is a label, not a reason to stay. Keep the FaceTime picture and the 50 years up top, keep one stake, one or two named moments, and the one-rule promise.
+2. **The body's first lines repeat the tease.** Tease line 3 and body line 1 are the same command ("if your phone company calls with a deal…"). Open case 1 on the person and the moment instead; the command can live in one place.
+3. **The tag after every lead-in is a formula.** "THIS IS CRAZY / INSANE (x3) / NUTS / UNREAL (x2) / WILD / SICK" lands after nearly every runway. It stops meaning anything by the third, and "SICK" is off-tone. Let the question carry the lead-in and end on a plain LISTEN / WATCH; keep a reaction for one or two places where it's earned.
+4. **Runways that tell the clip before it plays.** Case 6 (lines 212–218) walks through almost everything the clip says (minutes, knew the phone, "wrong phone," he called Comcast), so the clip is a rerun. Case 8 does the same with its first segment, and case 3's "THE PHONE SHOWS UP THE NEXT DAY" is the clip's own line. Set up the person and the question; let the clip deliver the mechanics.
+5. **Case 5 gives away its payoff in the runway.** "AND SHE NEVER GOT A PHONE" is what the clip reveals. Hold it; ask what the bill showed.
+6. **Case 1's question the clip can't answer.** "WHAT DOES A STRANGER WANT WITH THE BACK OF THEM?" promises a reveal; the clip only says he was told it was to activate them. Ask a question the clip actually answers (what happened after he showed them).
+7. **Small source drift.**
+   - Case 4: "A CALL CENTER ON THEIR END" states as fact what she says it sounded like. Attribute it to her.
+   - Case 5: "SO SHE TRUSTS HIM" is a feeling the clip doesn't state. Drop or replace with what the clip says (she was surprised by what he knew).
+   - Lead-in: "SECURITY EXPERTS SAY CROOKS HAVE A TON OF DATA ON YOU" generalizes one CEO's line about the people they scam; keep it to the people they target, and don't stack it on the BBB line saying the same thing (one attribution is enough).
+   - Case 5: "AT&T HAS FIXED HER BILL" → past tense; it's a settled outcome.
+8. **The lead-in: reach back across the whole show.** It currently recaps only case 6 (name, address, the phone he ordered). The strongest version gathers what the crooks knew across the cases the viewer just watched (the card digits, the watches, the account, the order), then asks how. Keep it short, keep the one sponsor disclosure, keep it feeling like Jeff's next thought, not a pivot. No "coming up".
+9. **Coming back from the break.** Case 7 jumps straight to "NOW IT'S SPREADING." The return should feel connected to where we left: the viewer just heard their information is out there. Tie case 7's escalation to that (now they want more than data: your ID), and let "even into Canada" be a line inside, not the header.
+10. **Case 7 header is a label.** "…AND THE SCAM IS SPREADING TO CANADA" files the case by geography. The climb here is your identity and a loan in your name. Newspaper formula: subject + verdict verb + what it means for you; don't reveal the loan outcome, set it up.
+11. **Headers run long.** Several are 15–17 words. Tighten to what Jeff can read at a glance.
+
+Everything else stays: the bridges, the responses, the two-step protection list, the close, the JEFF notes, the three open decisions.
