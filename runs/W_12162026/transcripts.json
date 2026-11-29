@@ -17868,5 +17868,7520 @@
 "text": "one."
 }
 ]
+},
+"AVesqTHP280": {
+"source": "auto",
+"cues": [
+{
+"start": 0.08,
+"end": 4.88,
+"text": "On January 11th, 2024, officers"
+},
+{
+"start": 2.96,
+"end": 6.72,
+"text": "responded to a Verizon Wireless for what"
+},
+{
+"start": 4.88,
+"end": 8.08,
+"text": "was suspected to be a fraudulent"
+},
+{
+"start": 6.72,
+"end": 10.0,
+"text": "purchase."
+},
+{
+"start": 8.08,
+"end": 11.44,
+"text": ">> Okay. So, okay."
+},
+{
+"start": 10.0,
+"end": 11.84,
+"text": ">> Hi. How are you, ma'am?"
+},
+{
+"start": 11.44,
+"end": 13.519,
+"text": ">> Hello."
+},
+{
+"start": 11.84,
+"end": 14.96,
+"text": ">> Hey, I'm Officer F with BPD. I've got a"
+},
+{
+"start": 13.519,
+"end": 16.32,
+"text": "body cam on. We got called out here for"
+},
+{
+"start": 14.96,
+"end": 17.6,
+"text": "like a problem with your account or"
+},
+{
+"start": 16.32,
+"end": 18.56,
+"text": "something like that. Are are you Is it"
+},
+{
+"start": 17.6,
+"end": 19.68,
+"text": "your account that you're trying to open"
+},
+{
+"start": 18.56,
+"end": 20.32,
+"text": "up a phone under? Are you trying to open"
+},
+{
+"start": 19.68,
+"end": 22.0,
+"text": "up on something?"
+},
+{
+"start": 20.32,
+"end": 22.4,
+"text": ">> No, I already have an account."
+},
+{
+"start": 22.0,
+"end": 24.64,
+"text": ">> Okay."
+},
+{
+"start": 22.4,
+"end": 26.96,
+"text": ">> But why am I getting called on? So, it"
+},
+{
+"start": 24.64,
+"end": 28.4,
+"text": "it's something to do with the the phone"
+},
+{
+"start": 26.96,
+"end": 29.359,
+"text": "being under somebody else's account that"
+},
+{
+"start": 28.4,
+"end": 30.64,
+"text": "you're opening up and it's like a"
+},
+{
+"start": 29.359,
+"end": 31.279,
+"text": "20-year-old account. Do you have your ID"
+},
+{
+"start": 30.64,
+"end": 33.04,
+"text": "on you?"
+},
+{
+"start": 31.279,
+"end": 36.0,
+"text": ">> No. What are they talking about?"
+},
+{
+"start": 33.04,
+"end": 36.559,
+"text": ">> So, who whose whose name is the account"
+},
+{
+"start": 36.0,
+"end": 36.96,
+"text": "under?"
+},
+{
+"start": 36.559,
+"end": 37.76,
+"text": ">> Mine."
+},
+{
+"start": 36.96,
+"end": 39.36,
+"text": ">> It's under your name."
+},
+{
+"start": 37.76,
+"end": 40.8,
+"text": ">> Yes. And this is my phone that the call"
+},
+{
+"start": 39.36,
+"end": 42.239,
+"text": "got sent to. I'm not"
+},
+{
+"start": 40.8,
+"end": 43.84,
+"text": ">> They just activated him. She said, \"Put"
+},
+{
+"start": 42.239,
+"end": 44.8,
+"text": "him on speaker.\" He put on speaker. I"
+},
+{
+"start": 43.84,
+"end": 45.92,
+"text": "told them I'll come back tomorrow cuz"
+},
+{
+"start": 44.8,
+"end": 46.64,
+"text": "they're going to close."
+},
+{
+"start": 45.92,
+"end": 48.079,
+"text": ">> Okay."
+},
+{
+"start": 46.64,
+"end": 50.0,
+"text": ">> That's my only problem. This is my"
+},
+{
+"start": 48.079,
+"end": 51.76,
+"text": "phone. I didn't call in or anything."
+},
+{
+"start": 50.0,
+"end": 53.28,
+"text": "They said allow. I clicked allow. I've"
+},
+{
+"start": 51.76,
+"end": 54.399,
+"text": "been had the service for a long time."
+},
+{
+"start": 53.28,
+"end": 54.8,
+"text": ">> Okay. the same phone number and"
+},
+{
+"start": 54.399,
+"end": 55.199,
+"text": "everything."
+},
+{
+"start": 54.8,
+"end": 56.879,
+"text": ">> Yes."
+},
+{
+"start": 55.199,
+"end": 57.44,
+"text": ">> Okay. How long have you had Verizon as"
+},
+{
+"start": 56.879,
+"end": 58.239,
+"text": "your carrier?"
+},
+{
+"start": 57.44,
+"end": 60.0,
+"text": ">> Like two years."
+},
+{
+"start": 58.239,
+"end": 60.16,
+"text": ">> Two years. Okay. Do you have your ID on"
+},
+{
+"start": 60.0,
+"end": 61.84,
+"text": "you?"
+},
+{
+"start": 60.16,
+"end": 62.879,
+"text": ">> Yes, it's in Let me get it out the car."
+},
+{
+"start": 61.84,
+"end": 63.84,
+"text": ">> Or you're good. You don't have to go out"
+},
+{
+"start": 62.879,
+"end": 65.68,
+"text": "there. I'll just take your name date of"
+},
+{
+"start": 63.84,
+"end": 67.439,
+"text": "birth."
+},
+{
+"start": 65.68,
+"end": 68.08,
+"text": ">> Who's uh in the car?"
+},
+{
+"start": 67.439,
+"end": 70.24,
+"text": ">> My friend."
+},
+{
+"start": 68.08,
+"end": 71.439,
+"text": ">> Your friend. Okay. So, the account is"
+},
+{
+"start": 70.24,
+"end": 73.28,
+"text": "all under your name and everything like"
+},
+{
+"start": 71.439,
+"end": 75.2,
+"text": "that. Okay. What's your last name?"
+},
+{
+"start": 73.28,
+"end": 78.32,
+"text": ">> 104. What's his name?"
+},
+{
+"start": 75.2,
+"end": 79.52,
+"text": ">> Um I don't know. He's my I just met him."
+},
+{
+"start": 78.32,
+"end": 82.52,
+"text": "He's an old friend."
+},
+{
+"start": 79.52,
+"end": 82.52,
+"text": ">> Okay."
+},
+{
+"start": 84.08,
+"end": 86.72,
+"text": "Look, I just came in town for New"
+},
+{
+"start": 85.52,
+"end": 88.799,
+"text": "Year's. I've been here since New Year's."
+},
+{
+"start": 86.72,
+"end": 90.4,
+"text": "I'm going to go home. I'm just had to"
+},
+{
+"start": 88.799,
+"end": 92.479,
+"text": "get I was getting my friend."
+},
+{
+"start": 90.4,
+"end": 93.439,
+"text": ">> Okay. Where's your ID out of there?"
+},
+{
+"start": 92.479,
+"end": 94.079,
+"text": ">> In the car."
+},
+{
+"start": 93.439,
+"end": 97.28,
+"text": ">> Where at?"
+},
+{
+"start": 94.079,
+"end": 98.159,
+"text": ">> Um, probably that cup holder. Cup"
+},
+{
+"start": 97.28,
+"end": 101.68,
+"text": "holder."
+},
+{
+"start": 98.159,
+"end": 103.52,
+"text": ">> She has to check the cup holder."
+},
+{
+"start": 101.68,
+"end": 104.64,
+"text": ">> Oh my god, my stomach."
+},
+{
+"start": 103.52,
+"end": 108.24,
+"text": ">> You have a picture of your ID?"
+},
+{
+"start": 104.64,
+"end": 109.52,
+"text": ">> No. Oh, let me look."
+},
+{
+"start": 108.24,
+"end": 111.439,
+"text": ">> Do you have anything on your account"
+},
+{
+"start": 109.52,
+"end": 114.079,
+"text": "that helps? cuz I'm not getting anything"
+},
+{
+"start": 111.439,
+"end": 115.04,
+"text": "back for that name. Okay."
+},
+{
+"start": 114.079,
+"end": 116.24,
+"text": ">> I'm going be honest with you. You don't"
+},
+{
+"start": 115.04,
+"end": 120.159,
+"text": "look like you were born in 89."
+},
+{
+"start": 116.24,
+"end": 124.159,
+"text": ">> I mean, I'm happy everybody say, but"
+},
+{
+"start": 120.159,
+"end": 126.24,
+"text": ">> Oh, I don't understand. Okay."
+},
+{
+"start": 124.159,
+"end": 129.2,
+"text": ">> Didn't you Did you give them ID?"
+},
+{
+"start": 126.24,
+"end": 130.399,
+"text": ">> No, I gave him my phone number and he"
+},
+{
+"start": 129.2,
+"end": 131.599,
+"text": "sent the code to my phone. I literally"
+},
+{
+"start": 130.399,
+"end": 133.44,
+"text": "didn't even make it far. Okay."
+},
+{
+"start": 131.599,
+"end": 135.04,
+"text": ">> I just made it to"
+},
+{
+"start": 133.44,
+"end": 136.48,
+"text": ">> right now and then I got on the phone"
+},
+{
+"start": 135.04,
+"end": 138.4,
+"text": "with the credit line. She has a hold on"
+},
+{
+"start": 136.48,
+"end": 140.64,
+"text": "my account. So, she sent the code to my"
+},
+{
+"start": 138.4,
+"end": 142.4,
+"text": "phone. She sent the code. I allowed it"
+},
+{
+"start": 140.64,
+"end": 144.0,
+"text": "then that was it."
+},
+{
+"start": 142.4,
+"end": 145.12,
+"text": ">> Okay. You keep looking for like"
+},
+{
+"start": 144.0,
+"end": 146.08,
+"text": "something with your name on it."
+},
+{
+"start": 145.12,
+"end": 147.599,
+"text": ">> Mhm."
+},
+{
+"start": 146.08,
+"end": 148.239,
+"text": ">> And then is that an old phone that you"
+},
+{
+"start": 147.599,
+"end": 149.76,
+"text": "have there?"
+},
+{
+"start": 148.239,
+"end": 150.56,
+"text": ">> Um this is like my hairline and it's"
+},
+{
+"start": 149.76,
+"end": 151.92,
+"text": "like my regular phone."
+},
+{
+"start": 150.56,
+"end": 153.76,
+"text": ">> Okay. Do you have like anything on"
+},
+{
+"start": 151.92,
+"end": 154.959,
+"text": "either one of those?"
+},
+{
+"start": 153.76,
+"end": 155.519,
+"text": ">> And you're being truthful about your"
+},
+{
+"start": 154.959,
+"end": 156.0,
+"text": "name?"
+},
+{
+"start": 155.519,
+"end": 159.44,
+"text": ">> Yes."
+},
+{
+"start": 156.0,
+"end": 160.64,
+"text": ">> Okay. What's your social?"
+},
+{
+"start": 159.44,
+"end": 161.28,
+"text": ">> What's up with my social?"
+},
+{
+"start": 160.64,
+"end": 161.599,
+"text": ">> Yeah."
+},
+{
+"start": 161.28,
+"end": 162.8,
+"text": ">> Okay."
+},
+{
+"start": 161.599,
+"end": 163.76,
+"text": ">> Cuz I'm not getting a return on your"
+},
+{
+"start": 162.8,
+"end": 166.48,
+"text": "name."
+},
+{
+"start": 163.76,
+"end": 167.599,
+"text": ">> Um so I need my social."
+},
+{
+"start": 166.48,
+"end": 168.879,
+"text": ">> Yeah. I'm not going to do anything with"
+},
+{
+"start": 167.599,
+"end": 170.64,
+"text": "it, but I'm going to try to confirm your"
+},
+{
+"start": 168.879,
+"end": 171.76,
+"text": "identity."
+},
+{
+"start": 170.64,
+"end": 173.44,
+"text": ">> How long have you lived at?"
+},
+{
+"start": 171.76,
+"end": 174.319,
+"text": ">> Um,"
+},
+{
+"start": 173.44,
+"end": 174.8,
+"text": "like two years."
+},
+{
+"start": 174.319,
+"end": 175.2,
+"text": ">> Two years."
+},
+{
+"start": 174.8,
+"end": 175.68,
+"text": ">> Mhm."
+},
+{
+"start": 175.2,
+"end": 177.2,
+"text": ">> Okay."
+},
+{
+"start": 175.68,
+"end": 178.16,
+"text": ">> Does anybody live there with you?"
+},
+{
+"start": 177.2,
+"end": 179.44,
+"text": ">> I live with someone."
+},
+{
+"start": 178.16,
+"end": 183.44,
+"text": ">> Who Who do you live with?"
+},
+{
+"start": 179.44,
+"end": 184.8,
+"text": ">> Um, my sister's sister. So,"
+},
+{
+"start": 183.44,
+"end": 188.56,
+"text": ">> what's her name?"
+},
+{
+"start": 184.8,
+"end": 191.599,
+"text": ">> Um, my last name"
+},
+{
+"start": 188.56,
+"end": 192.08,
+"text": ">> without looking at your phone."
+},
+{
+"start": 191.599,
+"end": 193.12,
+"text": ">> Um,"
+},
+{
+"start": 192.08,
+"end": 193.92,
+"text": ">> you want to know the person's last name"
+},
+{
+"start": 193.12,
+"end": 195.519,
+"text": "you live with?"
+},
+{
+"start": 193.92,
+"end": 196.56,
+"text": ">> This is my sister. Sister. So, you want"
+},
+{
+"start": 195.519,
+"end": 198.72,
+"text": "my sister name? about my"
+},
+{
+"start": 196.56,
+"end": 202.44,
+"text": ">> What's your sister's name?"
+},
+{
+"start": 202.959,
+"end": 205.519,
+"text": ">> I just told you my sister name."
+},
+{
+"start": 204.319,
+"end": 206.56,
+"text": ">> You don't have anything in your in your"
+},
+{
+"start": 205.519,
+"end": 207.84,
+"text": "purse with your ID on it?"
+},
+{
+"start": 206.56,
+"end": 208.64,
+"text": ">> No. My mama was just going to send me"
+},
+{
+"start": 207.84,
+"end": 209.599,
+"text": "nothing something now."
+},
+{
+"start": 208.64,
+"end": 210.4,
+"text": ">> Do you have like a credit card or a"
+},
+{
+"start": 209.599,
+"end": 211.44,
+"text": "debit card?"
+},
+{
+"start": 210.4,
+"end": 212.64,
+"text": ">> No."
+},
+{
+"start": 211.44,
+"end": 212.879,
+"text": ">> You don't have any credit card or debit"
+},
+{
+"start": 212.64,
+"end": 214.48,
+"text": "card?"
+},
+{
+"start": 212.879,
+"end": 216.159,
+"text": ">> No, I left my actually I left my Cuz"
+},
+{
+"start": 214.48,
+"end": 217.84,
+"text": "this purse is so small. I have like a"
+},
+{
+"start": 216.159,
+"end": 219.04,
+"text": "little w the wallet is kind of big and"
+},
+{
+"start": 217.84,
+"end": 220.239,
+"text": "it's crazy. I literally left my wallet"
+},
+{
+"start": 219.04,
+"end": 221.2,
+"text": "at home. I'm like, damn, I don't get my"
+},
+{
+"start": 220.239,
+"end": 223.2,
+"text": "wallet on it."
+},
+{
+"start": 221.2,
+"end": 224.64,
+"text": ">> So, how did you open the phone line?"
+},
+{
+"start": 223.2,
+"end": 226.0,
+"text": ">> Cuz I already had service. code. They"
+},
+{
+"start": 224.64,
+"end": 227.76,
+"text": "sent the code to my phone. That's what"
+},
+{
+"start": 226.0,
+"end": 229.2,
+"text": "I'm saying. This is this was my issue."
+},
+{
+"start": 227.76,
+"end": 231.12,
+"text": "Like literally, when he sent the code,"
+},
+{
+"start": 229.2,
+"end": 232.64,
+"text": "he just said allow or deny. I allowed"
+},
+{
+"start": 231.12,
+"end": 233.28,
+"text": "access to my account."
+},
+{
+"start": 232.64,
+"end": 235.519,
+"text": ">> Okay."
+},
+{
+"start": 233.28,
+"end": 236.879,
+"text": ">> So, my account was fully into he just"
+},
+{
+"start": 235.519,
+"end": 238.799,
+"text": "told me how many lines I have. He just"
+},
+{
+"start": 236.879,
+"end": 240.159,
+"text": "told me it's a lot of Androids on say"
+},
+{
+"start": 238.799,
+"end": 242.239,
+"text": "yes. My family love Androids. I don't"
+},
+{
+"start": 240.159,
+"end": 243.68,
+"text": "know why. He said he"
+},
+{
+"start": 242.239,
+"end": 244.959,
+"text": ">> Yeah."
+},
+{
+"start": 243.68,
+"end": 246.08,
+"text": ">> You don't know this guy?"
+},
+{
+"start": 244.959,
+"end": 247.12,
+"text": ">> Yeah. He's my friend."
+},
+{
+"start": 246.08,
+"end": 249.92,
+"text": ">> What's his name?"
+},
+{
+"start": 247.12,
+"end": 252.4,
+"text": ">> We just met. What was that guy's first"
+},
+{
+"start": 249.92,
+"end": 253.84,
+"text": "name in the truck? All right. So the"
+},
+{
+"start": 252.4,
+"end": 255.2,
+"text": "only problem that I have is none of the"
+},
+{
+"start": 253.84,
+"end": 256.639,
+"text": "story kind of makes sense as what's"
+},
+{
+"start": 255.2,
+"end": 257.28,
+"text": "going on. Okay. Cuz he's providing a"
+},
+{
+"start": 256.639,
+"end": 258.239,
+"text": "totally different name."
+},
+{
+"start": 257.28,
+"end": 261.519,
+"text": ">> Right. I was trying to say I heard"
+},
+{
+"start": 258.239,
+"end": 262.8,
+"text": "somebody I just met him. We could go to"
+},
+{
+"start": 261.519,
+"end": 263.52,
+"text": ">> You're like having to bring you to the"
+},
+{
+"start": 262.8,
+"end": 266.32,
+"text": "store and stuff."
+},
+{
+"start": 263.52,
+"end": 267.52,
+"text": ">> Yeah, cuz I lost my car. My car is down."
+},
+{
+"start": 266.32,
+"end": 270.4,
+"text": ">> So I got to get around. It's cold"
+},
+{
+"start": 267.52,
+"end": 271.28,
+"text": "outside. Uber is so I asked him to keep"
+},
+{
+"start": 270.4,
+"end": 273.12,
+"text": "driving me around."
+},
+{
+"start": 271.28,
+"end": 273.28,
+"text": ">> All right."
+},
+{
+"start": 273.12,
+"end": 275.919,
+"text": "You"
+},
+{
+"start": 273.28,
+"end": 279.04,
+"text": ">> good? I'm okay. Just hang out with her"
+},
+{
+"start": 275.919,
+"end": 281.36,
+"text": "for one sec. I'll be right back."
+},
+{
+"start": 279.04,
+"end": 282.639,
+"text": "Did you you heard that she gave a fake"
+},
+{
+"start": 281.36,
+"end": 286.24,
+"text": "name obviously because then their"
+},
+{
+"start": 282.639,
+"end": 287.44,
+"text": "added up. So he's got her real name. Um"
+},
+{
+"start": 286.24,
+"end": 288.88,
+"text": "I'm going have to talk with staff and"
+},
+{
+"start": 287.44,
+"end": 290.479,
+"text": "see if there's like any money or"
+},
+{
+"start": 288.88,
+"end": 293.04,
+"text": "anything like that's associated with"
+},
+{
+"start": 290.479,
+"end": 294.16,
+"text": "this one female that"
+},
+{
+"start": 293.04,
+"end": 296.32,
+"text": ">> like a theft you thinking?"
+},
+{
+"start": 294.16,
+"end": 298.24,
+"text": ">> Yeah. I don't know. I mean I don't even"
+},
+{
+"start": 296.32,
+"end": 301.6,
+"text": "know what it would be other than like a"
+},
+{
+"start": 298.24,
+"end": 304.4,
+"text": "fraud type deal. But I need to figure"
+},
+{
+"start": 301.6,
+"end": 308.08,
+"text": "out if there's like been any money. So,"
+},
+{
+"start": 304.4,
+"end": 309.84,
+"text": "so they were So, they were at Apple here"
+},
+{
+"start": 308.08,
+"end": 312.4,
+"text": "in"
+},
+{
+"start": 309.84,
+"end": 314.0,
+"text": "Woodfield and then Deer Park like hours"
+},
+{
+"start": 312.4,
+"end": 315.28,
+"text": "apart today. 350."
+},
+{
+"start": 314.0,
+"end": 317.28,
+"text": ">> What names are on the receipts?"
+},
+{
+"start": 315.28,
+"end": 319.84,
+"text": ">> It it doesn't say. It's just like they"
+},
+{
+"start": 317.28,
+"end": 322.639,
+"text": "bought they the price here is the same"
+},
+{
+"start": 319.84,
+"end": 324.0,
+"text": "thing that they're trying to do here."
+},
+{
+"start": 322.639,
+"end": 326.8,
+"text": ">> They're trying to get phones."
+},
+{
+"start": 324.0,
+"end": 330.56,
+"text": ">> Yeah. And then they sell them."
+},
+{
+"start": 326.8,
+"end": 332.08,
+"text": ">> But I'm not so sure that this vehicle"
+},
+{
+"start": 330.56,
+"end": 333.12,
+"text": "like doesn't have fake on there."
+},
+{
+"start": 332.08,
+"end": 335.759,
+"text": ">> Did you check the VIN?"
+},
+{
+"start": 333.12,
+"end": 340.479,
+"text": ">> No. No, not yet. So, he's saying that"
+},
+{
+"start": 335.759,
+"end": 343.479,
+"text": "the vehicle comes back to his mom,"
+},
+{
+"start": 340.479,
+"end": 343.479,
+"text": "but"
+},
+{
+"start": 344.16,
+"end": 348.32,
+"text": "all I really have right now is like"
+},
+{
+"start": 345.84,
+"end": 351.84,
+"text": "attempted theft, I think, and"
+},
+{
+"start": 348.32,
+"end": 353.68,
+"text": "obstructing her knee or obstructing what"
+},
+{
+"start": 351.84,
+"end": 355.199,
+"text": "um"
+},
+{
+"start": 353.68,
+"end": 358.0,
+"text": "for him. I don't have any."
+},
+{
+"start": 355.199,
+"end": 359.36,
+"text": ">> Yeah."
+},
+{
+"start": 358.0,
+"end": 361.44,
+"text": ">> She was in here saying she was That's"
+},
+{
+"start": 359.36,
+"end": 363.84,
+"text": "the person that actually has an account,"
+},
+{
+"start": 361.44,
+"end": 365.199,
+"text": "but she's like 89."
+},
+{
+"start": 363.84,
+"end": 366.96,
+"text": ">> Mhm."
+},
+{
+"start": 365.199,
+"end": 368.319,
+"text": ">> How'd you know Donna?"
+},
+{
+"start": 366.96,
+"end": 369.919,
+"text": ">> She just said it was She told me it was"
+},
+{
+"start": 368.319,
+"end": 372.4,
+"text": "a fake name. She just made it up."
+},
+{
+"start": 369.919,
+"end": 374.319,
+"text": ">> No."
+},
+{
+"start": 372.4,
+"end": 377.28,
+"text": ">> You can see the address that she"
+},
+{
+"start": 374.319,
+"end": 379.84,
+"text": ">> This guy said that"
+},
+{
+"start": 377.28,
+"end": 382.16,
+"text": "people like that do these things can get"
+},
+{
+"start": 379.84,
+"end": 383.759,
+"text": "the account holders information online"
+},
+{
+"start": 382.16,
+"end": 386.16,
+"text": "and they come into the store to try to"
+},
+{
+"start": 383.759,
+"end": 388.639,
+"text": "open a lo in their name and finance a"
+},
+{
+"start": 386.16,
+"end": 391.96,
+"text": "phone and they'll have an $1,100 phone"
+},
+{
+"start": 388.639,
+"end": 391.96,
+"text": "that's financed."
+},
+{
+"start": 394.96,
+"end": 400.4,
+"text": "So basically they just come in to get"
+},
+{
+"start": 397.039,
+"end": 402.56,
+"text": "the phone to sell the phone. Cool."
+},
+{
+"start": 400.4,
+"end": 403.199,
+"text": ">> What was your first name?"
+},
+{
+"start": 402.56,
+"end": 403.759,
+"text": ">> What is it?"
+},
+{
+"start": 403.199,
+"end": 405.12,
+"text": ">> Camela."
+},
+{
+"start": 403.759,
+"end": 406.319,
+"text": ">> Camela. Okay. You're under arrest. Go"
+},
+{
+"start": 405.12,
+"end": 407.28,
+"text": "and pop it for me."
+},
+{
+"start": 406.319,
+"end": 409.12,
+"text": ">> Why am I under arrest for?"
+},
+{
+"start": 407.28,
+"end": 409.6,
+"text": ">> Attempted theft over."
+},
+{
+"start": 409.12,
+"end": 411.199,
+"text": ">> About your name."
+},
+{
+"start": 409.6,
+"end": 415.039,
+"text": ">> And line about your name."
+},
+{
+"start": 411.199,
+"end": 418.56,
+"text": ">> Just put your phone down here for me."
+},
+{
+"start": 415.039,
+"end": 421.56,
+"text": ">> Here. Take your purse off."
+},
+{
+"start": 418.56,
+"end": 421.56,
+"text": "All right."
+},
+{
+"start": 424.8,
+"end": 428.599,
+"text": "Pipe your hand behind your back."
+},
+{
+"start": 428.8,
+"end": 434.0,
+"text": "So my assumption is that there was more"
+},
+{
+"start": 430.4,
+"end": 435.52,
+"text": "stuff done up north. Okay."
+},
+{
+"start": 434.0,
+"end": 437.919,
+"text": ">> Yeah. Where the other receipts are out"
+},
+{
+"start": 435.52,
+"end": 439.44,
+"text": "of. So if that's the case, I'm sure that"
+},
+{
+"start": 437.919,
+"end": 440.639,
+"text": "they're going to have cases on you as"
+},
+{
+"start": 439.44,
+"end": 442.0,
+"text": "well."
+},
+{
+"start": 440.639,
+"end": 443.36,
+"text": ">> If there's other accounts and stuff that"
+},
+{
+"start": 442.0,
+"end": 445.199,
+"text": "you've"
+},
+{
+"start": 443.36,
+"end": 446.639,
+"text": ">> Okay."
+},
+{
+"start": 445.199,
+"end": 450.36,
+"text": ">> Is this your phone, too?"
+},
+{
+"start": 446.639,
+"end": 450.36,
+"text": ">> Okay. I only got one."
+},
+{
+"start": 450.639,
+"end": 454.319,
+"text": "like $200, $400."
+},
+{
+"start": 452.24,
+"end": 456.4,
+"text": ">> And you can't explain to me what you're"
+},
+{
+"start": 454.319,
+"end": 457.919,
+"text": "doing and why you're doing it. So, I'm"
+},
+{
+"start": 456.4,
+"end": 460.16,
+"text": "just going to assume like worst case"
+},
+{
+"start": 457.919,
+"end": 464.16,
+"text": "scenario, right?"
+},
+{
+"start": 460.16,
+"end": 465.919,
+"text": "The phone that you said is yours."
+},
+{
+"start": 464.16,
+"end": 467.919,
+"text": "This one,"
+},
+{
+"start": 465.919,
+"end": 470.319,
+"text": "the 15, and this 10 that was in your"
+},
+{
+"start": 467.919,
+"end": 475.44,
+"text": "back pocket, you said is yours, which"
+},
+{
+"start": 470.319,
+"end": 478.0,
+"text": "was purchased today at Apple in Chicago."
+},
+{
+"start": 475.44,
+"end": 479.28,
+"text": "Right? So, you see like how none of this"
+},
+{
+"start": 478.0,
+"end": 480.639,
+"text": "makes sense."
+},
+{
+"start": 479.28,
+"end": 483.44,
+"text": "It makes sense, but we're not getting"
+},
+{
+"start": 480.639,
+"end": 485.039,
+"text": "the full story, right?"
+},
+{
+"start": 483.44,
+"end": 485.919,
+"text": ">> What's your first name again?"
+},
+{
+"start": 485.039,
+"end": 487.44,
+"text": ">> Camila."
+},
+{
+"start": 485.919,
+"end": 489.28,
+"text": ">> What's your He wants your mom's number."
+},
+{
+"start": 487.44,
+"end": 490.24,
+"text": "Do you want him to have your house keys?"
+},
+{
+"start": 489.28,
+"end": 491.919,
+"text": ">> Yeah."
+},
+{
+"start": 490.24,
+"end": 493.12,
+"text": ">> Okay. What's your relationship with him?"
+},
+{
+"start": 491.919,
+"end": 494.56,
+"text": ">> My friend."
+},
+{
+"start": 493.12,
+"end": 495.52,
+"text": ">> No, for real. You can't stand it. Yeah."
+},
+{
+"start": 494.56,
+"end": 496.4,
+"text": ">> You guys live together?"
+},
+{
+"start": 495.52,
+"end": 497.36,
+"text": ">> No."
+},
+{
+"start": 496.4,
+"end": 498.56,
+"text": ">> All right. Your friend you don't know"
+},
+{
+"start": 497.36,
+"end": 500.16,
+"text": "the last name of?"
+},
+{
+"start": 498.56,
+"end": 501.599,
+"text": ">> No. No."
+},
+{
+"start": 500.16,
+"end": 503.039,
+"text": ">> Man, you're a bad liar."
+},
+{
+"start": 501.599,
+"end": 504.319,
+"text": ">> So, whose phone is this? Is this your"
+},
+{
+"start": 503.039,
+"end": 505.199,
+"text": "phone?"
+},
+{
+"start": 504.319,
+"end": 506.879,
+"text": ">> He just running in."
+},
+{
+"start": 505.199,
+"end": 510.319,
+"text": ">> Hey, will you ask him if this is his"
+},
+{
+"start": 506.879,
+"end": 510.639,
+"text": "phone? Do you want to work or talk?"
+},
+{
+"start": 510.319,
+"end": 514.08,
+"text": ">> Huh?"
+},
+{
+"start": 510.639,
+"end": 515.039,
+"text": ">> Do you want to talk to a detective?"
+},
+{
+"start": 514.08,
+"end": 515.36,
+"text": ">> Talk to the detective."
+},
+{
+"start": 515.039,
+"end": 516.88,
+"text": ">> Yeah."
+},
+{
+"start": 516.88,
+"end": 519.279,
+"text": ">> About this."
+},
+{
+"start": 518.399,
+"end": 520.88,
+"text": ">> A lawyer?"
+},
+{
+"start": 519.279,
+"end": 522.56,
+"text": ">> No. Detective."
+},
+{
+"start": 520.88,
+"end": 523.76,
+"text": ">> The detective. Y'all got to help."
+},
+{
+"start": 522.56,
+"end": 525.04,
+"text": ">> You want to try to help yourself out at"
+},
+{
+"start": 523.76,
+"end": 529.2,
+"text": "all? Well, basically what we're going to"
+},
+{
+"start": 525.04,
+"end": 533.279,
+"text": "do is we where we're at, I think you"
+},
+{
+"start": 529.2,
+"end": 536.399,
+"text": "have committed identity theft, theft,"
+},
+{
+"start": 533.279,
+"end": 540.279,
+"text": "fraud, possibly forgery, and then"
+},
+{
+"start": 536.399,
+"end": 540.279,
+"text": "whatever happened here today."
+},
+{
+"start": 544.8,
+"end": 549.04,
+"text": ">> So, if we talk to a detective, we can"
+},
+{
+"start": 546.399,
+"end": 550.56,
+"text": "explain things within this phone. She's"
+},
+{
+"start": 549.04,
+"end": 552.8,
+"text": "saying this is her phone. possession of"
+},
+{
+"start": 550.56,
+"end": 554.24,
+"text": "fraudulent ID as well then huh?"
+},
+{
+"start": 552.8,
+"end": 556.24,
+"text": ">> Yeah."
+},
+{
+"start": 554.24,
+"end": 557.2,
+"text": ">> Where are you actually from?"
+},
+{
+"start": 556.24,
+"end": 558.959,
+"text": ">> Chicago."
+},
+{
+"start": 557.2,
+"end": 560.399,
+"text": ">> Chicago. You never live down here?"
+},
+{
+"start": 558.959,
+"end": 561.76,
+"text": ">> I'll be back from though."
+},
+{
+"start": 560.399,
+"end": 563.6,
+"text": ">> All right."
+},
+{
+"start": 561.76,
+"end": 566.08,
+"text": ">> So, you talk, right?"
+},
+{
+"start": 563.6,
+"end": 567.839,
+"text": ">> Mhm."
+},
+{
+"start": 566.08,
+"end": 569.519,
+"text": ">> If you call the number on the back of"
+},
+{
+"start": 567.839,
+"end": 570.88,
+"text": "this debit card, it goes to a shoe"
+},
+{
+"start": 569.519,
+"end": 572.8,
+"text": "manufacturer."
+},
+{
+"start": 570.88,
+"end": 574.72,
+"text": ">> So, it's fake."
+},
+{
+"start": 572.8,
+"end": 576.64,
+"text": ">> Yeah. So, I wanted to swipe that cuz if"
+},
+{
+"start": 574.72,
+"end": 578.88,
+"text": "it comes up with numbers, then it's a"
+},
+{
+"start": 576.64,
+"end": 579.92,
+"text": "fake card, too. Like you can load those"
+},
+{
+"start": 578.88,
+"end": 581.92,
+"text": "cards."
+},
+{
+"start": 579.92,
+"end": 584.32,
+"text": ">> Well, you can load debit card numbers on"
+},
+{
+"start": 581.92,
+"end": 586.399,
+"text": "those, but I need a card reader."
+},
+{
+"start": 584.32,
+"end": 587.839,
+"text": ">> We get one of"
+},
+{
+"start": 586.399,
+"end": 588.88,
+"text": ">> I think the other one is that task"
+},
+{
+"start": 587.839,
+"end": 592.6,
+"text": "force."
+},
+{
+"start": 588.88,
+"end": 592.6,
+"text": ">> All right. Um,"
+},
+{
+"start": 595.44,
+"end": 598.0,
+"text": ">> that is this phone."
+},
+{
+"start": 596.72,
+"end": 598.32,
+"text": ">> Did you just get the serial numbers off"
+},
+{
+"start": 598.0,
+"end": 598.8,
+"text": "of them?"
+},
+{
+"start": 598.32,
+"end": 600.64,
+"text": ">> Yep."
+},
+{
+"start": 598.8,
+"end": 604.279,
+"text": ">> Okay. This is"
+},
+{
+"start": 600.64,
+"end": 604.279,
+"text": ">> This is this phone."
+},
+{
+"start": 604.48,
+"end": 606.64,
+"text": ">> Have you tried to make any calls on"
+},
+{
+"start": 605.68,
+"end": 608.16,
+"text": "these like people?"
+},
+{
+"start": 606.64,
+"end": 608.48,
+"text": ">> Yeah. I'm waiting on Kathy to call me"
+},
+{
+"start": 608.16,
+"end": 609.2,
+"text": "back"
+},
+{
+"start": 608.48,
+"end": 610.56,
+"text": ">> on this phone. Yeah."
+},
+{
+"start": 609.2,
+"end": 610.8,
+"text": ">> Is that the owner of this phone?"
+},
+{
+"start": 610.56,
+"end": 611.44,
+"text": ">> Yeah."
+},
+{
+"start": 610.8,
+"end": 613.92,
+"text": ">> Or this line?"
+},
+{
+"start": 611.44,
+"end": 615.839,
+"text": ">> This line? Because no one on this is not"
+},
+{
+"start": 613.92,
+"end": 616.72,
+"text": "her phone."
+},
+{
+"start": 615.839,
+"end": 618.48,
+"text": ">> Yeah."
+},
+{
+"start": 616.72,
+"end": 618.959,
+"text": ">> So, was he not able to tell us anything"
+},
+{
+"start": 618.48,
+"end": 620.48,
+"text": "about this?"
+},
+{
+"start": 618.959,
+"end": 622.16,
+"text": ">> No. He says once it goes to like an"
+},
+{
+"start": 620.48,
+"end": 623.839,
+"text": "Apple store, it's just pretty much wide"
+},
+{
+"start": 622.16,
+"end": 626.64,
+"text": "open for anybody."
+},
+{
+"start": 623.839,
+"end": 631.6,
+"text": ">> All right. Yeah. Let's go to"
+},
+{
+"start": 626.64,
+"end": 634.079,
+"text": "C. I think that's best bet. And then"
+},
+{
+"start": 631.6,
+"end": 635.2,
+"text": "since you"
+},
+{
+"start": 634.079,
+"end": 637.44,
+"text": "have been working on the phone, I can"
+},
+{
+"start": 635.2,
+"end": 638.8,
+"text": "transport her there. Do you want to call"
+},
+{
+"start": 637.44,
+"end": 639.12,
+"text": "me later or do you want me to? Or do you"
+},
+{
+"start": 638.8,
+"end": 640.56,
+"text": "want to?"
+},
+{
+"start": 639.12,
+"end": 641.44,
+"text": ">> I just figured we're going to PD. I'll"
+},
+{
+"start": 640.56,
+"end": 643.36,
+"text": "just talk to him there."
+},
+{
+"start": 641.44,
+"end": 645.6,
+"text": ">> Okay."
+},
+{
+"start": 643.36,
+"end": 648.64,
+"text": "Watch your step."
+},
+{
+"start": 645.6,
+"end": 650.56,
+"text": "Let me go to the squad car right here."
+},
+{
+"start": 648.64,
+"end": 652.56,
+"text": ">> The woman was charged with forgery,"
+},
+{
+"start": 650.56,
+"end": 654.24,
+"text": "possession of a fraudulent ID,"
+},
+{
+"start": 652.56,
+"end": 656.48,
+"text": "obstructing identification, and"
+},
+{
+"start": 654.24,
+"end": 658.0,
+"text": "attempted felony theft. Thanks for"
+},
+{
+"start": 656.48,
+"end": 660.24,
+"text": "watching today's video. If you haven't"
+},
+{
+"start": 658.0,
+"end": 663.04,
+"text": "already, please like and subscribe for"
+},
+{
+"start": 660.24,
+"end": 663.04,
+"text": "more of our content."
+}
+]
+},
+"0YjvoYCFats": {
+"source": "auto",
+"cues": [
+{
+"start": 0.32,
+"end": 5.6,
+"text": "In March 2025, the Martin County"
+},
+{
+"start": 3.439,
+"end": 8.16,
+"text": "Sheriff's Office was notified of a fraud"
+},
+{
+"start": 5.6,
+"end": 9.92,
+"text": "incident in Palm City, Florida. A"
+},
+{
+"start": 8.16,
+"end": 12.16,
+"text": "previous victim reported that his"
+},
+{
+"start": 9.92,
+"end": 14.16,
+"text": "identity had been stolen once again and"
+},
+{
+"start": 12.16,
+"end": 16.96,
+"text": "used to buy a phone and service from"
+},
+{
+"start": 14.16,
+"end": 19.039,
+"text": "AT&T. The sheriff's office spoke further"
+},
+{
+"start": 16.96,
+"end": 21.76,
+"text": "with the victim, who reported receiving"
+},
+{
+"start": 19.039,
+"end": 24.24,
+"text": "emails from AT&T. One of the emails"
+},
+{
+"start": 21.76,
+"end": 27.519,
+"text": "confirmed the purchase of an iPhone 16"
+},
+{
+"start": 24.24,
+"end": 29.679,
+"text": "Pro Max totaling $1,200."
+},
+{
+"start": 27.519,
+"end": 32.0,
+"text": "A few hours later, the victim received"
+},
+{
+"start": 29.679,
+"end": 34.0,
+"text": "another email stating the order had"
+},
+{
+"start": 32.0,
+"end": 36.88,
+"text": "shipped along with a tracking number"
+},
+{
+"start": 34.0,
+"end": 40.32,
+"text": "estimating delivery before noon on April"
+},
+{
+"start": 36.88,
+"end": 42.32,
+"text": "1st, 2025. It's important to note that a"
+},
+{
+"start": 40.32,
+"end": 44.239,
+"text": "similar incident had occurred 6 months"
+},
+{
+"start": 42.32,
+"end": 46.0,
+"text": "earlier during which the victim's"
+},
+{
+"start": 44.239,
+"end": 48.48,
+"text": "identity was used to buy phones through"
+},
+{
+"start": 46.0,
+"end": 50.32,
+"text": "T-Mobile. In that case, the suspects"
+},
+{
+"start": 48.48,
+"end": 52.239,
+"text": "intercepted the package before it"
+},
+{
+"start": 50.32,
+"end": 54.239,
+"text": "reached the delivery address by"
+},
+{
+"start": 52.239,
+"end": 56.96,
+"text": "presenting fake identification to the"
+},
+{
+"start": 54.239,
+"end": 59.52,
+"text": "UPS driver, falsely claiming to be the"
+},
+{
+"start": 56.96,
+"end": 62.079,
+"text": "victim and successfully retrieving the"
+},
+{
+"start": 59.52,
+"end": 64.4,
+"text": "phones. In light of this, the sheriff's"
+},
+{
+"start": 62.079,
+"end": 66.08,
+"text": "office contacted the UPS driver who"
+},
+{
+"start": 64.4,
+"end": 68.24,
+"text": "confirmed he was currently holding the"
+},
+{
+"start": 66.08,
+"end": 69.92,
+"text": "package destined for the victim's home."
+},
+{
+"start": 68.24,
+"end": 71.76,
+"text": "The driver was told to alert the"
+},
+{
+"start": 69.92,
+"end": 74.32,
+"text": "sheriff's office if anyone tried to"
+},
+{
+"start": 71.76,
+"end": 76.96,
+"text": "collect the package. As the suspects,"
+},
+{
+"start": 74.32,
+"end": 78.96,
+"text": "37-year-old Kimberly and her husband,"
+},
+{
+"start": 76.96,
+"end": 80.88,
+"text": "40-year-old Shenton, were likely"
+},
+{
+"start": 78.96,
+"end": 83.28,
+"text": "planning to intercept the delivery on"
+},
+{
+"start": 80.88,
+"end": 85.2,
+"text": "April 1st. Little did they know, they"
+},
+{
+"start": 83.28,
+"end": 88.799,
+"text": "were about to find out that this April"
+},
+{
+"start": 85.2,
+"end": 90.799,
+"text": "Fool's Day was no joke."
+},
+{
+"start": 88.799,
+"end": 92.96,
+"text": "Several detectives and unmarked squad"
+},
+{
+"start": 90.799,
+"end": 95.2,
+"text": "cars followed the UPS truck along its"
+},
+{
+"start": 92.96,
+"end": 97.36,
+"text": "route until they saw a vehicle cut in"
+},
+{
+"start": 95.2,
+"end": 99.6,
+"text": "front of it and stop, at which point a"
+},
+{
+"start": 97.36,
+"end": 102.6,
+"text": "woman exited and began approaching the"
+},
+{
+"start": 99.6,
+"end": 102.6,
+"text": "truck."
+},
+{
+"start": 109.68,
+"end": 113.88,
+"text": "We're just going to hang out for a"
+},
+{
+"start": 110.799,
+"end": 113.88,
+"text": "little bit."
+},
+{
+"start": 118.96,
+"end": 124.24,
+"text": "Out"
+},
+{
+"start": 121.68,
+"end": 126.719,
+"text": "face guard. Face cars"
+},
+{
+"start": 124.24,
+"end": 130.92,
+"text": "on the car. Leave the phone on top of"
+},
+{
+"start": 126.719,
+"end": 130.92,
+"text": "the car. Square feet."
+},
+{
+"start": 131.68,
+"end": 135.04,
+"text": "I'm just going to detain you for right"
+},
+{
+"start": 133.04,
+"end": 137.05,
+"text": "now. Okay."
+},
+{
+"start": 135.04,
+"end": 138.8,
+"text": "I can get these out. Okay."
+},
+{
+"start": 137.05,
+"end": 141.599,
+"text": "[Music]"
+},
+{
+"start": 138.8,
+"end": 143.36,
+"text": "Just going to detain you"
+},
+{
+"start": 141.599,
+"end": 146.36,
+"text": "until we figure out what's going on."
+},
+{
+"start": 143.36,
+"end": 146.36,
+"text": "Okay."
+},
+{
+"start": 151.12,
+"end": 155.36,
+"text": "Uh you can just have your back towards"
+},
+{
+"start": 152.48,
+"end": 159.72,
+"text": "the car. Anything on you? Some poking or"
+},
+{
+"start": 155.36,
+"end": 159.72,
+"text": "sticking or anything like that? No. No."
+},
+{
+"start": 164.16,
+"end": 170.08,
+"text": "Uh six. I don't know. Stay over here."
+},
+{
+"start": 166.879,
+"end": 172.8,
+"text": "Lean lean on this uh"
+},
+{
+"start": 170.08,
+"end": 175.68,
+"text": "nothing else. Anything in your bra that"
+},
+{
+"start": 172.8,
+"end": 178.8,
+"text": "I can't see. No ID, no credit card, no"
+},
+{
+"start": 175.68,
+"end": 180.72,
+"text": "cash. It's 104. If I call Sierra North"
+},
+{
+"start": 178.8,
+"end": 183.92,
+"text": "transport park. Yeah. What's your ID,"
+},
+{
+"start": 180.72,
+"end": 185.68,
+"text": "Jen? 645. 645. What? Yeah. It's"
+},
+{
+"start": 183.92,
+"end": 187.2,
+"text": "unreasonable. You want Well, you're"
+},
+{
+"start": 185.68,
+"end": 189.28,
+"text": "detained right now for investigation."
+},
+{
+"start": 187.2,
+"end": 190.959,
+"text": "employee doesn't"
+},
+{
+"start": 189.28,
+"end": 192.72,
+"text": "but when you're detained you need to"
+},
+{
+"start": 190.959,
+"end": 196.56,
+"text": "identify yourself. I can give them my"
+},
+{
+"start": 192.72,
+"end": 200.4,
+"text": "name. Okay. Is your ID in the car?"
+},
+{
+"start": 196.56,
+"end": 203.76,
+"text": "We'll get to that. Is this your car?"
+},
+{
+"start": 200.4,
+"end": 205.92,
+"text": "The ones that Okay. Um or can we get a"
+},
+{
+"start": 203.76,
+"end": 207.68,
+"text": "transport? Cuz I have PC for this one."
+},
+{
+"start": 205.92,
+"end": 209.76,
+"text": "Working off what? I have PC for this"
+},
+{
+"start": 207.68,
+"end": 211.28,
+"text": "one. Yeah. You want one transport car or"
+},
+{
+"start": 209.76,
+"end": 213.44,
+"text": "two transport cars? I can probably only"
+},
+{
+"start": 211.28,
+"end": 216.4,
+"text": "pull you one. One time. I'll ask you for"
+},
+{
+"start": 213.44,
+"end": 218.64,
+"text": "two. One's fine. You sure? Yeah. What's"
+},
+{
+"start": 216.4,
+"end": 220.48,
+"text": "your name?"
+},
+{
+"start": 218.64,
+"end": 223.36,
+"text": "Do you have your IDs in the car? No,"
+},
+{
+"start": 220.48,
+"end": 225.28,
+"text": "it's not my ID. Okay. Want to talk to"
+},
+{
+"start": 223.36,
+"end": 227.28,
+"text": "me? Well, right now you're being placed"
+},
+{
+"start": 225.28,
+"end": 230.4,
+"text": "under arrest. Are you being placed under"
+},
+{
+"start": 227.28,
+"end": 231.76,
+"text": "what? We'll talk about that short. How's"
+},
+{
+"start": 230.4,
+"end": 233.44,
+"text": "it going, man? You all good? Yes, sir."
+},
+{
+"start": 231.76,
+"end": 234.4,
+"text": "All right. Appreciate it, man. Um, I"
+},
+{
+"start": 233.44,
+"end": 236.959,
+"text": "don't know if they need anything else"
+},
+{
+"start": 234.4,
+"end": 238.959,
+"text": "from you. Um, I know you got, you know,"
+},
+{
+"start": 236.959,
+"end": 240.08,
+"text": "stuff to deliver. Um, let me just make"
+},
+{
+"start": 238.959,
+"end": 242.239,
+"text": "sure we're all good here and then I'll"
+},
+{
+"start": 240.08,
+"end": 244.159,
+"text": "I'll get you chat. Cool. Thank you. See"
+},
+{
+"start": 242.239,
+"end": 250.0,
+"text": "you all. Good. Thank you. Thank you."
+},
+{
+"start": 244.159,
+"end": 251.68,
+"text": "Have a good day. Should we take the car?"
+},
+{
+"start": 250.0,
+"end": 253.76,
+"text": "Do you have another pair of cuffs by"
+},
+{
+"start": 251.68,
+"end": 256.479,
+"text": "chance? I do. You're up against the car"
+},
+{
+"start": 253.76,
+"end": 258.0,
+"text": "for me and then uh spread your food."
+},
+{
+"start": 256.479,
+"end": 260.4,
+"text": "Well, I don't know if you're trying to"
+},
+{
+"start": 258.0,
+"end": 262.88,
+"text": "ruin or anything. Yeah. Well, you never"
+},
+{
+"start": 260.4,
+"end": 263.919,
+"text": "know. Are you What's going on to our"
+},
+{
+"start": 262.88,
+"end": 266.479,
+"text": "package now? You're just going to like"
+},
+{
+"start": 263.919,
+"end": 267.919,
+"text": "return it to I guess I'll just say that"
+},
+{
+"start": 266.479,
+"end": 269.84,
+"text": "they didn't want it. I don't know. Like"
+},
+{
+"start": 267.919,
+"end": 272.639,
+"text": "what do I do? Cuz they didn't order it."
+},
+{
+"start": 269.84,
+"end": 275.199,
+"text": "They're the actual people. No. and they"
+},
+{
+"start": 272.639,
+"end": 276.4,
+"text": "called AT&T and said, \"We didn't do"
+},
+{
+"start": 275.199,
+"end": 278.08,
+"text": "that.\" And they said, \"We'll cancel it.\""
+},
+{
+"start": 276.4,
+"end": 280.4,
+"text": "And then he got the shipping phase."
+},
+{
+"start": 278.08,
+"end": 282.639,
+"text": "Yeah. So, I'll just say that they were"
+},
+{
+"start": 280.4,
+"end": 286.32,
+"text": "ordering. Okay. And then it'll go back"
+},
+{
+"start": 282.639,
+"end": 288.16,
+"text": "to Perfect. Okay. Thank you. Thank you"
+},
+{
+"start": 286.32,
+"end": 291.199,
+"text": "for your help. I still haven't been told"
+},
+{
+"start": 288.16,
+"end": 293.44,
+"text": "why I'm being."
+},
+{
+"start": 291.199,
+"end": 294.96,
+"text": "So, this is her investigation. I'm kind"
+},
+{
+"start": 293.44,
+"end": 297.199,
+"text": "of just here to help out where I need"
+},
+{
+"start": 294.96,
+"end": 299.04,
+"text": "to. So, any questions you have, I would"
+},
+{
+"start": 297.199,
+"end": 301.199,
+"text": "ask her. Yeah. Don't answer that"
+},
+{
+"start": 299.04,
+"end": 304.16,
+"text": "question. No, but I don't answer"
+},
+{
+"start": 301.199,
+"end": 305.759,
+"text": "questions. You don't know if this is a I"
+},
+{
+"start": 304.16,
+"end": 307.28,
+"text": "just said it. I don't answer questions."
+},
+{
+"start": 305.759,
+"end": 309.36,
+"text": "So, it don't matter what you ask me. I'm"
+},
+{
+"start": 307.28,
+"end": 310.4,
+"text": "not going to answer it. Man, if you want"
+},
+{
+"start": 309.36,
+"end": 312.4,
+"text": "to go to the front of that car right"
+},
+{
+"start": 310.4,
+"end": 314.16,
+"text": "there for me, you can move this truck."
+},
+{
+"start": 312.4,
+"end": 315.6,
+"text": "Thank you for your help. Absolutely."
+},
+{
+"start": 314.16,
+"end": 317.199,
+"text": "Anything for you. But you're a police"
+},
+{
+"start": 315.6,
+"end": 319.759,
+"text": "officer, right? But I didn't give no one"
+},
+{
+"start": 317.199,
+"end": 321.36,
+"text": "the right to search my car. Your car? I"
+},
+{
+"start": 319.759,
+"end": 322.88,
+"text": "said I don't give no one the right to"
+},
+{
+"start": 321.36,
+"end": 324.4,
+"text": "search my car. Right. It's your car"
+},
+{
+"start": 322.88,
+"end": 326.639,
+"text": "then, right? I don't have to answer your"
+},
+{
+"start": 324.4,
+"end": 328.479,
+"text": "questions. You said search my car. I"
+},
+{
+"start": 326.639,
+"end": 329.919,
+"text": "didn't say that. Don't lie. You did say"
+},
+{
+"start": 328.479,
+"end": 331.12,
+"text": "that. I did not say that. You just said"
+},
+{
+"start": 329.919,
+"end": 332.96,
+"text": "I didn't give them permission to search"
+},
+{
+"start": 331.12,
+"end": 334.96,
+"text": "my car. You didn't? I didn't. Okay."
+},
+{
+"start": 332.96,
+"end": 336.96,
+"text": "Yeah, I didn't search your car. I didn't"
+},
+{
+"start": 334.96,
+"end": 338.96,
+"text": "give no permission to search my car."
+},
+{
+"start": 336.96,
+"end": 340.4,
+"text": "Your car? Just said that. I don't answer"
+},
+{
+"start": 338.96,
+"end": 342.16,
+"text": "your question. I just gave you a"
+},
+{
+"start": 340.4,
+"end": 344.56,
+"text": "statement. I didn't give no permission"
+},
+{
+"start": 342.16,
+"end": 346.88,
+"text": "to search my car. We don't need to come"
+},
+{
+"start": 344.56,
+"end": 348.88,
+"text": "back to you. Six rentals. Is that your"
+},
+{
+"start": 346.88,
+"end": 350.479,
+"text": "wallet in there? Do you want it? Yes, I"
+},
+{
+"start": 348.88,
+"end": 351.919,
+"text": "want it. You want it? Okay. But I want"
+},
+{
+"start": 350.479,
+"end": 353.68,
+"text": "to get it myself. You're not getting it"
+},
+{
+"start": 351.919,
+"end": 355.12,
+"text": "yourself. You're under arrest, sir. I'm"
+},
+{
+"start": 353.68,
+"end": 356.56,
+"text": "under arrest? Yes. You're not going back"
+},
+{
+"start": 355.12,
+"end": 357.759,
+"text": "in the car. You didn't mistake that. You"
+},
+{
+"start": 356.56,
+"end": 358.88,
+"text": "said I was detained. So, I'm under"
+},
+{
+"start": 357.759,
+"end": 360.4,
+"text": "arrest, right? You're under arrest. Can"
+},
+{
+"start": 358.88,
+"end": 361.759,
+"text": "I ask why? Was our man under arrest?"
+},
+{
+"start": 360.4,
+"end": 363.6,
+"text": "We're going to talk about it once we get"
+},
+{
+"start": 361.759,
+"end": 365.759,
+"text": "out of the sun in the office. I'm not"
+},
+{
+"start": 363.6,
+"end": 368.0,
+"text": "discussing it right now. It's hot. I"
+},
+{
+"start": 365.759,
+"end": 370.0,
+"text": "have other stuff I'm taking care of, but"
+},
+{
+"start": 368.0,
+"end": 371.6,
+"text": "you want your wallet, correct? Yes, I"
+},
+{
+"start": 370.0,
+"end": 373.36,
+"text": "need my wallet. Is this your phone? You"
+},
+{
+"start": 371.6,
+"end": 375.36,
+"text": "want that, too? Yes. Do you have any"
+},
+{
+"start": 373.36,
+"end": 376.56,
+"text": "property on that car that yours that you"
+},
+{
+"start": 375.36,
+"end": 378.24,
+"text": "want? Like, do you have a purse or"
+},
+{
+"start": 376.56,
+"end": 379.68,
+"text": "anything in the car? Your phone's in the"
+},
+{
+"start": 378.24,
+"end": 383.36,
+"text": "car and do you have like a purse or"
+},
+{
+"start": 379.68,
+"end": 384.72,
+"text": "anything like that? We're towing it."
+},
+{
+"start": 383.36,
+"end": 386.0,
+"text": "But I mean, if you have like a purse or"
+},
+{
+"start": 384.72,
+"end": 388.96,
+"text": "something in there, I will get that out"
+},
+{
+"start": 386.0,
+"end": 390.56,
+"text": "and take that with you. Sorry, bless."
+},
+{
+"start": 388.96,
+"end": 392.4,
+"text": "Your whole bag. Okay, we'll get that and"
+},
+{
+"start": 390.56,
+"end": 394.24,
+"text": "bring it with you. Okay. While Kimberly"
+},
+{
+"start": 392.4,
+"end": 396.4,
+"text": "and Shenton unknowingly screwed"
+},
+{
+"start": 394.24,
+"end": 398.24,
+"text": "themselves over, their victim was left"
+},
+{
+"start": 396.4,
+"end": 400.639,
+"text": "with dealing with the aftermath of"
+},
+{
+"start": 398.24,
+"end": 402.72,
+"text": "identity theft. Unexpected situations"
+},
+{
+"start": 400.639,
+"end": 404.88,
+"text": "like this can happen to anyone. And if"
+},
+{
+"start": 402.72,
+"end": 407.199,
+"text": "it ever happens to you, having someone"
+},
+{
+"start": 404.88,
+"end": 409.6,
+"text": "ready to fight for you makes all the"
+},
+{
+"start": 407.199,
+"end": 411.919,
+"text": "difference. Seriously injured in an"
+},
+{
+"start": 409.6,
+"end": 413.6,
+"text": "accident? Medical bills piling up."
+},
+{
+"start": 411.919,
+"end": 415.919,
+"text": "Insurance companies often give you the"
+},
+{
+"start": 413.6,
+"end": 418.4,
+"text": "runaround. It's a nightmare scenario too"
+},
+{
+"start": 415.919,
+"end": 420.88,
+"text": "many face. Fighting insurers alone can"
+},
+{
+"start": 418.4,
+"end": 423.52,
+"text": "be frustrating. Lowball offers, endless"
+},
+{
+"start": 420.88,
+"end": 425.36,
+"text": "paperwork, and delays. You deserve"
+},
+{
+"start": 423.52,
+"end": 427.199,
+"text": "better. That's where today's sponsor,"
+},
+{
+"start": 425.36,
+"end": 429.039,
+"text": "Morgan and Morgan, comes in. As"
+},
+{
+"start": 427.199,
+"end": 431.199,
+"text": "America's largest personal injury law"
+},
+{
+"start": 429.039,
+"end": 434.16,
+"text": "firm, Morgan and Morgan, has over 100"
+},
+{
+"start": 431.199,
+"end": 435.599,
+"text": "offices and 1,000 dedicated lawyers, all"
+},
+{
+"start": 434.16,
+"end": 437.44,
+"text": "working to make sure you get the"
+},
+{
+"start": 435.599,
+"end": 439.68,
+"text": "compensation you deserve if you become"
+},
+{
+"start": 437.44,
+"end": 441.36,
+"text": "their client. With over $20 billion"
+},
+{
+"start": 439.68,
+"end": 443.28,
+"text": "recovered and three million clients"
+},
+{
+"start": 441.36,
+"end": 445.12,
+"text": "helped, their track record speaks for"
+},
+{
+"start": 443.28,
+"end": 447.039,
+"text": "itself. From car accidents to"
+},
+{
+"start": 445.12,
+"end": 448.8,
+"text": "malpractice and defective products,"
+},
+{
+"start": 447.039,
+"end": 450.88,
+"text": "their attorneys are ready to fight for"
+},
+{
+"start": 448.8,
+"end": 452.8,
+"text": "you if you become their client. What"
+},
+{
+"start": 450.88,
+"end": 454.72,
+"text": "sets Morgan and Morgan apart? You can"
+},
+{
+"start": 452.8,
+"end": 456.8,
+"text": "submit your claim in just eight clicks"
+},
+{
+"start": 454.72,
+"end": 459.28,
+"text": "from the comfort of your couch. No"
+},
+{
+"start": 456.8,
+"end": 462.0,
+"text": "signup fees, and you only pay if they"
+},
+{
+"start": 459.28,
+"end": 462.8,
+"text": "win your case. It's that simple. You can"
+},
+{
+"start": 462.0,
+"end": 464.0,
+"text": "just head over to"
+},
+{
+"start": 462.8,
+"end": 466.479,
+"text": "www.forthepeople.com/codeblcam"
+},
+{
+"start": 464.0,
+"end": 468.4,
+"text": "forthepeople.com/codebluecam"
+},
+{
+"start": 466.479,
+"end": 470.0,
+"text": "found in the description or by scanning"
+},
+{
+"start": 468.4,
+"end": 471.84,
+"text": "the QR code on your screen from your"
+},
+{
+"start": 470.0,
+"end": 473.599,
+"text": "phone's camera. You can fill out your"
+},
+{
+"start": 471.84,
+"end": 478.36,
+"text": "details and their team will take it from"
+},
+{
+"start": 473.599,
+"end": 478.36,
+"text": "there. No hassle, no stress."
+},
+{
+"start": 479.52,
+"end": 483.52,
+"text": "Inside their rental car, detectives"
+},
+{
+"start": 481.28,
+"end": 485.84,
+"text": "found Kimberly's purse containing a fake"
+},
+{
+"start": 483.52,
+"end": 487.36,
+"text": "ID in the victim's name. I think it's my"
+},
+{
+"start": 485.84,
+"end": 489.199,
+"text": "husband has his wallet. Okay, that's"
+},
+{
+"start": 487.36,
+"end": 490.4,
+"text": "your husband. Okay. She says she has her"
+},
+{
+"start": 489.199,
+"end": 492.0,
+"text": "bag in there, but she doesn't need it if"
+},
+{
+"start": 490.4,
+"end": 493.68,
+"text": "her husband has his wallet. She wants to"
+},
+{
+"start": 492.0,
+"end": 495.44,
+"text": "leave her purse in the bag that we're in"
+},
+{
+"start": 493.68,
+"end": 496.8,
+"text": "the car that we're telling. All right."
+},
+{
+"start": 495.44,
+"end": 499.52,
+"text": "Wouldn't if I was her, but I mean it's"
+},
+{
+"start": 496.8,
+"end": 502.24,
+"text": "going with her property. There you have"
+},
+{
+"start": 499.52,
+"end": 503.28,
+"text": "sir. Or I can check for fit. I'm just"
+},
+{
+"start": 502.24,
+"end": 505.12,
+"text": "going to roll your sleeve up a little"
+},
+{
+"start": 503.28,
+"end": 506.879,
+"text": "bit. Unfortunately, they are metal. I"
+},
+{
+"start": 505.12,
+"end": 509.36,
+"text": "know. So, they're not going to be the"
+},
+{
+"start": 506.879,
+"end": 511.68,
+"text": "most comfortable. So, strange, you know,"
+},
+{
+"start": 509.36,
+"end": 513.519,
+"text": "being detained and not being arrested."
+},
+{
+"start": 511.68,
+"end": 518.32,
+"text": "Well, not the lead investigator. Who's"
+},
+{
+"start": 513.519,
+"end": 520.959,
+"text": "the lead? That one. The lady."
+},
+{
+"start": 518.32,
+"end": 522.24,
+"text": "Uh, the vehicle is being towed. So, you"
+},
+{
+"start": 520.959,
+"end": 524.0,
+"text": "want your purse, I assume, or do you"
+},
+{
+"start": 522.24,
+"end": 526.64,
+"text": "want to go to the toe company? I'm going"
+},
+{
+"start": 524.0,
+"end": 528.48,
+"text": "to take your purse. They can keep"
+},
+{
+"start": 526.64,
+"end": 530.8,
+"text": "everything along if my husband doesn't"
+},
+{
+"start": 528.48,
+"end": 533.12,
+"text": "want it. Okay. I'm not I'm not going to"
+},
+{
+"start": 530.8,
+"end": 534.72,
+"text": "leave a purse in a in a rental car. It's"
+},
+{
+"start": 533.12,
+"end": 536.0,
+"text": "going to go back to the rental. What"
+},
+{
+"start": 534.72,
+"end": 537.839,
+"text": "will happen is the tow truck will come"
+},
+{
+"start": 536.0,
+"end": 540.56,
+"text": "and get it. Then, six rental will come"
+},
+{
+"start": 537.839,
+"end": 543.04,
+"text": "take the car from the rental place or"
+},
+{
+"start": 540.56,
+"end": 544.32,
+"text": "the sorry, from the toward. So, then who"
+},
+{
+"start": 543.04,
+"end": 545.6,
+"text": "knows where your purse is going to be."
+},
+{
+"start": 544.32,
+"end": 547.279,
+"text": "It will go with you with your property."
+},
+{
+"start": 545.6,
+"end": 548.32,
+"text": "We're not keeping it. It's going with"
+},
+{
+"start": 547.279,
+"end": 552.16,
+"text": "you."
+},
+{
+"start": 548.32,
+"end": 554.8,
+"text": "So why why is it being returned? Because"
+},
+{
+"start": 552.16,
+"end": 556.0,
+"text": "you both are getting arrested, so I"
+},
+{
+"start": 554.8,
+"end": 558.64,
+"text": "can't leave that car on the side of the"
+},
+{
+"start": 556.0,
+"end": 560.24,
+"text": "road. No, I mean I understand it getting"
+},
+{
+"start": 558.64,
+"end": 561.839,
+"text": "pull up. Okay. You didn't find a"
+},
+{
+"start": 560.24,
+"end": 563.6,
+"text": "registration, dude. Oh, okay. She's"
+},
+{
+"start": 561.839,
+"end": 564.959,
+"text": "gone. Hey, what's your name then?"
+},
+{
+"start": 563.6,
+"end": 566.16,
+"text": "Distance. Oh, I was just trying to be"
+},
+{
+"start": 564.959,
+"end": 567.519,
+"text": "polite cuz I was going to ask you where"
+},
+{
+"start": 566.16,
+"end": 569.6,
+"text": "the registration was. If you know where"
+},
+{
+"start": 567.519,
+"end": 573.519,
+"text": "it is. Okay. That has nothing to do with"
+},
+{
+"start": 569.6,
+"end": 576.08,
+"text": "case. It's just I got to throw this out."
+},
+{
+"start": 573.519,
+"end": 579.76,
+"text": "Yeah. Right in here. You are recording,"
+},
+{
+"start": 576.08,
+"end": 581.2,
+"text": "right? Yeah. Okay, we all he wasn't a"
+},
+{
+"start": 579.76,
+"end": 582.8,
+"text": "sergeant. No, I'm not a sergeant. I"
+},
+{
+"start": 581.2,
+"end": 587.08,
+"text": "asked you. He asked if I was a sergeant."
+},
+{
+"start": 582.8,
+"end": 587.08,
+"text": "No, I said if you want rip out it,"
+},
+{
+"start": 593.04,
+"end": 598.32,
+"text": "dude. It's crazy, man. I scanned it as"
+},
+{
+"start": 595.6,
+"end": 599.519,
+"text": "the customer refused it. So, do whatever"
+},
+{
+"start": 598.32,
+"end": 600.8,
+"text": "you want to do. All right. And just so"
+},
+{
+"start": 599.519,
+"end": 601.839,
+"text": "you know, if anybody ever asks what"
+},
+{
+"start": 600.8,
+"end": 603.6,
+"text": "happened to the package, you're on video"
+},
+{
+"start": 601.839,
+"end": 605.839,
+"text": "of me taking it. So, you're good. If you"
+},
+{
+"start": 603.6,
+"end": 606.88,
+"text": "need me to sign anything, I will. I"
+},
+{
+"start": 605.839,
+"end": 608.48,
+"text": "mean, but if you want to call your boss"
+},
+{
+"start": 606.88,
+"end": 609.92,
+"text": "and say, \"Hey, Sergeant Decker took it.\""
+},
+{
+"start": 608.48,
+"end": 610.959,
+"text": "Yeah. I mean, I just don't want you to"
+},
+{
+"start": 609.92,
+"end": 612.24,
+"text": "get in trouble. Can I just take a"
+},
+{
+"start": 610.959,
+"end": 613.6,
+"text": "picture of the Yeah, absolutely, man."
+},
+{
+"start": 612.24,
+"end": 614.72,
+"text": "Just I mean, I just don't want you to"
+},
+{
+"start": 613.6,
+"end": 616.399,
+"text": "get in trouble. Yeah. Here, let me let"
+},
+{
+"start": 614.72,
+"end": 617.36,
+"text": "me call him real quick. Sorry. No, man."
+},
+{
+"start": 616.399,
+"end": 618.399,
+"text": "I just don't want you to get in trouble"
+},
+{
+"start": 617.36,
+"end": 619.36,
+"text": "cuz I don't know. I don't want you"
+},
+{
+"start": 618.399,
+"end": 620.88,
+"text": "getting like at the end of the day and"
+},
+{
+"start": 619.36,
+"end": 622.72,
+"text": "then be like, \"All right, give us that"
+},
+{
+"start": 620.88,
+"end": 624.959,
+"text": "cell phone. You're hiding. You're hiding"
+},
+{
+"start": 622.72,
+"end": 627.2,
+"text": "your packages.\" Oh my god, people are"
+},
+{
+"start": 624.959,
+"end": 629.839,
+"text": "nuts. Thank you. No, thank you, man. You"
+},
+{
+"start": 627.2,
+"end": 631.279,
+"text": "like Have a good one. Made gave me some"
+},
+{
+"start": 629.839,
+"end": 633.76,
+"text": "excitement this morning. What's up,"
+},
+{
+"start": 631.279,
+"end": 635.76,
+"text": "buddy? Uh, hey. Um, I obviously refused"
+},
+{
+"start": 633.76,
+"end": 638.24,
+"text": "the package at the customer's house, but"
+},
+{
+"start": 635.76,
+"end": 639.92,
+"text": "the police officers would like to have"
+},
+{
+"start": 638.24,
+"end": 641.519,
+"text": "it. So, obviously, do you want me to"
+},
+{
+"start": 639.92,
+"end": 643.839,
+"text": "scan it out or just give it to him as"
+},
+{
+"start": 641.519,
+"end": 645.519,
+"text": "refused? Cuz he said he don't he he said"
+},
+{
+"start": 643.839,
+"end": 647.519,
+"text": "he doesn't mind signing for it. I don't"
+},
+{
+"start": 645.519,
+"end": 650.0,
+"text": "know. I don't know how that works. Does"
+},
+{
+"start": 647.519,
+"end": 651.76,
+"text": "he want does he need the package? The"
+},
+{
+"start": 650.0,
+"end": 653.44,
+"text": "other thing I can do is I can open this"
+},
+{
+"start": 651.76,
+"end": 655.2,
+"text": "up real quick. Make sure that there are"
+},
+{
+"start": 653.44,
+"end": 656.0,
+"text": "actually phones in here. Okay. That's"
+},
+{
+"start": 655.2,
+"end": 657.839,
+"text": "the only reason why I'm taking the"
+},
+{
+"start": 656.0,
+"end": 659.36,
+"text": "package. Here, let me just So, here I'll"
+},
+{
+"start": 657.839,
+"end": 661.519,
+"text": "put you on speaker. Hey, the only reason"
+},
+{
+"start": 659.36,
+"end": 663.6,
+"text": "why we're seizing the package is that"
+},
+{
+"start": 661.519,
+"end": 666.0,
+"text": "way nobody can say that it's just an"
+},
+{
+"start": 663.6,
+"end": 667.76,
+"text": "empty box. Okay. I mean, we can hold it"
+},
+{
+"start": 666.0,
+"end": 669.76,
+"text": "here. I just don't know because that"
+},
+{
+"start": 667.76,
+"end": 672.079,
+"text": "usually runs through our security, not"
+},
+{
+"start": 669.76,
+"end": 673.839,
+"text": "like supervisors. Okay. So, can we do"
+},
+{
+"start": 672.079,
+"end": 675.279,
+"text": "this? I'll leave the package with him."
+},
+{
+"start": 673.839,
+"end": 677.519,
+"text": "And if you don't mind, if I can come"
+},
+{
+"start": 675.279,
+"end": 679.2,
+"text": "down this afternoon or tomorrow, open it"
+},
+{
+"start": 677.519,
+"end": 680.56,
+"text": "up, take pictures of the phones, and"
+},
+{
+"start": 679.2,
+"end": 682.56,
+"text": "then you guys can keep the package."
+},
+{
+"start": 680.56,
+"end": 683.68,
+"text": "Yeah. That's our problem. Okay. I just"
+},
+{
+"start": 682.56,
+"end": 685.04,
+"text": "got to prove that there's phones in"
+},
+{
+"start": 683.68,
+"end": 687.36,
+"text": "there. Like me and you both know that"
+},
+{
+"start": 685.04,
+"end": 688.8,
+"text": "there is, but somebody else may be"
+},
+{
+"start": 687.36,
+"end": 690.16,
+"text": "saying, \"No, there's not. I'll come do"
+},
+{
+"start": 688.8,
+"end": 691.6,
+"text": "it down there at the office.\" All right."
+},
+{
+"start": 690.16,
+"end": 693.2,
+"text": "Thank you very much. We'll swing by"
+},
+{
+"start": 691.6,
+"end": 696.0,
+"text": "later on today. What What time do you"
+},
+{
+"start": 693.2,
+"end": 698.48,
+"text": "end up back? Man, like 7. So, I'm coming"
+},
+{
+"start": 696.0,
+"end": 700.0,
+"text": "by tomorrow."
+},
+{
+"start": 698.48,
+"end": 701.519,
+"text": "No. Sorry about that. No, it's okay. No,"
+},
+{
+"start": 700.0,
+"end": 703.36,
+"text": "I don't want you anybody to get I don't"
+},
+{
+"start": 701.519,
+"end": 705.519,
+"text": "I don't trouble. I never run out. We've"
+},
+{
+"start": 703.36,
+"end": 707.04,
+"text": "had it go both ways. Oh, good. But I"
+},
+{
+"start": 705.519,
+"end": 709.36,
+"text": "appreciate you, man. Thank you."
+},
+{
+"start": 707.04,
+"end": 711.12,
+"text": "Subsequently, Shenton and Kimberly were"
+},
+{
+"start": 709.36,
+"end": 714.88,
+"text": "transported to the sheriff's office to"
+},
+{
+"start": 711.12,
+"end": 714.88,
+"text": "be interviewed separately."
+},
+{
+"start": 728.399,
+"end": 731.519,
+"text": "Shinton, is that your name? I don't"
+},
+{
+"start": 730.399,
+"end": 733.279,
+"text": "answer questions. So, you're not going"
+},
+{
+"start": 731.519,
+"end": 734.72,
+"text": "to answer any questions? Why? I don't"
+},
+{
+"start": 733.279,
+"end": 736.88,
+"text": "know. I don't know what the situation"
+},
+{
+"start": 734.72,
+"end": 738.959,
+"text": "is. No one said anything to me. Okay."
+},
+{
+"start": 736.88,
+"end": 741.519,
+"text": "Well, that's what we're in here going to"
+},
+{
+"start": 738.959,
+"end": 742.72,
+"text": "talk about. Nothing to discuss. All"
+},
+{
+"start": 741.519,
+"end": 744.32,
+"text": "right. All right, I'm going to read you"
+},
+{
+"start": 742.72,
+"end": 745.6,
+"text": "your Miranda warnings real quick and"
+},
+{
+"start": 744.32,
+"end": 747.279,
+"text": "then if you decide that you don't want"
+},
+{
+"start": 745.6,
+"end": 748.8,
+"text": "to, you have the right to remain silent."
+},
+{
+"start": 747.279,
+"end": 750.399,
+"text": "Anything you say can you have the right"
+},
+{
+"start": 748.8,
+"end": 751.92,
+"text": "to talk to a lawyer and have them and"
+},
+{
+"start": 750.399,
+"end": 754.24,
+"text": "you can decide at any time to exercise"
+},
+{
+"start": 751.92,
+"end": 756.48,
+"text": "these rights. Exercise it right away."
+},
+{
+"start": 754.24,
+"end": 759.36,
+"text": "Pardon me? Exercise the name. Okay. You"
+},
+{
+"start": 756.48,
+"end": 761.2,
+"text": "don't want to you don't Okay. Um well, I"
+},
+{
+"start": 759.36,
+"end": 762.959,
+"text": "could still get your basic information."
+},
+{
+"start": 761.2,
+"end": 764.48,
+"text": "So, your name? I don't want to take"
+},
+{
+"start": 762.959,
+"end": 766.48,
+"text": "questions at all. So, you're going to be"
+},
+{
+"start": 764.48,
+"end": 768.399,
+"text": "booked in under John Doe and sit there"
+},
+{
+"start": 766.48,
+"end": 770.16,
+"text": "until you're not going to get a bond."
+},
+{
+"start": 768.399,
+"end": 771.36,
+"text": "We're not being arrested for Okay. Well,"
+},
+{
+"start": 770.16,
+"end": 773.279,
+"text": "well, that's what we were in here to"
+},
+{
+"start": 771.36,
+"end": 774.56,
+"text": "discuss. But you're being difficult. I'm"
+},
+{
+"start": 773.279,
+"end": 776.399,
+"text": "being difficult because I asked your"
+},
+{
+"start": 774.56,
+"end": 778.24,
+"text": "name. My rights, right? I read you your"
+},
+{
+"start": 776.399,
+"end": 779.519,
+"text": "rights and I and I and I choose to"
+},
+{
+"start": 778.24,
+"end": 781.68,
+"text": "exercise my right. So, what's wrong with"
+},
+{
+"start": 779.519,
+"end": 783.519,
+"text": "that? What's your name? But you just"
+},
+{
+"start": 781.68,
+"end": 784.56,
+"text": "said not asking you about but I'm not"
+},
+{
+"start": 783.519,
+"end": 786.16,
+"text": "asking you about the crime. I'm not"
+},
+{
+"start": 784.56,
+"end": 788.399,
+"text": "being disrespectful, right? I'm just"
+},
+{
+"start": 786.16,
+"end": 789.92,
+"text": "communicating. Right. Okay. You read me"
+},
+{
+"start": 788.399,
+"end": 792.16,
+"text": "the right, right? You're in here for a"
+},
+{
+"start": 789.92,
+"end": 794.639,
+"text": "multitude of felonies. Me? Okay. Yes."
+},
+{
+"start": 792.16,
+"end": 796.399,
+"text": "Yes. So, including scheme to defraud."
+},
+{
+"start": 794.639,
+"end": 797.44,
+"text": "So, we were going to discuss it, but you"
+},
+{
+"start": 796.399,
+"end": 800.28,
+"text": "don't want to discuss it, so we're not"
+},
+{
+"start": 797.44,
+"end": 802.24,
+"text": "going to."
+},
+{
+"start": 800.28,
+"end": 803.519,
+"text": "[Music]"
+},
+{
+"start": 802.24,
+"end": 805.04,
+"text": "Have the right to remain silent."
+},
+{
+"start": 803.519,
+"end": 806.48,
+"text": "Anything you say can and will be used"
+},
+{
+"start": 805.04,
+"end": 807.44,
+"text": "against you according to law. Okay. With"
+},
+{
+"start": 806.48,
+"end": 808.72,
+"text": "your rights in mind, do you want to talk"
+},
+{
+"start": 807.44,
+"end": 811.519,
+"text": "to me? Your charges are going to be"
+},
+{
+"start": 808.72,
+"end": 813.2,
+"text": "schemed to defraud, grand theft, and"
+},
+{
+"start": 811.519,
+"end": 815.04,
+"text": "criminal use of personal identification"
+},
+{
+"start": 813.2,
+"end": 817.12,
+"text": "information. Back in September, you were"
+},
+{
+"start": 815.04,
+"end": 821.12,
+"text": "in Martin County doing the same thing"
+},
+{
+"start": 817.12,
+"end": 823.36,
+"text": "that you're doing now. Do you remember?"
+},
+{
+"start": 821.12,
+"end": 825.04,
+"text": "I have you on video here. So, what are"
+},
+{
+"start": 823.36,
+"end": 826.88,
+"text": "you doing in Martin County right now? I"
+},
+{
+"start": 825.04,
+"end": 828.72,
+"text": "was traveling with my husband. Going"
+},
+{
+"start": 826.88,
+"end": 831.44,
+"text": "where? What were you doing when you were"
+},
+{
+"start": 828.72,
+"end": 833.36,
+"text": "approaching the UPS driver? Um, I just"
+},
+{
+"start": 831.44,
+"end": 835.839,
+"text": "exited my car. I was not approaching"
+},
+{
+"start": 833.36,
+"end": 838.16,
+"text": "anyone yet. You were you you were"
+},
+{
+"start": 835.839,
+"end": 840.8,
+"text": "walking up to his truck. I was walking."
+},
+{
+"start": 838.16,
+"end": 843.279,
+"text": "I wasn't walking to anyone descriptive."
+},
+{
+"start": 840.8,
+"end": 844.48,
+"text": "Why were you walking? I mean, if I"
+},
+{
+"start": 843.279,
+"end": 846.24,
+"text": "What's holding you back from being"
+},
+{
+"start": 844.48,
+"end": 847.36,
+"text": "honest with me? You're you're going"
+},
+{
+"start": 846.24,
+"end": 850.56,
+"text": "you're you're getting booked on the"
+},
+{
+"start": 847.36,
+"end": 852.72,
+"text": "charger anyway. So, okay. I just get my"
+},
+{
+"start": 850.56,
+"end": 854.72,
+"text": "lawyer or an appointed lawyer then."
+},
+{
+"start": 852.72,
+"end": 857.04,
+"text": "Okay."
+},
+{
+"start": 854.72,
+"end": 859.68,
+"text": "We need to take him to the jail. Let's"
+},
+{
+"start": 857.04,
+"end": 862.639,
+"text": "get a picture real quick."
+},
+{
+"start": 859.68,
+"end": 865.12,
+"text": "Is that a mocha picture? No."
+},
+{
+"start": 862.639,
+"end": 867.279,
+"text": "Ready? Mhm. You guys are going to look"
+},
+{
+"start": 865.12,
+"end": 868.72,
+"text": "up."
+},
+{
+"start": 867.279,
+"end": 871.12,
+"text": "Why do you look all over? Yeah, because"
+},
+{
+"start": 868.72,
+"end": 875.24,
+"text": "I wonder what the picture for. It's for"
+},
+{
+"start": 871.12,
+"end": 875.24,
+"text": "you uh are stuck in the file."
+},
+{
+"start": 876.24,
+"end": 881.12,
+"text": "As a result, Kimberly was charged with"
+},
+{
+"start": 878.24,
+"end": 883.92,
+"text": "felony counts of scheme to defraud,"
+},
+{
+"start": 881.12,
+"end": 885.6,
+"text": "grand theft, criminal use of personal ID"
+},
+{
+"start": 883.92,
+"end": 887.92,
+"text": "information, and possession of"
+},
+{
+"start": 885.6,
+"end": 889.839,
+"text": "fictitious driver's license. While"
+},
+{
+"start": 887.92,
+"end": 892.48,
+"text": "Shenton was only charged with felony"
+},
+{
+"start": 889.839,
+"end": 894.24,
+"text": "scheme to fraud, and grand theft."
+},
+{
+"start": 892.48,
+"end": 897.6,
+"text": "Ultimately, they were released the"
+},
+{
+"start": 894.24,
+"end": 900.24,
+"text": "following day on a $10,000 and $5,000"
+},
+{
+"start": 897.6,
+"end": 902.16,
+"text": "shity bond."
+},
+{
+"start": 900.24,
+"end": 904.399,
+"text": "If your wardrobe starting to look like"
+},
+{
+"start": 902.16,
+"end": 907.12,
+"text": "evidence from a cold case, it's time for"
+},
+{
+"start": 904.399,
+"end": 909.92,
+"text": "a refresh. Head over to codbluecam.com"
+},
+{
+"start": 907.12,
+"end": 913.959,
+"text": "and pick up a new tea, hoodie, or one of"
+},
+{
+"start": 909.92,
+"end": 913.959,
+"text": "our many apparel options."
+},
+{
+"start": 914.89,
+"end": 921.97,
+"text": "[Music]"
+}
+]
+},
+"JMX-tiuMAmo": {
+"source": "auto",
+"cues": [
+{
+"start": 0.68,
+"end": 5.44,
+"text": "The day after, I received another phone"
+},
+{
+"start": 3.7199999999999998,
+"end": 7.08,
+"text": "call. It was from the Rogers."
+},
+{
+"start": 5.44,
+"end": 9.28,
+"text": ">> That was the beginning of Shamim"
+},
+{
+"start": 7.08,
+"end": 11.24,
+"text": "Rahimi's troubles. A phone call from"
+},
+{
+"start": 9.28,
+"end": 13.68,
+"text": "someone claiming they were a Rogers"
+},
+{
+"start": 11.24,
+"end": 16.24,
+"text": "representative, letting her know her new"
+},
+{
+"start": 13.68,
+"end": 18.68,
+"text": "phone she just ordered would be delayed."
+},
+{
+"start": 16.24,
+"end": 21.32,
+"text": ">> He had fully accessed into my"
+},
+{
+"start": 18.68,
+"end": 23.8,
+"text": "information. For this reason, I've never"
+},
+{
+"start": 21.32,
+"end": 26.32,
+"text": "questioned him or I've never doubt that"
+},
+{
+"start": 23.8,
+"end": 27.12,
+"text": "he was not like a Rogers employee that"
+},
+{
+"start": 26.32,
+"end": 29.16,
+"text": "who called me."
+},
+{
+"start": 27.12,
+"end": 31.88,
+"text": ">> Shamim says she received a call every"
+},
+{
+"start": 29.16,
+"end": 33.8,
+"text": "couple of days from the same individual."
+},
+{
+"start": 31.88,
+"end": 35.56,
+"text": "When the phone was eventually shipped,"
+},
+{
+"start": 33.8,
+"end": 37.68,
+"text": "Shamim says the caller knew when the"
+},
+{
+"start": 35.56,
+"end": 39.68,
+"text": "phone was scheduled to arrive."
+},
+{
+"start": 37.68,
+"end": 40.92,
+"text": ">> He knew even before me that the phone"
+},
+{
+"start": 39.68,
+"end": 42.8,
+"text": "arrived at my place."
+},
+{
+"start": 40.92,
+"end": 45.72,
+"text": ">> When she received her new device, the"
+},
+{
+"start": 42.8,
+"end": 48.08,
+"text": "calls continued. Shamim says that same"
+},
+{
+"start": 45.72,
+"end": 50.92,
+"text": "caller had access to her contract and"
+},
+{
+"start": 48.08,
+"end": 53.12,
+"text": "billing details. She says he eventually"
+},
+{
+"start": 50.92,
+"end": 55.88,
+"text": "convinced her to courier the phone back"
+},
+{
+"start": 53.12,
+"end": 58.24,
+"text": "to Rogers so both her phone numbers"
+},
+{
+"start": 55.88,
+"end": 60.56,
+"text": "could be combined under one account."
+},
+{
+"start": 58.24,
+"end": 62.88,
+"text": "Shamim says she was emailed a prepaid"
+},
+{
+"start": 60.56,
+"end": 65.6,
+"text": "UPS shipping label. She dropped off the"
+},
+{
+"start": 62.88,
+"end": 67.32,
+"text": "phone at the UPS store, all the while"
+},
+{
+"start": 65.6,
+"end": 69.76,
+"text": "thinking she was sending the phone back"
+},
+{
+"start": 67.32,
+"end": 71.96,
+"text": "to Rogers. But after talking with a"
+},
+{
+"start": 69.76,
+"end": 74.72,
+"text": "trusted family member, she became"
+},
+{
+"start": 71.96,
+"end": 77.4,
+"text": "concerned. Shamim says she contacted"
+},
+{
+"start": 74.72,
+"end": 80.84,
+"text": "Rogers to open up a fraud investigation"
+},
+{
+"start": 77.4,
+"end": 82.76,
+"text": "and filed a police report. Still, Rogers"
+},
+{
+"start": 80.84,
+"end": 84.48,
+"text": "rejected her claim stating it was"
+},
+{
+"start": 82.76,
+"end": 86.92,
+"text": "outside the scope of its fraud"
+},
+{
+"start": 84.48,
+"end": 88.92,
+"text": "management support team and that any"
+},
+{
+"start": 86.92,
+"end": 91.6,
+"text": "actions taken with a device after"
+},
+{
+"start": 88.92,
+"end": 92.44,
+"text": "purchase are not the responsibility of"
+},
+{
+"start": 91.6,
+"end": 94.2,
+"text": "Rogers."
+},
+{
+"start": 92.44,
+"end": 95.16,
+"text": ">> How they cannot protect even my"
+},
+{
+"start": 94.2,
+"end": 97.28,
+"text": "information?"
+},
+{
+"start": 95.16,
+"end": 99.24,
+"text": ">> Rogers told Consumer Matters there was"
+},
+{
+"start": 97.28,
+"end": 101.88,
+"text": "no record of Shamim's account being"
+},
+{
+"start": 99.24,
+"end": 103.84,
+"text": "breached and stated in part, \"We"
+},
+{
+"start": 101.88,
+"end": 105.64,
+"text": "actively share information on how to"
+},
+{
+"start": 103.84,
+"end": 108.2,
+"text": "stay protected against fraudulent"
+},
+{
+"start": 105.64,
+"end": 110.56,
+"text": "activity, including return scams"
+},
+{
+"start": 108.2,
+"end": 112.4,
+"text": "targeting consumers globally and across"
+},
+{
+"start": 110.56,
+"end": 114.48,
+"text": "industries.\""
+},
+{
+"start": 112.4,
+"end": 116.44,
+"text": "Rogers also telling us the shipping box"
+},
+{
+"start": 114.48,
+"end": 119.76,
+"text": "that contained the device Shamim had"
+},
+{
+"start": 116.44,
+"end": 121.92,
+"text": "ordered included a physical paper insert"
+},
+{
+"start": 119.76,
+"end": 124.84,
+"text": "warning about fraudsters impersonating"
+},
+{
+"start": 121.92,
+"end": 127.44,
+"text": "Rogers employees and confirmed Shamim"
+},
+{
+"start": 124.84,
+"end": 130.16,
+"text": "had shipped the package to a non-Rogers"
+},
+{
+"start": 127.44,
+"end": 133.2,
+"text": "address in Mississauga. Cybersecurity"
+},
+{
+"start": 130.16,
+"end": 135.84,
+"text": "expert Claudio Popa says never trust"
+},
+{
+"start": 133.2,
+"end": 138.44,
+"text": "unsolicited calls. The first step to"
+},
+{
+"start": 135.84,
+"end": 140.959,
+"text": "avoid being scammed is to contact your"
+},
+{
+"start": 138.44,
+"end": 142.92,
+"text": "provider directly using the official"
+},
+{
+"start": 140.959,
+"end": 145.32,
+"text": "number on your monthly statement."
+},
+{
+"start": 142.92,
+"end": 147.56,
+"text": ">> You need to be able to call them at a"
+},
+{
+"start": 145.32,
+"end": 149.88,
+"text": "number that you trust, at a Rogers"
+},
+{
+"start": 147.56,
+"end": 152.48,
+"text": "number that you trust, and verify that"
+},
+{
+"start": 149.88,
+"end": 154.76,
+"text": "they exist there on their payroll."
+},
+{
+"start": 152.48,
+"end": 156.68,
+"text": ">> Rogers says it's crediting Shamim for"
+},
+{
+"start": 154.76,
+"end": 158.959,
+"text": "her wireless services during the fraud"
+},
+{
+"start": 156.68,
+"end": 161.6,
+"text": "investigation, but she's still left"
+},
+{
+"start": 158.959,
+"end": 163.36,
+"text": "paying hundreds of dollars for a phone"
+},
+{
+"start": 161.6,
+"end": 164.28,
+"text": "that ended up in the hands of a"
+},
+{
+"start": 163.36,
+"end": 169.04,
+"text": "fraudster."
+},
+{
+"start": 164.28,
+"end": 169.04,
+"text": ">> I feel just like so bad and so trapped."
+}
+]
+},
+"Wu5o8v5ygfM": {
+"source": "auto",
+"cues": [
+{
+"start": 0.0,
+"end": 4.5600000000000005,
+"text": "seemed legitimate to me. When Breanna"
+},
+{
+"start": 2.36,
+"end": 7.0,
+"text": "McKay got a call in March from someone"
+},
+{
+"start": 4.5600000000000005,
+"end": 9.4,
+"text": "claiming to be from Rogers offering a"
+},
+{
+"start": 7.0,
+"end": 11.76,
+"text": "promotion for a cheaper phone plan and"
+},
+{
+"start": 9.4,
+"end": 13.64,
+"text": "free iPad, she didn't think twice. I've"
+},
+{
+"start": 11.76,
+"end": 15.04,
+"text": "gotten a free iPad from them in the"
+},
+{
+"start": 13.64,
+"end": 18.24,
+"text": "past."
+},
+{
+"start": 15.04,
+"end": 21.28,
+"text": "Um so, I agreed to to it. They didn't"
+},
+{
+"start": 18.24,
+"end": 23.12,
+"text": "ask for any information on my end. They"
+},
+{
+"start": 21.28,
+"end": 25.48,
+"text": "walked her through how to sign up on the"
+},
+{
+"start": 23.12,
+"end": 27.64,
+"text": "Rogers app. A couple days later, the"
+},
+{
+"start": 25.48,
+"end": 29.6,
+"text": "iPad arrived in the mail followed by a"
+},
+{
+"start": 27.64,
+"end": 31.48,
+"text": "call from someone else claiming to be a"
+},
+{
+"start": 29.6,
+"end": 33.68,
+"text": "Rogers employee, this time from the"
+},
+{
+"start": 31.48,
+"end": 35.6,
+"text": "activation department. McKay says they"
+},
+{
+"start": 33.68,
+"end": 37.36,
+"text": "told her they were very sorry, but"
+},
+{
+"start": 35.6,
+"end": 39.72,
+"text": "there'd been an error and she actually"
+},
+{
+"start": 37.36,
+"end": 41.84,
+"text": "has to pay for a data plan on the iPad,"
+},
+{
+"start": 39.72,
+"end": 43.96,
+"text": "but the fix was simple. They said that"
+},
+{
+"start": 41.84,
+"end": 46.24,
+"text": "if I didn't want to pay the data plan"
+},
+{
+"start": 43.96,
+"end": 48.92,
+"text": "that I'd have to return the iPad."
+},
+{
+"start": 46.24,
+"end": 51.52,
+"text": "Um so, they sent me a email that had a"
+},
+{
+"start": 48.92,
+"end": 53.72,
+"text": "return label. Once she shipped the iPad,"
+},
+{
+"start": 51.52,
+"end": 56.6,
+"text": "she discovered she'd been scammed by"
+},
+{
+"start": 53.72,
+"end": 58.4,
+"text": "someone posing as a Rogers employee"
+},
+{
+"start": 56.6,
+"end": 61.56,
+"text": "because the device went to a house in"
+},
+{
+"start": 58.4,
+"end": 63.4,
+"text": "Brampton, not back to Rogers. She asked"
+},
+{
+"start": 61.56,
+"end": 65.92,
+"text": "Rogers to let her out of the 2-year"
+},
+{
+"start": 63.4,
+"end": 68.84,
+"text": "plan, but they refused leaving her on"
+},
+{
+"start": 65.92,
+"end": 73.16,
+"text": "the hook for a monthly bill of $120 for"
+},
+{
+"start": 68.84,
+"end": 76.92,
+"text": "the iPad and data to go with it. I can't"
+},
+{
+"start": 73.16,
+"end": 78.44,
+"text": "budget in this payment. So,"
+},
+{
+"start": 76.92,
+"end": 80.4,
+"text": "I actually don't know what I'm going to"
+},
+{
+"start": 78.44,
+"end": 82.16,
+"text": "do. The Canadian Anti-Fraud Centre says"
+},
+{
+"start": 80.4,
+"end": 85.08,
+"text": "it's been tracking this type of fraud"
+},
+{
+"start": 82.16,
+"end": 87.24,
+"text": "since 2022 and says it's unique because"
+},
+{
+"start": 85.08,
+"end": 89.12,
+"text": "fraudsters aren't asking for money and"
+},
+{
+"start": 87.24,
+"end": 91.6,
+"text": "there isn't a sense of urgency, which is"
+},
+{
+"start": 89.12,
+"end": 93.32,
+"text": "typical of most other scams. It is"
+},
+{
+"start": 91.6,
+"end": 95.8,
+"text": "pretty sophisticated and those those"
+},
+{
+"start": 93.32,
+"end": 97.36,
+"text": "iPads add up pretty quickly. Uh"
+},
+{
+"start": 95.8,
+"end": 98.52,
+"text": "especially if they're they're doing it,"
+},
+{
+"start": 97.36,
+"end": 100.32,
+"text": "you know,"
+},
+{
+"start": 98.52,
+"end": 102.96,
+"text": "on such a large scale like like a lot of"
+},
+{
+"start": 100.32,
+"end": 102.96,
+"text": "fraud is."
+},
+{
+"start": 104.0,
+"end": 108.0,
+"text": "The same scam happened to Jung Park in"
+},
+{
+"start": 106.0,
+"end": 110.04,
+"text": "December. She thought she was getting a"
+},
+{
+"start": 108.0,
+"end": 112.0,
+"text": "new internet plan, which she just so"
+},
+{
+"start": 110.04,
+"end": 114.4,
+"text": "happened to be in the market for."
+},
+{
+"start": 112.0,
+"end": 116.76,
+"text": "Instead, the fraudster signed Park up"
+},
+{
+"start": 114.4,
+"end": 119.2,
+"text": "for the iPad himself after she sent a"
+},
+{
+"start": 116.76,
+"end": 122.08,
+"text": "copy of her driver's license. I feel it"
+},
+{
+"start": 119.2,
+"end": 124.6,
+"text": "is very frustrate."
+},
+{
+"start": 122.08,
+"end": 126.96,
+"text": "Uh and uh"
+},
+{
+"start": 124.6,
+"end": 129.039,
+"text": "I owe shame of two. Park's iPad was"
+},
+{
+"start": 126.96,
+"end": 131.2,
+"text": "shipped to an address in Edmonton."
+},
+{
+"start": 129.039,
+"end": 133.36,
+"text": "Police and the Anti-Fraud Centre say the"
+},
+{
+"start": 131.2,
+"end": 135.56,
+"text": "scammers tracked the package and scoop"
+},
+{
+"start": 133.36,
+"end": 137.72,
+"text": "it up when it's left outside or use a"
+},
+{
+"start": 135.56,
+"end": 139.959,
+"text": "vacant home address. So, you have the"
+},
+{
+"start": 137.72,
+"end": 141.84,
+"text": "cost of the iPad. Her son-in-law has"
+},
+{
+"start": 139.959,
+"end": 143.76,
+"text": "been trying to get Rogers to cancel"
+},
+{
+"start": 141.84,
+"end": 145.8,
+"text": "Park's monthly bill. I mean, this is a"
+},
+{
+"start": 143.76,
+"end": 147.56,
+"text": "large corporation. This is a uh you"
+},
+{
+"start": 145.8,
+"end": 149.88,
+"text": "know, a a a senior citizen who was"
+},
+{
+"start": 147.56,
+"end": 152.959,
+"text": "scammed. He says more safeguards should"
+},
+{
+"start": 149.88,
+"end": 155.32,
+"text": "be in place. Uh it feels very simple to"
+},
+{
+"start": 152.959,
+"end": 157.28,
+"text": "be able to go online with a copy of a"
+},
+{
+"start": 155.32,
+"end": 159.16,
+"text": "driver's license and signed up for a"
+},
+{
+"start": 157.28,
+"end": 161.04,
+"text": "large finance amount, especially when"
+},
+{
+"start": 159.16,
+"end": 163.92,
+"text": "they know these things happen. After"
+},
+{
+"start": 161.04,
+"end": 166.12,
+"text": "being contacted by CBC, Rogers said it"
+},
+{
+"start": 163.92,
+"end": 168.68,
+"text": "would remove the $20 monthly bill for"
+},
+{
+"start": 166.12,
+"end": 171.28,
+"text": "the data. It also said it previously"
+},
+{
+"start": 168.68,
+"end": 174.52,
+"text": "offered both McKay and Park a one-time"
+},
+{
+"start": 171.28,
+"end": 177.0,
+"text": "$50 credit as a goodwill gesture, but"
+},
+{
+"start": 174.52,
+"end": 181.0,
+"text": "they still have to pay for the iPads,"
+},
+{
+"start": 177.0,
+"end": 181.0,
+"text": "which cost more than $2,300."
+},
+{
+"start": 181.36,
+"end": 185.04,
+"text": "In a statement, Rogers said, \"We"
+},
+{
+"start": 183.08,
+"end": 187.44,
+"text": "understand how difficult it is for"
+},
+{
+"start": 185.04,
+"end": 189.76,
+"text": "customers who fall victim to fraud, and"
+},
+{
+"start": 187.44,
+"end": 191.44,
+"text": "we actively share information on how to"
+},
+{
+"start": 189.76,
+"end": 194.08,
+"text": "stay protected against fraudulent"
+},
+{
+"start": 191.44,
+"end": 196.519,
+"text": "activity, including return scams"
+},
+{
+"start": 194.08,
+"end": 199.04,
+"text": "targeting customers globally and across"
+},
+{
+"start": 196.519,
+"end": 200.68,
+"text": "industries. We use a variety of ways to"
+},
+{
+"start": 199.04,
+"end": 203.44,
+"text": "educate our customers, including"
+},
+{
+"start": 200.68,
+"end": 205.64,
+"text": "shipping notification emails, handouts"
+},
+{
+"start": 203.44,
+"end": 207.0,
+"text": "in device shipment boxes, and on our"
+},
+{
+"start": 205.64,
+"end": 209.12,
+"text": "website.\""
+},
+{
+"start": 207.0,
+"end": 213.28,
+"text": "Despite that, fraudsters are still"
+},
+{
+"start": 209.12,
+"end": 216.48,
+"text": "successful. Please, don't be deceived if"
+},
+{
+"start": 213.28,
+"end": 218.84,
+"text": "the like my situation. It is really,"
+},
+{
+"start": 216.48,
+"end": 220.88,
+"text": "really big lesson to me. Sharing that"
+},
+{
+"start": 218.84,
+"end": 223.64,
+"text": "lesson in hopes of preventing others"
+},
+{
+"start": 220.88,
+"end": 225.977,
+"text": "from also being scammed. Angelina King,"
+},
+{
+"start": 223.64,
+"end": 227.997,
+"text": "CBC News, Toronto."
+},
+{
+"start": 225.977,
+"end": 227.997,
+"text": ">> [music]"
+}
+]
+},
+"F240Uc4yflI": {
+"source": "auto",
+"cues": [
+{
+"start": 0.0,
+"end": 6.12,
+"text": "Fraud is is rampant."
+},
+{
+"start": 3.48,
+"end": 7.92,
+"text": "Um it's prevalent. It's ongoing and it's"
+},
+{
+"start": 6.12,
+"end": 9.24,
+"text": "it's a constant threat that we have to"
+},
+{
+"start": 7.92,
+"end": 11.04,
+"text": "all have to be aware of."
+},
+{
+"start": 9.24,
+"end": 13.56,
+"text": ">> Customers looking for a deal on a new"
+},
+{
+"start": 11.04,
+"end": 15.88,
+"text": "phone, beware. Police are warning of a"
+},
+{
+"start": 13.56,
+"end": 18.08,
+"text": "scheme involving people impersonating"
+},
+{
+"start": 15.88,
+"end": 20.88,
+"text": "telecom representatives offering"
+},
+{
+"start": 18.08,
+"end": 23.44,
+"text": "fraudulent devices and wireless plans"
+},
+{
+"start": 20.88,
+"end": 25.48,
+"text": "costing victims thousands of dollars."
+},
+{
+"start": 23.44,
+"end": 28.84,
+"text": ">> Usually they're saying this is a loyalty"
+},
+{
+"start": 25.48,
+"end": 31.28,
+"text": "reward for being a customer of said"
+},
+{
+"start": 28.84,
+"end": 32.36,
+"text": "of said telecom."
+},
+{
+"start": 31.28,
+"end": 35.48,
+"text": "Uh and what they're doing is they're"
+},
+{
+"start": 32.36,
+"end": 38.64,
+"text": "guiding the people through the process"
+},
+{
+"start": 35.48,
+"end": 41.4,
+"text": "of logging into their account"
+},
+{
+"start": 38.64,
+"end": 44.24,
+"text": "and ordering new phones."
+},
+{
+"start": 41.4,
+"end": 47.8,
+"text": "Um promising excellent promotional"
+},
+{
+"start": 44.24,
+"end": 50.08,
+"text": "deals, discounted phones, discounted"
+},
+{
+"start": 47.8,
+"end": 51.28,
+"text": "plans, credit"
+},
+{
+"start": 50.08,
+"end": 53.16,
+"text": "gift cards."
+},
+{
+"start": 51.28,
+"end": 55.44,
+"text": ">> Police say fraudsters direct customers"
+},
+{
+"start": 53.16,
+"end": 57.4,
+"text": "to log into their own account and order"
+},
+{
+"start": 55.44,
+"end": 59.64,
+"text": "a new phone. But once that device"
+},
+{
+"start": 57.4,
+"end": 61.28,
+"text": "arrives, the scammers call back saying"
+},
+{
+"start": 59.64,
+"end": 63.24,
+"text": "the wrong device was sent to you and it"
+},
+{
+"start": 61.28,
+"end": 64.08,
+"text": "needs to be returned to a fraudulent"
+},
+{
+"start": 63.24,
+"end": 65.76,
+"text": "address."
+},
+{
+"start": 64.08,
+"end": 68.44,
+"text": ">> And then what is happening is the"
+},
+{
+"start": 65.76,
+"end": 70.16,
+"text": "victims are then being held responsible"
+},
+{
+"start": 68.44,
+"end": 75.04,
+"text": "by the telecoms because they in in the"
+},
+{
+"start": 70.16,
+"end": 76.72,
+"text": "fact have ordered the phone and then not"
+},
+{
+"start": 75.04,
+"end": 79.08,
+"text": "not uh"
+},
+{
+"start": 76.72,
+"end": 79.84,
+"text": "sent it back to the telecom itself. So"
+},
+{
+"start": 79.08,
+"end": 81.28,
+"text": "they're"
+},
+{
+"start": 79.84,
+"end": 83.72,
+"text": "sometimes they're they're on the hook"
+},
+{
+"start": 81.28,
+"end": 86.84,
+"text": "for thousands and thousands of dollars."
+},
+{
+"start": 83.72,
+"end": 88.96,
+"text": ">> In some cases, the victims provide login"
+},
+{
+"start": 86.84,
+"end": 91.0,
+"text": "or other account information over the"
+},
+{
+"start": 88.96,
+"end": 92.92,
+"text": "course of a call that allows the"
+},
+{
+"start": 91.0,
+"end": 95.4,
+"text": "fraudster to gain access to their"
+},
+{
+"start": 92.92,
+"end": 97.48,
+"text": "accounts ordering multiple devices that"
+},
+{
+"start": 95.4,
+"end": 100.04,
+"text": "the client is not aware of until they"
+},
+{
+"start": 97.48,
+"end": 102.28,
+"text": "receive their cell phone bill. But what"
+},
+{
+"start": 100.04,
+"end": 103.72,
+"text": "can you do to keep yourself safe? It's"
+},
+{
+"start": 102.28,
+"end": 106.04,
+"text": "recommended that you end the call"
+},
+{
+"start": 103.72,
+"end": 108.56,
+"text": "promptly and call your service provider"
+},
+{
+"start": 106.04,
+"end": 111.0,
+"text": "to verify the promotion. Reporting these"
+},
+{
+"start": 108.56,
+"end": 113.6,
+"text": "calls, whether you ordered the phones or"
+},
+{
+"start": 111.0,
+"end": 114.44,
+"text": "just received a suspicious call, is"
+},
+{
+"start": 113.6,
+"end": 115.84,
+"text": "important."
+},
+{
+"start": 114.44,
+"end": 116.68,
+"text": ">> There's a lot of of"
+},
+{
+"start": 115.84,
+"end": 118.8,
+"text": "and"
+},
+{
+"start": 116.68,
+"end": 120.28,
+"text": "uh know, stigma uh"
+},
+{
+"start": 118.8,
+"end": 122.32,
+"text": "around being a victim of fraud. And"
+},
+{
+"start": 120.28,
+"end": 124.56,
+"text": "that's what we're we're trying to to try"
+},
+{
+"start": 122.32,
+"end": 126.24,
+"text": "to try to get around at the center and"
+},
+{
+"start": 124.56,
+"end": 127.0,
+"text": "with our partners as well to increase"
+},
+{
+"start": 126.24,
+"end": 128.72,
+"text": "reporting."
+},
+{
+"start": 127.0,
+"end": 130.72,
+"text": ">> You can report these scams to your local"
+},
+{
+"start": 128.72,
+"end": 133.72,
+"text": "police or online at"
+},
+{
+"start": 130.72,
+"end": 133.72,
+"text": "reportcyberandfraud.canada.ca."
+},
+{
+"start": 134.64,
+"end": 139.36,
+"text": "Beverly Andrews, City News, Toronto."
+}
+]
+},
+"bKdMqyPCC_E": {
+"source": "manual",
+"cues": [
+{
+"start": 0.25,
+"end": 3.25,
+"text": "going in the studio Seneca"
+},
+{
+"start": 3.25,
+"end": 6.15,
+"text": "ABC, 27 news. Very good advice"
+},
+{
+"start": 6.15,
+"end": 8.02,
+"text": "there cycle. Think you. A"
+},
+{
+"start": 8.02,
+"end": 9.56,
+"text": "warning tonight about a"
+},
+{
+"start": 9.56,
+"end": 10.23,
+"text": "potential scam. It is an offer"
+},
+{
+"start": 10.23,
+"end": 11.73,
+"text": "to cut your cable bill in half"
+},
+{
+"start": 11.73,
+"end": 14.03,
+"text": "for being a loyal customer but"
+},
+{
+"start": 14.03,
+"end": 16.0,
+"text": "you have to pay several months"
+},
+{
+"start": 16.0,
+"end": 17.17,
+"text": "upfront and several viewers"
+},
+{
+"start": 17.17,
+"end": 18.53,
+"text": "called ABC 27 senior"
+},
+{
+"start": 18.53,
+"end": 20.54,
+"text": "investigator Kendra Nichols."
+},
+{
+"start": 20.54,
+"end": 23.44,
+"text": "About this so she looked"
+},
+{
+"start": 23.44,
+"end": 24.71,
+"text": "into it."
+},
+{
+"start": 24.71,
+"end": 26.27,
+"text": "I talked to 2 viewers"
+},
+{
+"start": 26.27,
+"end": 27.44,
+"text": "today, both of them seniors,"
+},
+{
+"start": 27.44,
+"end": 30.18,
+"text": "both got the same call"
+},
+{
+"start": 30.18,
+"end": 33.35,
+"text": "it so they called us so we"
+},
+{
+"start": 33.35,
+"end": 34.45,
+"text": "could warn you. This is the"
+},
+{
+"start": 34.45,
+"end": 36.08,
+"text": "voicemail. I got from a"
+},
+{
+"start": 36.08,
+"end": 36.42,
+"text": "viewer, I got a phone call"
+},
+{
+"start": 36.42,
+"end": 41.22,
+"text": "cam."
+},
+{
+"start": 41.22,
+"end": 42.32,
+"text": "They say they're from be."
+},
+{
+"start": 42.32,
+"end": 45.09,
+"text": "That message is from 76"
+},
+{
+"start": 45.09,
+"end": 46.16,
+"text": "year-old Barbara from Nola she"
+},
+{
+"start": 46.16,
+"end": 47.13,
+"text": "told me she got a call"
+},
+{
+"start": 47.13,
+"end": 48.0,
+"text": "offering a special deal"
+},
+{
+"start": 48.0,
+"end": 49.88,
+"text": "because you're a loyal"
+},
+{
+"start": 53.14,
+"end": 54.4,
+"text": "customer they want to."
+},
+{
+"start": 54.4,
+"end": 55.9,
+"text": "have all of Europe and that"
+},
+{
+"start": 55.9,
+"end": 58.72,
+"text": "will hurt your will bill. For"
+},
+{
+"start": 61.61,
+"end": 66.28,
+"text": "10 years. And they pay 6 like"
+},
+{
+"start": 66.28,
+"end": 69.42,
+"text": "that said price. And then you"
+},
+{
+"start": 69.42,
+"end": 70.15,
+"text": "know get a bill done for the 6"
+},
+{
+"start": 70.15,
+"end": 72.55,
+"text": "and then for a year and a half"
+},
+{
+"start": 72.55,
+"end": 75.37,
+"text": "after that pay price of what"
+},
+{
+"start": 80.2,
+"end": 81.8,
+"text": "your bill. And doesn't right."
+},
+{
+"start": 81.8,
+"end": 82.5,
+"text": "73 year-old Russ from and"
+},
+{
+"start": 82.5,
+"end": 84.37,
+"text": "Bill was also offered this"
+},
+{
+"start": 84.37,
+"end": 86.27,
+"text": "deal he says the caller even"
+},
+{
+"start": 86.27,
+"end": 87.8,
+"text": "have the last 4 numbers of his"
+},
+{
+"start": 87.8,
+"end": 88.67,
+"text": "bank account both said they"
+},
+{
+"start": 88.67,
+"end": 89.84,
+"text": "were given a number to call"
+},
+{
+"start": 89.84,
+"end": 91.14,
+"text": "back we tried the number and"
+},
+{
+"start": 91.14,
+"end": 93.88,
+"text": "it does sound"
+},
+{
+"start": 93.88,
+"end": 95.58,
+"text": "thank you for calling"
+},
+{
+"start": 95.58,
+"end": 97.45,
+"text": "Xfinity this call may be"
+},
+{
+"start": 97.45,
+"end": 98.18,
+"text": "monitored or recorded."
+},
+{
+"start": 98.18,
+"end": 100.32,
+"text": "But Barbara made another"
+},
+{
+"start": 100.32,
+"end": 102.38,
+"text": "call first I called."
+},
+{
+"start": 102.38,
+"end": 105.32,
+"text": "I call their number and I"
+},
+{
+"start": 105.32,
+"end": 110.13,
+"text": "gave her the number. That they"
+},
+{
+"start": 110.13,
+"end": 111.16,
+"text": "they need to that. And do"
+},
+{
+"start": 111.16,
+"end": 115.76,
+"text": "their numbers and she said no"
+},
+{
+"start": 115.76,
+"end": 116.97,
+"text": "this is a what our report"
+},
+{
+"start": 116.97,
+"end": 120.04,
+"text": "I reached out to Comcast to"
+},
+{
+"start": 120.04,
+"end": 120.97,
+"text": "potential scam, it said"
+},
+{
+"start": 120.97,
+"end": 124.51,
+"text": "Barbara did the right thing by"
+},
+{
+"start": 124.51,
+"end": 125.21,
+"text": "calling Comcast directly. It"
+},
+{
+"start": 125.21,
+"end": 125.94,
+"text": "also said customers should be"
+},
+{
+"start": 125.94,
+"end": 128.44,
+"text": "very suspicious of anyone"
+},
+{
+"start": 128.44,
+"end": 129.78,
+"text": "asking for personal"
+},
+{
+"start": 129.78,
+"end": 130.58,
+"text": "information. They also ask"
+},
+{
+"start": 130.58,
+"end": 133.98,
+"text": "that you report any potential"
+},
+{
+"start": 133.98,
+"end": 134.62,
+"text": "scams directly to Comcast with"
+},
+{
+"start": 134.62,
+"end": 137.45,
+"text": "the ABC 27 investigators I'm"
+},
+{
+"start": 137.45,
+"end": 138.62,
+"text": "Kendra Nichols."
+},
+{
+"start": 138.62,
+"end": 140.03,
+"text": "Harrisburg restaurant week"
+}
+]
+},
+"fTtbMEWuKfM": {
+"source": "auto",
+"cues": [
+{
+"start": 0.0,
+"end": 6.16,
+"text": "On April 1st, 2025, in Florida, Kimberly"
+},
+{
+"start": 3.68,
+"end": 8.32,
+"text": "and Shenton's plan was going well until"
+},
+{
+"start": 6.16,
+"end": 10.4,
+"text": "Martin County deputies made their move."
+},
+{
+"start": 8.32,
+"end": 12.16,
+"text": "The scheming couple stole a citizen's"
+},
+{
+"start": 10.4,
+"end": 14.4,
+"text": "identity and credit cards. They"
+},
+{
+"start": 12.16,
+"end": 17.0,
+"text": "purchased a new iPhone and then intended"
+},
+{
+"start": 14.4,
+"end": 19.08,
+"text": "to intercept the UPS delivery using the"
+},
+{
+"start": 17.0,
+"end": 21.16,
+"text": "stolen identity. Earlier that day, the"
+},
+{
+"start": 19.08,
+"end": 23.96,
+"text": "victim had reported receiving an email"
+},
+{
+"start": 21.16,
+"end": 25.32,
+"text": "confirming a $1,200 purchase under his"
+},
+{
+"start": 23.96,
+"end": 27.2,
+"text": "and his wife's name without their"
+},
+{
+"start": 25.32,
+"end": 28.76,
+"text": "knowledge. They were unable to cancel"
+},
+{
+"start": 27.2,
+"end": 30.64,
+"text": "the account, so with the help of the"
+},
+{
+"start": 28.76,
+"end": 32.36,
+"text": "officers, they devised"
+},
+{
+"start": 30.64,
+"end": 34.6,
+"text": "Hours before, officers conducted"
+},
+{
+"start": 32.36,
+"end": 36.64,
+"text": "surveillance on the UPS delivery truck"
+},
+{
+"start": 34.6,
+"end": 39.28,
+"text": "and sighted a suspicious car only to"
+},
+{
+"start": 36.64,
+"end": 41.8,
+"text": "catch the scheming couple. They stopped."
+},
+{
+"start": 39.28,
+"end": 44.84,
+"text": "They stopped. Hands on the"
+},
+{
+"start": 41.8,
+"end": 44.84,
+"text": "Place the phone on top of the car."
+},
+{
+"start": 45.76,
+"end": 48.2,
+"text": "I'm just going to detain you for right"
+},
+{
+"start": 46.88,
+"end": 49.6,
+"text": "now, okay? I'll get you out of this in a"
+},
+{
+"start": 48.2,
+"end": 52.36,
+"text": "minute, okay?"
+},
+{
+"start": 49.6,
+"end": 52.36,
+"text": "Just going to detain you."
+},
+{
+"start": 56.0,
+"end": 59.96,
+"text": "Just trying to figure out what's going"
+},
+{
+"start": 57.32,
+"end": 59.96,
+"text": "on, okay?"
+},
+{
+"start": 61.2,
+"end": 63.84,
+"text": "Okay, I can't remember."
+},
+{
+"start": 62.44,
+"end": 67.16,
+"text": "Hold on."
+},
+{
+"start": 63.84,
+"end": 69.96,
+"text": "6:41 or 6:42. I can't remember. Mine?"
+},
+{
+"start": 67.16,
+"end": 71.6,
+"text": "What's your name? Uh 6 Well, I don't"
+},
+{
+"start": 69.96,
+"end": 72.6,
+"text": "Stay over here. Lean Lean on this on the"
+},
+{
+"start": 71.6,
+"end": 74.52,
+"text": "side right here."
+},
+{
+"start": 72.6,
+"end": 75.8,
+"text": "Do you have ID on you?"
+},
+{
+"start": 74.52,
+"end": 77.48,
+"text": "Where is that?"
+},
+{
+"start": 75.8,
+"end": 79.16,
+"text": "Right side of the window on the ID."
+},
+{
+"start": 77.48,
+"end": 80.4,
+"text": "What? Right side of the window on the"
+},
+{
+"start": 79.16,
+"end": 81.76,
+"text": "ID. Well, you're detained right now for"
+},
+{
+"start": 80.4,
+"end": 82.92,
+"text": "the rest of the day. Well, you just said"
+},
+{
+"start": 81.76,
+"end": 84.4,
+"text": "I was Yeah."
+},
+{
+"start": 82.92,
+"end": 85.64,
+"text": "But when you're detained, do you have to"
+},
+{
+"start": 84.4,
+"end": 87.36,
+"text": "identify yourself? I can't give him my"
+},
+{
+"start": 85.64,
+"end": 89.4,
+"text": "ID. Okay. Do you have your ID in the"
+},
+{
+"start": 87.36,
+"end": 91.04,
+"text": "car? Rather not let you search my car."
+},
+{
+"start": 89.4,
+"end": 92.48,
+"text": "We'll get to that."
+},
+{
+"start": 91.04,
+"end": 94.92,
+"text": "Is this your car? Rather not let you"
+},
+{
+"start": 92.48,
+"end": 97.68,
+"text": "search my car. Okay. What's your name?"
+},
+{
+"start": 94.92,
+"end": 100.76,
+"text": "It's Kimberly. Kimberly."
+},
+{
+"start": 97.68,
+"end": 102.6,
+"text": "Do you have your ID in the car? Um"
+},
+{
+"start": 100.76,
+"end": 103.72,
+"text": "I'm not sure if I have my ID."
+},
+{
+"start": 102.6,
+"end": 105.76,
+"text": "Okay. All right, now you're being placed"
+},
+{
+"start": 103.72,
+"end": 108.04,
+"text": "under arrest, okay?"
+},
+{
+"start": 105.76,
+"end": 109.2,
+"text": "I'm being placed under arrest for what?"
+},
+{
+"start": 108.04,
+"end": 109.96,
+"text": "We'll talk about that in just a short"
+},
+{
+"start": 109.2,
+"end": 111.32,
+"text": "time."
+},
+{
+"start": 109.96,
+"end": 112.32,
+"text": "Um I don't know if they need anything"
+},
+{
+"start": 111.32,
+"end": 113.92,
+"text": "else from you."
+},
+{
+"start": 112.32,
+"end": 115.2,
+"text": "Um I know you got, you know, stuff to"
+},
+{
+"start": 113.92,
+"end": 116.36,
+"text": "deliver."
+},
+{
+"start": 115.2,
+"end": 117.36,
+"text": "Um let me just make sure we're all good"
+},
+{
+"start": 116.36,
+"end": 118.28,
+"text": "here and then I'll I'll get you out of"
+},
+{
+"start": 117.36,
+"end": 121.28,
+"text": "here."
+},
+{
+"start": 118.28,
+"end": 121.28,
+"text": "Thank you. See y'all good?"
+},
+{
+"start": 121.52,
+"end": 126.72,
+"text": "Thank you."
+},
+{
+"start": 122.72,
+"end": 128.08,
+"text": "Have a good day. Should we take that?"
+},
+{
+"start": 126.72,
+"end": 129.8,
+"text": "You got to go that way? Lean up against"
+},
+{
+"start": 128.08,
+"end": 131.72,
+"text": "the car for me."
+},
+{
+"start": 129.8,
+"end": 133.28,
+"text": "And then spread your feet. All right,"
+},
+{
+"start": 131.72,
+"end": 135.96,
+"text": "well, I don't know if you're trying to"
+},
+{
+"start": 133.28,
+"end": 135.96,
+"text": "run or anything."
+},
+{
+"start": 138.04,
+"end": 140.76,
+"text": "I can't hear you."
+},
+{
+"start": 139.16,
+"end": 143.32,
+"text": "I know, well, you never know. You just"
+},
+{
+"start": 140.76,
+"end": 144.36,
+"text": "said I was detaining you, so"
+},
+{
+"start": 143.32,
+"end": 146.12,
+"text": "What's that? No, you said I was"
+},
+{
+"start": 144.36,
+"end": 147.88,
+"text": "detaining you, so You are. Can I lean on"
+},
+{
+"start": 146.12,
+"end": 150.16,
+"text": "that for a second?"
+},
+{
+"start": 147.88,
+"end": 152.64,
+"text": "Yeah, you can lean on that."
+},
+{
+"start": 150.16,
+"end": 152.64,
+"text": "What's that supposed to"
+},
+{
+"start": 153.28,
+"end": 155.92,
+"text": "Can you what?"
+},
+{
+"start": 154.64,
+"end": 158.0,
+"text": "Lean on the tree right there?"
+},
+{
+"start": 155.92,
+"end": 158.88,
+"text": "You want to lean on the tree?"
+},
+{
+"start": 158.0,
+"end": 160.36,
+"text": "You all right. You want to sit down"
+},
+{
+"start": 158.88,
+"end": 161.72,
+"text": "right here? No, no, I don't want to sit"
+},
+{
+"start": 160.36,
+"end": 162.96,
+"text": "down right here."
+},
+{
+"start": 161.72,
+"end": 164.84,
+"text": "What's your ID in the car? I don't have"
+},
+{
+"start": 162.96,
+"end": 166.0,
+"text": "to answer your question. Better? Yeah, a"
+},
+{
+"start": 164.84,
+"end": 169.32,
+"text": "little bit."
+},
+{
+"start": 166.0,
+"end": 169.32,
+"text": "Well, I'm standing over here. Yeah."
+},
+{
+"start": 170.52,
+"end": 173.28,
+"text": "I don't answer questions."
+},
+{
+"start": 171.92,
+"end": 174.56,
+"text": "Okay. No questions. I don't answer"
+},
+{
+"start": 173.28,
+"end": 175.52,
+"text": "questions. You don't know this is a"
+},
+{
+"start": 174.56,
+"end": 176.72,
+"text": "rental?"
+},
+{
+"start": 175.52,
+"end": 178.08,
+"text": "I just said it. I don't answer"
+},
+{
+"start": 176.72,
+"end": 179.84,
+"text": "questions, so it don't matter what you"
+},
+{
+"start": 178.08,
+"end": 181.12,
+"text": "ask me. I'm not going to answer you."
+},
+{
+"start": 179.84,
+"end": 182.84,
+"text": "But I didn't give her permission to"
+},
+{
+"start": 181.12,
+"end": 184.48,
+"text": "search this rental."
+},
+{
+"start": 182.84,
+"end": 187.48,
+"text": "I know here. It's getting towed. Getting"
+},
+{
+"start": 184.48,
+"end": 187.48,
+"text": "towed? And why is that?"
+},
+{
+"start": 189.8,
+"end": 193.32,
+"text": "Why is that? Well, you're a police"
+},
+{
+"start": 191.44,
+"end": 194.72,
+"text": "officer, right? Yeah."
+},
+{
+"start": 193.32,
+"end": 196.8,
+"text": "But I didn't give no one the right to"
+},
+{
+"start": 194.72,
+"end": 198.24,
+"text": "search my car. Is this your car? I said"
+},
+{
+"start": 196.8,
+"end": 199.52,
+"text": "I don't give no one the right to search"
+},
+{
+"start": 198.24,
+"end": 201.08,
+"text": "my car, right? But if it's your car,"
+},
+{
+"start": 199.52,
+"end": 202.96,
+"text": "then I don't have to answer your"
+},
+{
+"start": 201.08,
+"end": 204.92,
+"text": "question. You said search my car. I"
+},
+{
+"start": 202.96,
+"end": 205.2,
+"text": "didn't say that. Don't lie. You did say"
+},
+{
+"start": 204.92,
+"end": 206.28,
+"text": "that."
+},
+{
+"start": 205.2,
+"end": 207.6,
+"text": ">> I did not say that."
+},
+{
+"start": 206.28,
+"end": 208.16,
+"text": ">> I didn't give them permission to search"
+},
+{
+"start": 207.6,
+"end": 210.24,
+"text": "my car."
+},
+{
+"start": 208.16,
+"end": 212.08,
+"text": ">> I didn't. Yeah, I didn't."
+},
+{
+"start": 210.24,
+"end": 214.64,
+"text": "I didn't give no permission to search my"
+},
+{
+"start": 212.08,
+"end": 216.52,
+"text": "car. Your car. I don't answer your"
+},
+{
+"start": 214.64,
+"end": 217.76,
+"text": "question. I just gave you my statement."
+},
+{
+"start": 216.52,
+"end": 219.16,
+"text": "If you're not If it's not your car, I"
+},
+{
+"start": 217.76,
+"end": 220.4,
+"text": "don't I'm not under any obligation to"
+},
+{
+"start": 219.16,
+"end": 222.6,
+"text": "answer your question. It's your car,"
+},
+{
+"start": 220.4,
+"end": 224.24,
+"text": "right?"
+},
+{
+"start": 222.6,
+"end": 226.16,
+"text": "I didn't give no permission to search my"
+},
+{
+"start": 224.24,
+"end": 228.56,
+"text": "car."
+},
+{
+"start": 226.16,
+"end": 230.44,
+"text": "Does it come back to you?"
+},
+{
+"start": 228.56,
+"end": 232.12,
+"text": "10-23, we're going to search change."
+},
+{
+"start": 230.44,
+"end": 233.2,
+"text": "Yeah."
+},
+{
+"start": 232.12,
+"end": 235.36,
+"text": "You're not getting yourself. You're"
+},
+{
+"start": 233.2,
+"end": 236.6,
+"text": "under arrest, sir. Why is that?"
+},
+{
+"start": 235.36,
+"end": 237.64,
+"text": "I'm under arrest? You are."
+},
+{
+"start": 236.6,
+"end": 238.8,
+"text": "Okay."
+},
+{
+"start": 237.64,
+"end": 240.72,
+"text": "You didn't mistake that. You said I was"
+},
+{
+"start": 238.8,
+"end": 242.36,
+"text": "detained, so I'm under arrest, right?"
+},
+{
+"start": 240.72,
+"end": 243.72,
+"text": "Can I ask why I was under arrest? We're"
+},
+{
+"start": 242.36,
+"end": 245.44,
+"text": "going to talk about it once we get out"
+},
+{
+"start": 243.72,
+"end": 246.48,
+"text": "of the sun and in the office. I'm not"
+},
+{
+"start": 245.44,
+"end": 248.08,
+"text": "discussing it right now inside of a"
+},
+{
+"start": 246.48,
+"end": 249.84,
+"text": "road. It's hot. I have other stuff I'm"
+},
+{
+"start": 248.08,
+"end": 251.76,
+"text": "taking care of, but"
+},
+{
+"start": 249.84,
+"end": 253.36,
+"text": "You want your wallet, correct? Yes, I"
+},
+{
+"start": 251.76,
+"end": 255.04,
+"text": "need my wallet."
+},
+{
+"start": 253.36,
+"end": 256.76,
+"text": "Is this your phone? You want that, too?"
+},
+{
+"start": 255.04,
+"end": 258.959,
+"text": "Yes. Do you have any property in that"
+},
+{
+"start": 256.76,
+"end": 260.0,
+"text": "car?"
+},
+{
+"start": 258.959,
+"end": 261.0,
+"text": "Do you have any property in that car or"
+},
+{
+"start": 260.0,
+"end": 262.12,
+"text": "purse"
+},
+{
+"start": 261.0,
+"end": 263.2,
+"text": "that you want?"
+},
+{
+"start": 262.12,
+"end": 264.6,
+"text": "Like you have a purse or anything in the"
+},
+{
+"start": 263.2,
+"end": 265.8,
+"text": "car?"
+},
+{
+"start": 264.6,
+"end": 266.88,
+"text": "Your phone's in the car. Do you have"
+},
+{
+"start": 265.8,
+"end": 268.4,
+"text": "like a purse or anything in there?"
+},
+{
+"start": 266.88,
+"end": 269.36,
+"text": ">> with the car? We're towing it. But I"
+},
+{
+"start": 268.4,
+"end": 271.0,
+"text": "mean, if you have like a purse or"
+},
+{
+"start": 269.36,
+"end": 272.52,
+"text": "something in there, I would get that out"
+},
+{
+"start": 271.0,
+"end": 274.44,
+"text": "and take that with you. Uh"
+},
+{
+"start": 272.52,
+"end": 275.88,
+"text": "I do not have my purse."
+},
+{
+"start": 274.44,
+"end": 277.48,
+"text": "I'm sorry, what?"
+},
+{
+"start": 275.88,
+"end": 278.96,
+"text": "Your whole bag? Okay. We'll get that and"
+},
+{
+"start": 277.48,
+"end": 279.84,
+"text": "bring it with you. All right."
+},
+{
+"start": 278.96,
+"end": 281.96,
+"text": "Well, if my"
+},
+{
+"start": 279.84,
+"end": 283.72,
+"text": "if"
+},
+{
+"start": 281.96,
+"end": 284.52,
+"text": "I think if my husband has his wallet, we"
+},
+{
+"start": 283.72,
+"end": 286.04,
+"text": "should be"
+},
+{
+"start": 284.52,
+"end": 287.32,
+"text": "Okay, that's your husband?"
+},
+{
+"start": 286.04,
+"end": 288.56,
+"text": "Jen, she says she has her bag in there,"
+},
+{
+"start": 287.32,
+"end": 291.16,
+"text": "but she doesn't need it if her husband"
+},
+{
+"start": 288.56,
+"end": 292.6,
+"text": "has his wallet. She has to leave her"
+},
+{
+"start": 291.16,
+"end": 294.32,
+"text": "purse and the bag that were in the car"
+},
+{
+"start": 292.6,
+"end": 295.72,
+"text": "that we're towing. I"
+},
+{
+"start": 294.32,
+"end": 298.56,
+"text": "wouldn't if I was her, but I mean, it's"
+},
+{
+"start": 295.72,
+"end": 298.56,
+"text": "going with her property."
+},
+{
+"start": 301.08,
+"end": 303.48,
+"text": "I can check for the"
+},
+{
+"start": 302.6,
+"end": 304.56,
+"text": "I'm just going to roll your sleeve up a"
+},
+{
+"start": 303.48,
+"end": 305.56,
+"text": "little bit."
+},
+{
+"start": 304.56,
+"end": 307.88,
+"text": "Uh"
+},
+{
+"start": 305.56,
+"end": 310.04,
+"text": "put them up a little bit."
+},
+{
+"start": 307.88,
+"end": 311.92,
+"text": "Yeah, I can fit my finger in that one"
+},
+{
+"start": 310.04,
+"end": 313.84,
+"text": "and I can fit like two fingers in that"
+},
+{
+"start": 311.92,
+"end": 315.68,
+"text": "one. Unfortunately, they are metal, I"
+},
+{
+"start": 313.84,
+"end": 318.44,
+"text": "know, so they're not going to be the"
+},
+{
+"start": 315.68,
+"end": 318.44,
+"text": "most comfortable."
+},
+{
+"start": 319.96,
+"end": 323.08,
+"text": "Well, not the lead detective."
+},
+{
+"start": 323.12,
+"end": 326.76,
+"text": "That one. Related? Mhm."
+},
+{
+"start": 325.36,
+"end": 328.96,
+"text": "Put that on main."
+},
+{
+"start": 326.76,
+"end": 330.68,
+"text": "I'm still on two, but I don't really"
+},
+{
+"start": 328.96,
+"end": 332.96,
+"text": "need to be on two anymore. What kind of"
+},
+{
+"start": 330.68,
+"end": 334.48,
+"text": "dumb is that?"
+},
+{
+"start": 332.96,
+"end": 337.12,
+"text": "Yeah."
+},
+{
+"start": 334.48,
+"end": 338.68,
+"text": "We were just using it for this. Yeah."
+},
+{
+"start": 337.12,
+"end": 340.52,
+"text": "When this is all said and done, I'd like"
+},
+{
+"start": 338.68,
+"end": 344.32,
+"text": "to get you guys with it maybe get these"
+},
+{
+"start": 340.52,
+"end": 344.32,
+"text": "guys in debriefing altogether."
+},
+{
+"start": 345.04,
+"end": 347.64,
+"text": "I don't try to be like that. It's just"
+},
+{
+"start": 346.48,
+"end": 350.36,
+"text": "more of a What can we, you know,"
+},
+{
+"start": 347.64,
+"end": 352.2,
+"text": "practice? What can we I know. 100%. Or"
+},
+{
+"start": 350.36,
+"end": 353.8,
+"text": "we'll talk about it."
+},
+{
+"start": 352.2,
+"end": 355.16,
+"text": "Probably? Yeah, give Jen just 1 second"
+},
+{
+"start": 353.8,
+"end": 357.24,
+"text": "to finish doing what she's doing and"
+},
+{
+"start": 355.16,
+"end": 360.64,
+"text": "then they'll go back to CID."
+},
+{
+"start": 357.24,
+"end": 360.64,
+"text": "Both from CID? Yes."
+},
+{
+"start": 361.28,
+"end": 365.16,
+"text": "Okay. Uh the vehicle's being towed."
+},
+{
+"start": 363.6,
+"end": 366.36,
+"text": "So, you want your purse, I assume, or do"
+},
+{
+"start": 365.16,
+"end": 367.96,
+"text": "you want it to go to the tow company?"
+},
+{
+"start": 366.36,
+"end": 370.16,
+"text": "I'm going to take your purse."
+},
+{
+"start": 367.96,
+"end": 372.08,
+"text": "They can keep everything as long as my"
+},
+{
+"start": 370.16,
+"end": 373.2,
+"text": "husband has his wallet. I'm not I'm not"
+},
+{
+"start": 372.08,
+"end": 374.44,
+"text": "going to leave the purse in a in a"
+},
+{
+"start": 373.2,
+"end": 375.48,
+"text": "rental car."
+},
+{
+"start": 374.44,
+"end": 377.36,
+"text": "It's going to go back to the rental"
+},
+{
+"start": 375.48,
+"end": 379.44,
+"text": "company."
+},
+{
+"start": 377.36,
+"end": 380.6,
+"text": "I don't answer questions. Uh I was just"
+},
+{
+"start": 379.44,
+"end": 381.96,
+"text": "trying to be polite cuz I was going to"
+},
+{
+"start": 380.6,
+"end": 383.12,
+"text": "ask you where the registration was if if"
+},
+{
+"start": 381.96,
+"end": 384.04,
+"text": "you know where it is."
+},
+{
+"start": 383.12,
+"end": 386.04,
+"text": "Okay, that has nothing to do with the"
+},
+{
+"start": 384.04,
+"end": 387.56,
+"text": "case. It's just I got to throw this out."
+},
+{
+"start": 386.04,
+"end": 390.52,
+"text": "Yeah, no problem. Thanks. All right,"
+},
+{
+"start": 387.56,
+"end": 390.52,
+"text": "thanks. Yeah, right in here."
+},
+{
+"start": 391.04,
+"end": 394.0,
+"text": "You were You were recording, right? We"
+},
+{
+"start": 392.4,
+"end": 395.04,
+"text": "all All right. I thought you were saying"
+},
+{
+"start": 394.0,
+"end": 397.64,
+"text": "it wasn't."
+},
+{
+"start": 395.04,
+"end": 398.96,
+"text": "Sergeant? No, I'm not a sergeant. No?"
+},
+{
+"start": 397.64,
+"end": 400.32,
+"text": "No, I asked Yeah, I said I was a"
+},
+{
+"start": 398.96,
+"end": 402.72,
+"text": "sergeant. No, I said if you were"
+},
+{
+"start": 400.32,
+"end": 405.36,
+"text": "recording. I recorded it."
+},
+{
+"start": 402.72,
+"end": 408.32,
+"text": "Yeah, yeah, we all are. Yep."
+},
+{
+"start": 405.36,
+"end": 408.32,
+"text": "Yep, just look up this way."
+},
+{
+"start": 416.0,
+"end": 421.12,
+"text": "It's like random, too. I know, it's like"
+},
+{
+"start": 418.92,
+"end": 422.8,
+"text": "87 What happened? It rained the whole"
+},
+{
+"start": 421.12,
+"end": 424.6,
+"text": "time I was What happened this spring?"
+},
+{
+"start": 422.8,
+"end": 426.88,
+"text": "Last time it was horrible."
+},
+{
+"start": 424.6,
+"end": 431.0,
+"text": "Officers made contact with the UPS"
+},
+{
+"start": 426.88,
+"end": 431.0,
+"text": "delivery driver assigned to the account."
+},
+{
+"start": 431.96,
+"end": 435.72,
+"text": "Dude, this is crazy, man."
+},
+{
+"start": 433.84,
+"end": 437.84,
+"text": "Yeah, I scanned it as the customer"
+},
+{
+"start": 435.72,
+"end": 437.92,
+"text": "refused it, so do whatever you want to"
+},
+{
+"start": 437.84,
+"end": 439.24,
+"text": "do."
+},
+{
+"start": 437.92,
+"end": 440.28,
+"text": ">> All right. And just so you know, if"
+},
+{
+"start": 439.24,
+"end": 441.68,
+"text": "anybody ever asks what happened to the"
+},
+{
+"start": 440.28,
+"end": 443.2,
+"text": "package, you're on video with me taking"
+},
+{
+"start": 441.68,
+"end": 445.92,
+"text": "it, so you're good. If you need me to"
+},
+{
+"start": 443.2,
+"end": 446.8,
+"text": "sign anything, I will"
+},
+{
+"start": 445.92,
+"end": 448.28,
+"text": "I mean, but if you want to call your"
+},
+{
+"start": 446.8,
+"end": 449.84,
+"text": "boss and say, \"Hey, Sergeant Decker took"
+},
+{
+"start": 448.28,
+"end": 450.92,
+"text": "it.\" Yeah, I mean, But you didn't get in"
+},
+{
+"start": 449.84,
+"end": 452.2,
+"text": "trouble. Can I just take a picture of"
+},
+{
+"start": 450.92,
+"end": 453.4,
+"text": "the Yeah, absolutely, man. Just think I"
+},
+{
+"start": 452.2,
+"end": 453.76,
+"text": "mean, I just don't want you to get in"
+},
+{
+"start": 453.4,
+"end": 454.92,
+"text": "trouble."
+},
+{
+"start": 453.76,
+"end": 456.52,
+"text": ">> Yeah, you want me to Do we call him real"
+},
+{
+"start": 454.92,
+"end": 458.16,
+"text": "quick? No, man. I just don't want you to"
+},
+{
+"start": 456.52,
+"end": 459.36,
+"text": "get in trouble cuz I don't know I don't"
+},
+{
+"start": 458.16,
+"end": 460.32,
+"text": "think Yeah, I mean,"
+},
+{
+"start": 459.36,
+"end": 461.52,
+"text": "I don't want you getting like at the end"
+},
+{
+"start": 460.32,
+"end": 462.8,
+"text": "of the day and they're be like, All"
+},
+{
+"start": 461.52,
+"end": 463.76,
+"text": "right, give us that cell phone back."
+},
+{
+"start": 462.8,
+"end": 466.28,
+"text": "You're hiding"
+},
+{
+"start": 463.76,
+"end": 467.76,
+"text": "You're hiding your packages. Oh my god,"
+},
+{
+"start": 466.28,
+"end": 469.72,
+"text": "people are nuts."
+},
+{
+"start": 467.76,
+"end": 473.04,
+"text": "Thank you. No, thank you, man. You like"
+},
+{
+"start": 469.72,
+"end": 475.2,
+"text": ">> Have a good one. Made life easy."
+},
+{
+"start": 473.04,
+"end": 477.76,
+"text": "Sean. Hey, what's up, Sean? What's up,"
+},
+{
+"start": 475.2,
+"end": 479.76,
+"text": "buddy? Hey, um I obviously refused the"
+},
+{
+"start": 477.76,
+"end": 480.48,
+"text": "package at the customer's house."
+},
+{
+"start": 479.76,
+"end": 483.6,
+"text": "Um"
+},
+{
+"start": 480.48,
+"end": 485.12,
+"text": "the police officers would like to have"
+},
+{
+"start": 483.6,
+"end": 486.72,
+"text": "it, so obviously I'm Do you want me to"
+},
+{
+"start": 485.12,
+"end": 489.2,
+"text": "scan it out or just give it to them as"
+},
+{
+"start": 486.72,
+"end": 490.72,
+"text": "refused? Cuz he said he don't He said he"
+},
+{
+"start": 489.2,
+"end": 493.36,
+"text": "doesn't mind signing for it. I don't"
+},
+{
+"start": 490.72,
+"end": 495.56,
+"text": "know I don't know how that works."
+},
+{
+"start": 493.36,
+"end": 497.12,
+"text": "Is Is he near Is he near you? I don't"
+},
+{
+"start": 495.56,
+"end": 498.56,
+"text": "want I mean, Does he want Does he need"
+},
+{
+"start": 497.12,
+"end": 500.44,
+"text": "the package?"
+},
+{
+"start": 498.56,
+"end": 501.88,
+"text": ">> The other thing I can do is I can open"
+},
+{
+"start": 500.44,
+"end": 503.8,
+"text": "this up real quick, show that there are"
+},
+{
+"start": 501.88,
+"end": 504.84,
+"text": "actually phones in here. Okay. That's"
+},
+{
+"start": 503.8,
+"end": 506.24,
+"text": "the only reason I'm taking the package."
+},
+{
+"start": 504.84,
+"end": 507.6,
+"text": "Here, let me put Here, let me so Here,"
+},
+{
+"start": 506.24,
+"end": 509.2,
+"text": "I'll put you on speaker. Sean, you're on"
+},
+{
+"start": 507.6,
+"end": 510.4,
+"text": "speaker."
+},
+{
+"start": 509.2,
+"end": 512.68,
+"text": "Okay. Hey, the only reason we're"
+},
+{
+"start": 510.4,
+"end": 515.28,
+"text": "receiving the package is that way nobody"
+},
+{
+"start": 512.68,
+"end": 517.2,
+"text": "can say that it's just an empty box. I"
+},
+{
+"start": 515.28,
+"end": 518.76,
+"text": "mean, we can hold it here. I just don't"
+},
+{
+"start": 517.2,
+"end": 521.12,
+"text": "know because that usually runs through"
+},
+{
+"start": 518.76,
+"end": 522.8,
+"text": "our security, not like the supervisor."
+},
+{
+"start": 521.12,
+"end": 524.76,
+"text": "Okay, so can we do this? I'll leave the"
+},
+{
+"start": 522.8,
+"end": 526.48,
+"text": "package with him and if you don't mind"
+},
+{
+"start": 524.76,
+"end": 528.6,
+"text": "if I can come down this afternoon or"
+},
+{
+"start": 526.48,
+"end": 530.68,
+"text": "tomorrow, open it up, take pictures of"
+},
+{
+"start": 528.6,
+"end": 531.32,
+"text": "the phones, and then you guys can keep"
+},
+{
+"start": 530.68,
+"end": 532.76,
+"text": "the package."
+},
+{
+"start": 531.32,
+"end": 534.0,
+"text": ">> Yeah, absolutely. That's our problem."
+},
+{
+"start": 532.76,
+"end": 535.32,
+"text": "Okay, I just got to prove that there's"
+},
+{
+"start": 534.0,
+"end": 537.12,
+"text": "phones in there. Like me and you both"
+},
+{
+"start": 535.32,
+"end": 540.6,
+"text": "know that there is, but somebody else"
+},
+{
+"start": 537.12,
+"end": 540.6,
+"text": "may be saying no, there's not."
+},
+{
+"start": 540.84,
+"end": 543.8,
+"text": "I'll come do it down there if you want."
+},
+{
+"start": 542.16,
+"end": 545.76,
+"text": "All right, thank you very much. We'll"
+},
+{
+"start": 543.8,
+"end": 547.04,
+"text": "swing by later on today. What What time"
+},
+{
+"start": 545.76,
+"end": 549.16,
+"text": "do you end up back? Yeah, like 5:30,"
+},
+{
+"start": 547.04,
+"end": 550.6,
+"text": "6:00, 7:00. So, I'm coming by tomorrow."
+},
+{
+"start": 549.16,
+"end": 551.56,
+"text": "All right, Sean. All right, Sean. I'll"
+},
+{
+"start": 550.6,
+"end": 553.16,
+"text": "call you."
+},
+{
+"start": 551.56,
+"end": 555.44,
+"text": "So, we're not taking it right now? No."
+},
+{
+"start": 553.16,
+"end": 556.68,
+"text": "So, no need for this. No, you don't need"
+},
+{
+"start": 555.44,
+"end": 557.84,
+"text": "that. Sorry about that. No, it's all"
+},
+{
+"start": 556.68,
+"end": 558.72,
+"text": "good. No, I just don't want you anybody"
+},
+{
+"start": 557.84,
+"end": 560.08,
+"text": "to get"
+},
+{
+"start": 558.72,
+"end": 561.72,
+"text": "in trouble."
+},
+{
+"start": 560.08,
+"end": 563.88,
+"text": "We've had it go both ways, but I"
+},
+{
+"start": 561.72,
+"end": 565.72,
+"text": "appreciate you, man. Thank you."
+},
+{
+"start": 563.88,
+"end": 567.64,
+"text": "Kimberly and Shenton were booked into"
+},
+{
+"start": 565.72,
+"end": 570.12,
+"text": "the Martin County Jail and were charged"
+},
+{
+"start": 567.64,
+"end": 572.0,
+"text": "with grand theft, use or possession of"
+},
+{
+"start": 570.12,
+"end": 574.24,
+"text": "the ID of another person without"
+},
+{
+"start": 572.0,
+"end": 576.84,
+"text": "consent, and possession of a fictitious"
+},
+{
+"start": 574.24,
+"end": 578.16,
+"text": "driver's license or ID. The electronics"
+},
+{
+"start": 576.84,
+"end": 581.68,
+"text": "were returned to the sender and the"
+},
+{
+"start": 578.16,
+"end": 581.68,
+"text": "victim's name was cleared."
+}
+]
+},
+"uy68Dtdh7Gw": {
+"source": "auto",
+"cues": [
+{
+"start": 0.64,
+"end": 3.4,
+"text": "They had my phone number, my address,"
+},
+{
+"start": 2.7199999999999998,
+"end": 5.48,
+"text": "everything."
+},
+{
+"start": 3.4,
+"end": 7.44,
+"text": ">> It was those details that had Genie Moss"
+},
+{
+"start": 5.48,
+"end": 9.8,
+"text": "convinced she was talking to a Rogers"
+},
+{
+"start": 7.44,
+"end": 11.36,
+"text": "representative. Back in April, Genie"
+},
+{
+"start": 9.8,
+"end": 14.0,
+"text": "says she received a phone call about a"
+},
+{
+"start": 11.36,
+"end": 14.76,
+"text": "special promo to upgrade her mobile"
+},
+{
+"start": 14.0,
+"end": 17.16,
+"text": "device."
+},
+{
+"start": 14.76,
+"end": 19.24,
+"text": ">> I had no qualms that I was speaking to"
+},
+{
+"start": 17.16,
+"end": 21.04,
+"text": "somebody other than Rogers."
+},
+{
+"start": 19.24,
+"end": 23.08,
+"text": ">> Genie accepted the offer and says she"
+},
+{
+"start": 21.04,
+"end": 24.92,
+"text": "received another call the next day where"
+},
+{
+"start": 23.08,
+"end": 26.12,
+"text": "she provided her driver's license to"
+},
+{
+"start": 24.92,
+"end": 28.84,
+"text": "confirm the order."
+},
+{
+"start": 26.12,
+"end": 30.32,
+"text": ">> From there, things just"
+},
+{
+"start": 28.84,
+"end": 32.32,
+"text": "went from bad to worse."
+},
+{
+"start": 30.32,
+"end": 34.68,
+"text": ">> The new device arrived, but in the wrong"
+},
+{
+"start": 32.32,
+"end": 37.64,
+"text": "color. Genie says she was contacted"
+},
+{
+"start": 34.68,
+"end": 38.52,
+"text": "again by the same caller apologizing for"
+},
+{
+"start": 37.64,
+"end": 40.16,
+"text": "the mistake."
+},
+{
+"start": 38.52,
+"end": 42.6,
+"text": ">> For your trouble,"
+},
+{
+"start": 40.16,
+"end": 45.32,
+"text": "uh we'll send you the orange iPhone Pro"
+},
+{
+"start": 42.6,
+"end": 47.24,
+"text": "Max and we will send a case with it."
+},
+{
+"start": 45.32,
+"end": 49.44,
+"text": ">> Genie was sent a prepaid shipping label"
+},
+{
+"start": 47.24,
+"end": 52.04,
+"text": "and couriered back the device thinking"
+},
+{
+"start": 49.44,
+"end": 54.44,
+"text": "it was going to Rogers. Days later,"
+},
+{
+"start": 52.04,
+"end": 57.28,
+"text": "another package arrived at Genie's home."
+},
+{
+"start": 54.44,
+"end": 59.76,
+"text": "She says it contained two older devices."
+},
+{
+"start": 57.28,
+"end": 61.84,
+"text": "Again, Genie was directed to courier the"
+},
+{
+"start": 59.76,
+"end": 64.199,
+"text": "phones back with a prepaid shipping"
+},
+{
+"start": 61.84,
+"end": 66.52,
+"text": "label provided by that same caller."
+},
+{
+"start": 64.199,
+"end": 68.64,
+"text": ">> I was starting to think after the second"
+},
+{
+"start": 66.52,
+"end": 69.88,
+"text": "time that I had sent something back that"
+},
+{
+"start": 68.64,
+"end": 71.64,
+"text": "it was a scam."
+},
+{
+"start": 69.88,
+"end": 73.44,
+"text": ">> Genie reached out to Rogers but says she"
+},
+{
+"start": 71.64,
+"end": 75.96,
+"text": "received little support."
+},
+{
+"start": 73.44,
+"end": 77.72,
+"text": ">> There's just constant roadblocks with"
+},
+{
+"start": 75.96,
+"end": 78.56,
+"text": "Rogers. You can't get through and talk"
+},
+{
+"start": 77.72,
+"end": 80.12,
+"text": "to a person."
+},
+{
+"start": 78.56,
+"end": 82.4,
+"text": ">> Making matters worse, Genie started"
+},
+{
+"start": 80.12,
+"end": 84.44,
+"text": "receiving emails from a buy now, pay"
+},
+{
+"start": 82.4,
+"end": 87.08,
+"text": "later lending company called Affirm"
+},
+{
+"start": 84.44,
+"end": 89.04,
+"text": "stating her payments were overdue. Later"
+},
+{
+"start": 87.08,
+"end": 91.24,
+"text": "discovering she owed the company over"
+},
+{
+"start": 89.04,
+"end": 94.2,
+"text": "$2,500."
+},
+{
+"start": 91.24,
+"end": 95.32,
+"text": "Genie says she contacted Affirm but got"
+},
+{
+"start": 94.2,
+"end": 98.92,
+"text": "no response."
+},
+{
+"start": 95.32,
+"end": 100.84,
+"text": ">> I continually got bills from them."
+},
+{
+"start": 98.92,
+"end": 102.2,
+"text": ">> Consumer Matters reached out to Affirm."
+},
+{
+"start": 100.84,
+"end": 104.08,
+"text": "The next day, Genie received"
+},
+{
+"start": 102.2,
+"end": 105.96,
+"text": "confirmation she would not be held"
+},
+{
+"start": 104.08,
+"end": 106.48,
+"text": "responsible for the loan made in her"
+},
+{
+"start": 105.96,
+"end": 109.04,
+"text": "name."
+},
+{
+"start": 106.48,
+"end": 110.04,
+"text": ">> It was you advocating for me that solved"
+},
+{
+"start": 109.04,
+"end": 111.68,
+"text": "that problem."
+},
+{
+"start": 110.04,
+"end": 113.76,
+"text": ">> According to the Canadian Anti-Fraud"
+},
+{
+"start": 111.68,
+"end": 116.16,
+"text": "Centre, the cell phone service provider"
+},
+{
+"start": 113.76,
+"end": 119.2,
+"text": "scam is spreading across the country."
+},
+{
+"start": 116.16,
+"end": 121.28,
+"text": ">> So far the first 6 months of 2026, over"
+},
+{
+"start": 119.2,
+"end": 122.04,
+"text": "17 million reported losses due to the"
+},
+{
+"start": 121.28,
+"end": 123.52,
+"text": "service fraud."
+},
+{
+"start": 122.04,
+"end": 125.52,
+"text": ">> When we reached out to Rogers about"
+},
+{
+"start": 123.52,
+"end": 127.88,
+"text": "Genie's case, the telecom stated in"
+},
+{
+"start": 125.52,
+"end": 130.0,
+"text": "part, \"We are continually updating our"
+},
+{
+"start": 127.88,
+"end": 132.24,
+"text": "processes and sharing information with"
+},
+{
+"start": 130.0,
+"end": 134.64,
+"text": "our customers on how to stay protected"
+},
+{
+"start": 132.24,
+"end": 137.0,
+"text": "as scammers evolve their tactics.\""
+},
+{
+"start": 134.64,
+"end": 138.68,
+"text": "Rogers also confirming two new iPhones"
+},
+{
+"start": 137.0,
+"end": 141.32,
+"text": "were ordered and delivered to Genie's"
+},
+{
+"start": 138.68,
+"end": 143.76,
+"text": "address after successfully completing"
+},
+{
+"start": 141.32,
+"end": 146.24,
+"text": "the account authentication and ID"
+},
+{
+"start": 143.76,
+"end": 148.32,
+"text": "verification process."
+},
+{
+"start": 146.24,
+"end": 150.28,
+"text": "Rogers has told Genie it will waive her"
+},
+{
+"start": 148.32,
+"end": 152.36,
+"text": "late payment fees and service charges"
+},
+{
+"start": 150.28,
+"end": 155.28,
+"text": "associated with the two fraudulent"
+},
+{
+"start": 152.36,
+"end": 157.0,
+"text": "lines. Still, she owes Rogers over"
+},
+{
+"start": 155.28,
+"end": 158.6,
+"text": "$4,000"
+},
+{
+"start": 157.0,
+"end": 160.8,
+"text": "for the two devices."
+},
+{
+"start": 158.6,
+"end": 161.88,
+"text": ">> I think the scammers seem to be one step"
+},
+{
+"start": 160.8,
+"end": 165.68,
+"text": "ahead."
+},
+{
+"start": 161.88,
+"end": 165.68,
+"text": "So, I think Rogers has work to do."
+}
+]
 }
 }
