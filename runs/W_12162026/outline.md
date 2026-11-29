@@ -8,7 +8,7 @@ Eight people, one scam: a call from "your phone company" with a reward for being
 
 ## THE SHOW
 
-1. Tease (opens on clip 1: "Guy FaceTimes me, he says, I need to see the back of the phone boxes")
+1. Tease (Jeff to camera on the scam itself; no open package)
 2. THEY GET YOU ON FACETIME TO SHOW THEM THE BOXES… AND YOU GET A $5,128 BILL (clip 1)
 3. LISTEN: THE "FREE UPGRADE" CALL SOUNDS JUST LIKE YOUR PHONE COMPANY… AND IT GOT THIS MAN TWICE (clip 2)
 4. ONE CODE TEXTED TO YOUR PHONE… AND THEY'RE INSIDE YOUR ACCOUNT (clip 3)
@@ -181,7 +181,7 @@ Eight people, one scam: a call from "your phone company" with a reward for being
 - **Climb:** scarier every case (producer, 11/29: keep ramping, smooth transitions): they watch you on FaceTime → you hear their real voicemail and they work your own app → one code and they're inside your account, and it looks like you said yes → they fake AT&T's emails from a call centre → phones ship straight to the thief → the real company vouches for them → after the break: your identity, a loan in your name → six phones and $17,000. Each Out names the next twist.
 - **Framing:** a call from "your phone company" about a new phone.
 - **Action first (producer, 11/29):** every clip opens on what the crooks did, not on the sit-down; Southaven ends on the reporter calling "Jason" back. Producer, 11/29: eight clips, 0:30–1:30 each, lots of examples.
-- **Open package:** clip 1: "Guy FaceTimes me, he says, I need to see the back of the phone boxes."
+- **Open package:** none (producer, 11/29): the open is Jeff to camera on the scam itself, not built on a clip.
 - **Payoff point:** A10
 - **Weight:** 100% of show · 8 cases · 8 clips · about 9:05 of outside video (0:44–1:29 each)
 

@@ -43,3 +43,13 @@ Nothing else. After this, the draft goes to the review loop.
 ## Review loop, round 2 BLOCKER fix (sent to the writer as a note)
 
 1. **Case 4 button sequence.** ""JASON'S" NUMBER HAD CHANGED. THE REPORTER CALLED IT ANYWAY…" reverses the order and states an inference as fact: the reporter tried calling Jason back, got a recorded vacation message, and concluded the number must have changed (transcript 95dQerPdanU 4:08–4:19; Action News 5 article). Move: say what she did and what she got, in that order, with no claim that the number "had changed" and no claim about who holds that number.
+
+## Producer note, 11/29: rewrite the cold open (sent to the writer as a note)
+
+The producer doesn't want the open built on the Delaware clip ("I don't know why you keep leaning on it"). Delaware stays case 1. Moves:
+
+1. **Drop the open-package cue and every tease line that describes the clip** (the man showing a stranger four boxes on FaceTime, the 50 years, the $5,128). No video under the open.
+2. **Open on the scam itself, Jeff straight to camera, to the viewer.** Put the viewer in it: the call from "your phone company," the reward for being loyal, the phone that really shows up, the second call, and who ends up with the bill. The first two lines grab: the most unsettling thing about the scam, then what it means for you. Second person, plain, short.
+3. **Then one or two promises from the show** (generic people, nothing a clip pays off), and the one-rule promise. Keep it short: about the length it is now or shorter.
+4. **Case 1 now carries Delaware fresh.** Make sure its first lines don't repeat what the new open says, and that the open doesn't pre-tell case 1's moments.
+5. Nothing else changes.
