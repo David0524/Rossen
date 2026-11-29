@@ -135,9 +135,9 @@ A man loyal to AT&T for 50 years gets a "reward" call, and the crooks watch him 
 
 ## Jeff should know
 
-- A3: her husband took the first call and she joined on three-way. AT&T removed the ~$2,000 charge after the station got involved; AT&T called it "a sophisticated scam." The bill came days before Christmas 2025.
 - A2: he bought the phones himself at the store, so say "a reward for being loyal" or "free upgrade," not "free iPhone." AT&T took care of it after CBS Philadelphia called.
 - A2: the "don't mention it at the store" line is the reporter's (2:36 onward, outside the cut). It's the red flag; Jeff says it in the setup.
+- A3: her husband took the first call and she joined on three-way. AT&T removed the ~$2,000 charge after the station got involved; AT&T called it "a sophisticated scam." The bill came days before Christmas 2025.
 - A4: "we make them pay" is how he quotes what Comcast told him, not a Comcast statement. Comcast refunded him after the station called.
 - A5: Rogers told CTV it warns customers about return scams; she says she didn't get the warnings. Rogers canceled the lines, waived service fees and about $300; as of Sep 28 she still owed almost $17,000. Both sides are outside the cut, so don't air either.
 - A6: AT&T's page says scammers ask you to "ship your phone to an unknown address." The one rule is a plain-English version of that.
