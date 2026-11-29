@@ -10,3 +10,11 @@ Cases (rev 10, eight clips, scarier every case): Delaware (FaceTime, $5,128) →
 - [ ] "Fraud line" in step 2 is generic.
 - [ ] For future sessions, add `YOUTUBE_COOKIES_B64` to the environment's settings (see `harvest/README.md`).
 - [ ] In reserve: Shamim Rahimi, CBC free-iPad case, both bodycams, Long Island porch ring, 86-year-old landline/$25K (ABC7), Edmonton $20M bust.
+
+## Bible (written 11/29)
+
+`bible/F2 Wed 12_16 -- YOUR PHONE COMPANY CALLS WITH A FREE UPGRADE - HANG UP.docx` + `-- SOURCE LOG.docx` (FINAL, 8 clips). Written by a Sonnet writer from `bible/research_packet.md`; two director rounds (`bible/REVIEW_NOTES.md`); review loop 2 rounds, 3 BLOCKERs fixed, none open (`bible/REVIEW_LOOP.md`).
+
+- [ ] Open decisions in the bible: dip "555 MAIN STREET" in clip 2; graphic for the two protection steps; next video in the close.
+- [ ] Confirm the 12/16 OmniWatch spot.
+- [ ] Review-loop WARNINGs for the producer (in `bible/REVIEW_LOOP.md`), incl. pad clip outs ~1s (clips 3, 5, 7, 8 especially).

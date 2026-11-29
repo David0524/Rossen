@@ -90,7 +90,7 @@ Eight people, one scam: a call from "your phone company" with a reward for being
   - **1:48–2:57 ("SHIPPED OFF TO COMPLETE STRANGERS") // BUTT 3:59–4:19 ("DREAM VACATION OR TRIP?")**
   - *Soundbite: "Once she gave him that info, she got a confirmation email with what appeared to be an AT&T logo and agent ID… billingpromotions.com. So, you thought it was real? Yes. The phone was shipped to my house. The next morning, probably like 4:00 or 5:00 in the morning, UPS drops off a package… this particular phone that I've received is not a promotional phone… Jason told her to send the phone to a specific address and he'd send her another one. So, she did… I was like, mm, I can just go in the store… 'No, it has to be done here.'… She was on the hook for a new phone that she had now shipped off to complete strangers." // "They sound like they were in a warehouse or a call center. It was other people I could hear… I tried to call Jason myself, but his new phone must have come with a new number. 'Looking to book your next dream vacation or trip?'"*
 
-- **Out:** She says it sounded like a call centre. And when the reporter tried "Jason" back, the number had changed: a vacation pitch picked up. She was stuck with almost $2,000. And she at least held the phone. The next woman never even saw hers.
+- **Out:** She says it sounded like a call centre. And when the reporter tried calling "Jason" back, she got a recorded vacation pitch. She was stuck with almost $2,000. And she at least held the phone. The next woman never even saw hers.
 - **Red flag:** when she said she'd just go to the store, they said no. A real deal works at the store.
 
 ## THEY KNEW HOW MANY WATCHES WERE ON HER ACCOUNT… AND HER BILL DOUBLED

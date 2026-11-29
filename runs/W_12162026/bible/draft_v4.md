@@ -224,7 +224,9 @@ OUT: (WE MAKE THEM PAY)
 
 -HOW DO THEY KNOW ALL THAT ABOUT YOU?
 
--A SECURITY EXPERT SAYS THE CROOKS HAVE **A TON OF DATA** ON THE PEOPLE THEY TARGET. IT COMES FROM **DATA BREACHES**. {{JEFF PLEASE NOTE: That's a security expert (YouMail's CEO) in the Illinois package, speaking of the people crooks scam. The BBB official in the Mississippi package gave figures but not this line; don't credit it to the BBB. Don't tie any one company's breach to any one case.}}
+-A SECURITY EXPERT SAYS CROOKS HAVE **A TON OF DATA** ON THE PEOPLE THEY TARGET.
+
+-IT COMES FROM **DATA BREACHES**. {{JEFF PLEASE NOTE: That's YouMail's CEO in the Illinois package. The BBB official in the Mississippi package didn't say it; don't credit the BBB. Don't tie any one company's breach to any one case.}}
 
 -SO WOULDN'T YOU WANT TO KNOW IF YOUR INFORMATION IS OUT THERE?
 
