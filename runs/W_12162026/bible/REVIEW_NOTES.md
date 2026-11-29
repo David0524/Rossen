@@ -34,3 +34,8 @@ Big improvement: the tease is short, the tags are gone, the lead-in gathers the 
 4. **"UNREAL" twice in eight lines in case 4** (the lead-in and the button). Keep one.
 
 Nothing else. After this, the draft goes to the review loop.
+
+## Review loop, round 1 BLOCKER fixes (sent to the writer as notes)
+
+1. **Lead-in: wrong speaker.** "THE BETTER BUSINESS BUREAU SAYS IT COMES FROM DATA BREACHES" — the reviewer, checking the station's article, found the data-breach line isn't the BBB official's (it follows his figures unlabeled and reads first person). The only clean attribution is the security expert in clip 2's package (YouMail's CEO: crooks "have a ton of data on the person they were scamming… that comes from data breaches"). Re-attribute the line to a security expert, keep it about the people they target, and update the JEFF note on it (it currently says the BBB is cited). Research packet facts 16/17 are corrected accordingly.
+2. **Case 4: the "Jason" callback.** The reporter says Jason's number had changed (the article: no longer in service), so the vacation greeting is not the crooks' line. Two moves: drop the runway question that sets the clip up as revealing who's on the other end of Jason's number, and rewrite the button so it says the number had changed and they got a vacation pitch instead; no implication that the crooks run the vacation line. The clip and its out stay.
