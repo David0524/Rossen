@@ -13,7 +13,7 @@ Cases (rev 10, eight clips, scarier every case): Delaware (FaceTime, $5,128) →
 
 ## Bible (written 11/29)
 
-`bible/F2 Wed 12_16 -- YOUR PHONE COMPANY CALLS WITH A FREE UPGRADE - HANG UP.docx` + `-- SOURCE LOG.docx` (FINAL, 8 clips). Written by a Sonnet writer from `bible/research_packet.md`; two director rounds (`bible/REVIEW_NOTES.md`); review loop 2 rounds, 3 BLOCKERs fixed, none open (`bible/REVIEW_LOOP.md`).
+`bible/F2 Wed 12_16 -- YOUR PHONE COMPANY CALLS WITH A FREE UPGRADE - HANG UP.docx` + `-- SOURCE LOG.docx` (FINAL, 8 clips; cold open rewritten 11/29 per producer: Jeff to camera on the scam, no open package — draft_v7.md). Written by a Sonnet writer from `bible/research_packet.md`; two director rounds (`bible/REVIEW_NOTES.md`); review loop 2 rounds, 3 BLOCKERs fixed, none open (`bible/REVIEW_LOOP.md`).
 
 - [ ] Open decisions in the bible: dip "555 MAIN STREET" in clip 2; graphic for the two protection steps; next video in the close.
 - [ ] Confirm the 12/16 OmniWatch spot.
