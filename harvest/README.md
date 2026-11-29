@@ -173,3 +173,10 @@ only. Nothing here forecloses it.
 
     python3 tests/test_offline.py       # 33 tests
     python3 tests/test_transcripts.py   # 24 tests
+
+## YouTube captions from a cloud container
+
+YouTube bot-walls cloud IPs ("Sign in to confirm you're not a bot"). Signed-in cookies get past it.
+`transcripts.py` reads `YOUTUBE_COOKIES_FILE` (path to a Netscape cookies.txt) or `YOUTUBE_COOKIES`
+(the file's contents, set as an environment variable in the environment's settings). Use a spare Google
+account, keep only the youtube.com lines, and never commit cookies to this repo.

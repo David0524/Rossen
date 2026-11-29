@@ -145,11 +145,49 @@ _SUB_OPTS = {
     "quiet": True,
     "no_warnings": True,
     "skip_download": True,
+    "ignore_no_formats_error": True,   # captions only; don't fail on video formats
     "writesubtitles": True,
     "writeautomaticsub": True,
     "subtitleslangs": ["en", "en-US", "en-orig"],
     "socket_timeout": 30,
 }
+
+
+def _cookiefile() -> str | None:
+    """YouTube bot-walls cloud IPs; signed-in cookies get past it.
+
+    YOUTUBE_COOKIES_FILE: path to a Netscape cookies.txt.
+    YOUTUBE_COOKIES: the file's contents (an environment variable set in the
+    environment's settings). Written once to a private temp file.
+    Never commit cookies to the repo.
+    """
+    import os
+    import tempfile
+    path = os.environ.get("YOUTUBE_COOKIES_FILE")
+    if path and os.path.exists(path):
+        return path
+    body = os.environ.get("YOUTUBE_COOKIES")
+    if not body:
+        return None
+    fd, tmp = tempfile.mkstemp(prefix="yt_cookies_", suffix=".txt")
+    with os.fdopen(fd, "w") as f:
+        f.write(body if body.endswith("\n") else body + "\n")
+    os.environ["YOUTUBE_COOKIES_FILE"] = tmp
+    return tmp
+
+
+def _sub_opts() -> dict:
+    opts = dict(_SUB_OPTS)
+    cf_ = _cookiefile()
+    if cf_:
+        opts["cookiefile"] = cf_
+    return opts
+
+
+def _en_keys(tracks: dict) -> list[str]:
+    """en, en-US, en-orig first, then any other English track id (e.g. 'en-uYU…')."""
+    pref = [k for k in ("en", "en-US", "en-orig") if k in tracks]
+    return pref + sorted(k for k in tracks if k.startswith("en") and k not in pref)
 
 
 def fetch_transcript(video_id: str, *, cache=None) -> Transcript | None:
@@ -163,7 +201,7 @@ def fetch_transcript(video_id: str, *, cache=None) -> Transcript | None:
 
     url = f"https://www.youtube.com/watch?v={video_id}"
     try:
-        with YoutubeDL(_SUB_OPTS) as ydl:
+        with YoutubeDL(_sub_opts()) as ydl:
             info = ydl.extract_info(url, download=False)
     except Exception as exc:                       # noqa: BLE001
         log.warning("caption lookup failed for %s: %s", video_id, exc)
@@ -171,7 +209,7 @@ def fetch_transcript(video_id: str, *, cache=None) -> Transcript | None:
 
     for key, source in (("subtitles", "manual"), ("automatic_captions", "auto")):
         tracks = (info or {}).get(key) or {}
-        for lang in ("en", "en-US", "en-orig"):
+        for lang in _en_keys(tracks):
             for fmt in tracks.get(lang, []):
                 if fmt.get("ext") not in ("vtt", "srt"):
                     continue
