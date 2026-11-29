@@ -60,3 +60,21 @@ The open now starts on the scam, as asked. Two fixes:
 1. **Sequence.** It opens on the end (the real phone, the bill), then backs up to the call, then "THEN COMES A SECOND CALL" lands after the command line, so "then" has nothing to follow. Tell it in order as a grabbing run (the call and the reward, the phone really shows up, the second call, the bill), and put the command after the run, not in the middle of it. The first two lines still have to grab.
 2. **Plural overclaim.** Only one man called the real company to check. Make that promise singular and generic.
 Keep it at or under 80 words.
+
+## Producer note, 11/29: voice pass (sent to the writer as notes)
+
+The producer: the draft is informative and tells the story well, but it doesn't sound like our bibles; something is missing. The director compared it with the team's edited bibles across the year (Drive: 5/6, 6/17, 7/1, 7/15, 7/22; 11/04 as shot; Kyle's 11/25 V2; TJ's 12/2 edits). Read `bible/voice_refs/recent_bibles_from_drive.md` and `bible/voice_refs/1104_as_shot.md` first, for the register. Don't copy their lines; match their energy. Same cases, same clips, same order, same facts and legal guardrails as draft_v7. Moves:
+
+1. **Jeff has a point of view, all the way through.** Every edited bible has Jeff reacting and taking sides: anger at the crooks, delight when they're caught, a personal stake, a "you and me" moment. Ours has essentially none. Give him a reaction at each turn, specific to that case, in his own register. This replaces the skill's one-or-two first-person cap for this show (producer instruction).
+2. **Say the genius of the scam out loud, early.** The team's bibles explain the psychology ("it's psychology… they told you something true, so you believe the next thing"). Here the hook is that the phone is real, the call sounds like your company, they know your account. Name it once, plainly, near the top of case 1 or in the run into it, then let the cases prove it.
+3. **A short "here's how it works" run.** One place, early, walks the viewer through the scam in second person, step by step. Then the cases show each twist.
+4. **Lead-ins carry feeling again.** The team uses a short reaction tag on many lead-ins ("this is crazy", "this is heartbreaking", "this is creepy", even "this is sick"). My round-1 note removed them: that was wrong for this house. Put them back where they fit, varied and true to each clip. Don't hang the same tag on every one.
+5. **Re-entry lines react, then say what it means.** The team's bold first line after a clip is a gut reaction plus the meaning ("THEY BLOCKED THEM IN!! THAT'S NOT ONE THIEF. THAT'S A CREW!!"). Ours mostly restate a number. Rework every re-entry line that way.
+6. **Company responses shrink to one line each.** The team writes one ("THEY'RE CHARGED… NOT CONVICTED."). Keep every required response from the packet, but in one line, not three or four. Keep "after a TV station called" to the two places it's in now.
+7. **Scale.** Add one or two scale lines from the packet's new "Scale facts" table (S1–S4), where they land hardest. Respect each row's limits.
+8. **Rhythm.** Let lines breathe with ellipses the way the team writes ("THEY LOAD YOUR STUFF ON THE TRUCK… AND HOLD IT HOSTAGE… UNTIL YOU PAY THOUSANDS MORE!"). Fragments are fine for punches; not every line should be one. The 16-word warning is a guide, not a wall.
+9. **Headers: shorter and hotter, ending on "!!" where it fits,** the way the team's are ("SAY NO TO THESE CREWS… AND THEY CAN TURN ON YOU!!"). Still no spoilers.
+10. **No places on people (producer).** Remove every state, province or country attached to a person: "this man", "this woman", "this mom", "this school bus driver". No "in Delaware", "in Canada", "Ontario", etc. on anyone. Places stay in JEFF notes. If "even into Canada" goes with this, fine.
+11. **Tease.** Keep the current Jeff-to-camera open (the producer approved the direction), but give it the same energy: the stakes, a quick run of the cases in a line each, and the viewer's objection turned around (the team does "and before you're like, 'I'd just say no'… you're going to meet a man who did"). Keep the one-rule promise. Keep it tight.
+
+Nothing about facts, sourcing, clips or the protection steps changes. After this, the review loop runs again on the changed lines.

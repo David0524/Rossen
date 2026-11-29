@@ -57,6 +57,19 @@ Built by the director, 11/29/2026, before the writer starts. Facts only. Nothing
 | 32 | Jeff covered the return-the-package version of this scam on his 9/25/2026 livestream ("The NEW Delivery Scam EXPLODING in 2026 — Don't Return THIS Package!", YouTube jJYkjMmj0Vs) | Sep 25, 2026 | channel uploads list | CONFIRMED | One first-person line framing today against his earlier warning is allowed (10/28 rule) if it doesn't slow the open; no clip added (outline is locked); no relative date ("in September", "last time")—frame it as "I've warned you about…" |
 | 31 | OmniWatch offers a free dark web scan to see if your personal information is out there | current | 11/04 as-shot bible (sponsor's own line) | CONFIRMED (house copy) | Only claim about OmniWatch the copy makes; the spot itself is `(((OMNIWATCH SPOT)))` |
 
+## Scale facts added 11/29 (voice pass) — one or two may go in the copy
+
+| # | Fact | Source | Status | Limits |
+|---|---|---|---|---|
+| S1 | Imposter scams were the most reported fraud in the US in 2025; people reported losing $3.5 billion to them | FTC press release, Jun 15, 2026 ("FTC data show people reported losing $3.5 billion to imposter scams in 2025"); also on screen in clip 1's package (CBS Philadelphia graphics at ~1:29–1:37: "IMPOSTER SCAMS MOST REPORTED", "$3.5 BILLION REPORTED LOSSES IN 2025") | CONFIRMED | All imposter scams, not this scam alone: say "crooks pretending to be companies and people you trust", not "this phone scam" |
+| S2 | Canadian Anti-Fraud Centre: this cell phone service-provider scam is spreading across Canada; over $17 million in reported service-fraud losses in the first six months of 2026 | Global News, Aug 20, 2026 (clip 7 package 1:50–2:02) | CONFIRMED as reported | Canada-wide figure; no place on any person |
+| S3 | Mid-South BBB: 34 reports of fake carrier promo calls in 18 months, 44% of them since October (as of Apr 2026) | Action News 5 (clip 4 package ~3:00–3:20) | CONFIRMED | Local numbers, not national |
+| S4 | Sudbury police: about 20 reports in a few weeks | CTV (clip 8, 2:01–2:08) | CONFIRMED | |
+
+## Producer note 11/29: no places on people
+
+No state, province or country attached to any person ("this man from Georgia" → "this man"). Places stay only in JEFF notes and the source log. (Overrides the skill's "locate by state" rule for this show.)
+
 ## Clips (air order; links are the YouTube copies the times are on)
 
 | Clip | Outlet | Link | In – out | Outcue (verbatim) | Timed on | Window check |
