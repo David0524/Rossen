@@ -157,8 +157,9 @@ def _cookiefile() -> str | None:
     """YouTube bot-walls cloud IPs; signed-in cookies get past it.
 
     YOUTUBE_COOKIES_FILE: path to a Netscape cookies.txt.
-    YOUTUBE_COOKIES: the file's contents (an environment variable set in the
-    environment's settings). Written once to a private temp file.
+    YOUTUBE_COOKIES: the file's contents, or YOUTUBE_COOKIES_B64: the file
+    base64-encoded on one line (easier to paste into the environment's
+    settings). Written once to a private temp file.
     Never commit cookies to the repo.
     """
     import os
@@ -167,6 +168,11 @@ def _cookiefile() -> str | None:
     if path and os.path.exists(path):
         return path
     body = os.environ.get("YOUTUBE_COOKIES")
+    b64 = os.environ.get("YOUTUBE_COOKIES_B64")
+    if not body and b64:
+        # One line, no spaces: safe to paste into an environment-variable box.
+        import base64
+        body = base64.b64decode("".join(b64.split())).decode("utf-8")
     if not body:
         return None
     fd, tmp = tempfile.mkstemp(prefix="yt_cookies_", suffix=".txt")

@@ -9,5 +9,5 @@ Cases (rev 4): Suffolk County ring (DA's surveillance video of the grab; victim;
 - [ ] Clip 2 LEGAL: indicted, not convicted; keep CBS's "still determining" line about the Barnard family.
 - [ ] Break: confirm the spots (12/9 desk outline had OmniWatch + Chapter).
 - [ ] Step 2 store pickup not checked on carrier pages; "fraud line" is generic.
-- [ ] YouTube cookies live only in this session's scratchpad. For future sessions, add `YOUTUBE_COOKIES` to the environment's settings (see `harvest/README.md`).
+- [ ] YouTube cookies live only in this session's scratchpad. For future sessions, add `YOUTUBE_COOKIES_B64` to the environment's settings (see `harvest/README.md`).
 - [ ] In reserve: Florida bodycam (slow, creator re-upload), 86-year-old landline/$25K (ABC7), Edmonton $20M bust.

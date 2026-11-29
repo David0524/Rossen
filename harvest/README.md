@@ -177,6 +177,6 @@ only. Nothing here forecloses it.
 ## YouTube captions from a cloud container
 
 YouTube bot-walls cloud IPs ("Sign in to confirm you're not a bot"). Signed-in cookies get past it.
-`transcripts.py` reads `YOUTUBE_COOKIES_FILE` (path to a Netscape cookies.txt) or `YOUTUBE_COOKIES`
+`transcripts.py` reads `YOUTUBE_COOKIES_FILE` (path to a Netscape cookies.txt), `YOUTUBE_COOKIES_B64` (the file base64-encoded on one line, easiest to paste), or `YOUTUBE_COOKIES`
 (the file's contents, set as an environment variable in the environment's settings). Use a spare Google
 account, keep only the youtube.com lines, and never commit cookies to this repo.
