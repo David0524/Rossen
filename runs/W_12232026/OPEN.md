@@ -8,6 +8,7 @@ B/C near-misses: lottery clerks keeping winners; tow/shop holds your car.
 
 - [x] Verdicts 11/30: pitch 1, 2, 4, 5, 6; squatters (#3) cut (too close to deed fraud).
 - [x] Pitch email drafted (`pitch_email.txt`, checker OK).
-- [ ] Jeff's answer on the email, then Step 3: build `Prebible F2 12_23.docx` for the approved stories only.
+- [x] Pitch sheet built early for the meeting (`Prebible F2 12_23.docx`, 5 stories).
+- [ ] Jeff's answer on the email; trim the sheet to the approved stories if needed.
 - [ ] Meeting: did Jeff see the Oct 25 mail-carrier pitch? Don't run #1 and #5 close together.
 - [ ] Log verdicts in the pre-bible calibration log.
