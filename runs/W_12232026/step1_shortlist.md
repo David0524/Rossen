@@ -70,12 +70,20 @@ Six themes passed the quality gate (target 10 to 12). The list was not padded.
 - Does the squatter story fit our audience?
 - If both #1 and #5 go forward, keep them apart.
 
-## Verdicts (to fill)
-| # | Pitch / Don't pitch |
-|---|---|
-| 1 | |
-| 2 | |
-| 3 | |
-| 4 | |
-| 5 | |
-| 6 | |
+## Verdicts (producer, 11/30)
+| # | Verdict | Note |
+|---|---|---|
+| 1 | PITCH | |
+| 2 | PITCH | |
+| 3 | DON'T | "We did something similar with deed fraud." |
+| 4 | PITCH | |
+| 5 | PITCH | |
+| 6 | PITCH | |
+
+Calibration-log lines (for references/calibration-log.md once skill edits are approved):
+2026-11-30 | Mailman steals holiday cards | mail | 2/2/2/2/2/1/2 = 13 | PITCH |
+2026-11-30 | Utility-worker impostors | home | 2/2/2/2/1/2/1 = 12 | PITCH |
+2026-11-30 | Squatters take a senior's home | home | 2/2/2/2/2/2/1 = 13 | DON'T | Too close to deed fraud (retired). Gate note: treat squatters as part of the deed-fraud family under H4.
+2026-11-30 | Furnace "carbon monoxide" scare | home | 2/2/2/2/2/1/2 = 13 | PITCH |
+2026-11-30 | Bank tellers draining elderly accounts | cards | 2/1/2/2/1/2/1 = 11 | PITCH |
+2026-11-30 | "Free" solar liens | home | 2/2/2/2/1/2/1 = 12 | PITCH |
