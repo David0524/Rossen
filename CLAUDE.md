@@ -72,4 +72,4 @@ Project in progress: audience data and a packaging skill — read `docs/PLATFORM
 YouTube/Facebook data arrives or the producer asks about titles, thumbnails, retention or the misses log.
 
 Deals sales data: the producer sends Amazon/Walmart affiliate exports weekly. Follow `deals/README.md`
-to add them and refresh `deals/WHAT_SELLS.md`.
+to load them into the Rundown "Deal Shows" base.
