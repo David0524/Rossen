@@ -71,5 +71,5 @@ Each run's open items live in `runs/<RUN_ID>/OPEN.md`, not here.
 Project in progress: audience data and a packaging skill — read `docs/PLATFORM_DATA_PLAN.md` when the
 YouTube/Facebook data arrives or the producer asks about titles, thumbnails, retention or the misses log.
 
-Deals sales data: the producer sends Amazon/Walmart affiliate exports weekly. Follow `deals/README.md`
-to load them into the Rundown "Deal Shows" base.
+Sales tracking: the producer sends the Walmart (later Amazon) affiliate export weekly. Follow `deals/README.md`
+to load it into the Rundown "Sales" tab.
