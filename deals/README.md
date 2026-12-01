@@ -15,6 +15,10 @@ Views: By Category, By Source.
 
 Notes: grocery pickup items ("OPD") and items Walmart leaves unnamed are grouped per category.
 Most orders show "Pending" until Walmart approves them; re-load later weeks to pick up changes.
-Amazon: not set up yet (needs the Associates login; Earnings report by tracking ID).
+Amazon: Reports → Download Reports → Commissions → Linked Product (XLSX), date range = last week.
+`python3 -I tools/load_amazon_sales.py <file> --start YYYY-MM-DD --end YYYY-MM-DD` (Amazon stamps one date on
+every row, so the range must be passed). Source stays blank: Amazon doesn't report referrers; Sub ID = tracking ID.
+Bounties and Creator Connections aren't in that report. History: Jan 1–Nov 30, 2026 loaded as one row per product
+(Week = 2026-01-01); weekly rows start 11/30 or 12/1.
 Tokens live in environment secrets, never in the repo. Rundown API: use IDs, not names; no filter/sort for
 table-scoped tokens, so pull the table and filter locally.
