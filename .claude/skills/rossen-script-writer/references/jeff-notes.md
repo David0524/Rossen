@@ -35,7 +35,8 @@ Rules:
 - **Not a dumping ground.** Verification status and URLs stay in the source log;
   staging and preference calls stay as red `(((DECIDE …)))` / `(((JEFF - …)))`
   open decisions. A comment is background for Jeff, not a question to him.
-- **Judgment, not quota.** Most stories need one to three. Don't comment a line
+- **Judgment, not quota.** A handful per show, not per story (12/16). Write one
+  only where an ad-lib could misstate a fact on that line. Don't comment a line
   that's self-explanatory.
 
 ### The aphorism trap
@@ -71,11 +72,35 @@ sentence architecture (`NOT TWENTY DOLLARS. NOT FIVE. ZERO.`). **Intensity comes
 from punctuation, caps and bold, which survive paraphrase — never from a built
 sentence.** `check_bible.py` lists aphorism candidates; run the test on each.
 
-## How many (10/28)
+## How many (12/16, replaces 10/28's "about a dozen")
+
+The 12/16 draft carried 12 notes for seven stories; the team kept 2. **Aim for a
+handful per show.** A note earns its place only where Jeff, ad-libbing, could
+misstate a fact on that line.
+
+**Keep:**
+- **The exact wording of a company statement the copy paraphrases**, so Jeff
+  doesn't overstate it: on `-AT&T SAYS IT RESOLVED IT…`, the note gave AT&T's
+  actual words.
+- **The scope of a stat kept off air on purpose**: the FTC's $3.5 billion is all
+  company-imposter losses, not phone scams alone.
+- **A Canadian-dollar figure** (12/16 rule: no Canada on air): the country and
+  the US conversion.
+
+**Don't write:**
+- **Case dates or "keep it undated"**: the 11/11 evergreen rule already covers
+  the copy.
+- **Unconfirmed names or provinces**: the copy doesn't name them.
+- **Notes to the producer about writing choices** ("said twice on purpose"):
+  those go in the chat reply.
+- **Notes on a line that was cut**: delete the note with the line. If a note is
+  now the only place a dropped figure appears, say so in the reply.
+
+### 10/28, for the record
 
 The 10/28 draft carried 27 notes; the team kept 11. Every survivor guards a line
 that still airs: a nuance, the limit of a number, a legal status, a guest's
-credential to confirm. Aim for **about a dozen** in a Wednesday show. Cut notes on
+credential to confirm. (10/28 aimed for about a dozen; 12/16 lowered it to a handful.) Cut notes on
 lines that only exist to protect the writer, and notes that restate what the copy
 already says. Corporate background the viewer doesn't need (who owns which brand,
 which settlement was how large) goes in a note *instead of* the copy, not in both.

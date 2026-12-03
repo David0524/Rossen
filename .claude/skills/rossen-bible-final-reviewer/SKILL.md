@@ -28,6 +28,8 @@ is out of scope unless explicitly requested.
 | `references/producer-kit/rossen-voice.md` | Voice compliance. Its 12-point review checklist is dimension 3's rubric. |
 | `references/producer-kit/bible-format-ghost-tapping.md` | Structure compliance for a live scam show; the common-errors list. |
 | `references/producer-kit/sponsor-script-rules.md` | A sponsor read is in the bible, or sponsor copy was sent for review. |
+| `references/examples/producer-edits-2026-12-16.md` | **Every review.** The 12/16 edits and the producer's 12/3 rulings; dimension 14's rubric. |
+| `references/version-compare.md` | **Whenever two versions of a bible are compared** (before/after, draft/final, "what changed"), and for dimension 14's revision checks. |
 | `references/producer-kit/script-notes.md` + `references/examples/script-notes-kroger-*.md` | When the deliverable is notes for the writer. |
 | `references/producer-kit/jeff-brief.md` + `references/examples/jeff-brief-2026-09-24.md` | When asked for Jeff's 30-second brief. |
 | `references/examples/producer-edits-2026-10-28.md` | **Every review.** The team's edits to the 10/28 F2 draft, with 13 lessons. Dimension 11's rubric: what earns air, Jeff's archive, viewer-facing headers, hedges, the viewer close, and what a cut leaves dangling. |
@@ -48,8 +50,8 @@ It returns two things:
    missing `OUT:` lines, missing CTA or `END OF SHOW`, absent protection beats,
    sponsor blocks interrupting a clip run, off-register words, address and
    account-number patterns, over-long verbatim quotes, tease-versus-body figure
-   drift, tease promises the body never names, runs of three clips with no
-   takeaway, and the Oct 2026 checks: missing page breaks between cases, a guest
+   drift, a closing protection list or tease promise (both dropped 12/16), runs
+   of three clips with no takeaway, and the Oct 2026 checks: missing page breaks between cases, a guest
    exiting without a full name, lines over 16 words, stat runs with nothing on
    screen, stories that open on their own title, tease lines that give away a
    red flag or step, and malformed JEFF PLEASE NOTE comments. Drop these straight into your tables. Do not re-derive them by eye;
@@ -148,12 +150,10 @@ Mostly covered by Step 0. Read its findings, then check by eye what it cannot:
   build to the payoff; dimension 12).
 - The tease block and the body agree — no story teased that isn't in the body,
   none in the body that isn't teased.
-- **Every tease promise is paid off by name.** `THE ONE MOVE` in the open means
-  the body says `THE ONE MOVE` where it lands. Step 0 flags promise phrases the
-  body never repeats; judge any it misses by eye.
-- **A red flag after every victim case.** Each case ends with a one-line
-  takeaway before the next case starts, not only the closing list or the guest's
-  tips. Step 0 warns on three sound clips with no takeaway between them. Flag
+- **No tease promise and no closing protection list (12/16).** Flag either as a
+  NOTE (dimension 14).
+- **A takeaway after every victim case.** Each case ends on `SO WHAT DO YOU DO?`
+  and one rule before the next case starts (12/16), not on the guest's tips. Step 0 warns on three sound clips with no takeaway between them. Flag
   "the tell" in black copy: it's producer shorthand, never said on air; Jeff
   says `RED FLAG`.
 - **Cases inside a story lead with the real loss.** A near-miss ahead of a
@@ -170,7 +170,7 @@ These five come from Ryan's notes on the 10/14 bible (Oct 8, 2026).
 
 From David's notes (Oct 2026) — Step 0 flags the mechanical half of each:
 
-- **The super tease doesn't give the story away.** No red flag, protection step
+- **The super tease doesn't give the story away.** No red flag, rule
   or clip outcome in the tease; if a viewer could skip the show after it, it's a
   WARNING. **Its first lines match the opening video package** — what's on
   screen, not a general line about the topic. Judge this one by eye against the
@@ -462,6 +462,66 @@ read for the rest.
   the story forward (`AND NOW IT'S SPREADING`, `BUT IT GETS WORSE`): WARNING
   when two or more clips in a row are flat, NOTE for one.
 
+### 14. The 12/16 edits, and what a revision introduces
+
+Rubric: `references/examples/producer-edits-2026-12-16.md` and "The 12/16 edits" in
+`rossen-script-writer`'s SKILL.md (producer rulings, 12/3/2026). They outrank older
+rules here. `check_bible.py` warns on a case with no takeaway, recap openers,
+generic reactions after a clip, Canada words in copy, a total, an F2 `BUT FIRST`
+sponsor line and a close with no `END SCREEN` cue; read for the rest.
+
+**The 12/16 shape.**
+- **A closing `HERE'S HOW TO PROTECT YOURSELF` list or a tease promise** (`STICK
+  AROUND FOR THE ONE RULE…`, `THE ONE MOVE`): NOTE. Both were dropped.
+- **A case that doesn't end on `SO WHAT DO YOU DO?` and one `DON'T`/`NEVER` rule**:
+  WARNING; a story with no protective advice at all: BLOCKER.
+- **A runway that asks instead of teaching** (`SO WHAT HAPPENS…?`, `WHAT DID THAT
+  ONE CODE COST HER?`), or a case with no second-person walkthrough before the
+  person comes in: NOTE.
+- **More than one outcome line and one company line after a clip** (a second
+  dollar figure, a regional stat, a police count): NOTE. A company outcome not
+  written as `[COMPANY] SAYS…` when only the company's word supports it: WARNING.
+- **Generic reaction after a clip** (`I HATE THIS ONE`) or a `REMEMBER THAT…` /
+  `SAME SCAM…` recap: NOTE. `AND BY THE WAY…` as a bridge is fine.
+- **Canada on air**: any country, province, city or Canadian carrier name in black
+  copy: WARNING. A CAD figure with no JEFF note giving the US conversion: WARNING.
+- **F2 sponsor setup** not in the 12/16 order (victim-quote header, breach logic,
+  `…IT'S FREE. CHECK THIS OUT!`, `SPONSOR TEASE`, `OMNIWATCH SPOT`), OmniWatch named
+  in black, or "next" lines before it: NOTE.
+- **The close** missing the `END SCREEN` cue, or the next video left as an empty
+  cue: NOTE.
+- **A spoken address in a clip with no `(((EDIT - DIP AUDIO …)))` cue**: WARNING.
+- **JEFF notes** past a handful in a show: NOTE, naming the ones that guard nothing.
+
+**What a revision introduces.** When the bible is a revised or producer-edited
+version, run these against the newer file (how to compare versions:
+`references/version-compare.md`):
+
+1. **The runway matches its clip.** Every person or case introduced between the
+   last button (or header) and a `PLAY CLIP` must be in that clip. A no-clip case
+   sitting inside another clip's runway makes the copy say something false about
+   it (AI sob stories: the "Mum" case, no money lost, moved under `SO HOW DID THE
+   MONEY DISAPPEAR?`): WARNING, BLOCKER if the false fact is a loss or a crime.
+   A case with no clip goes after a clip's button.
+2. **The same hook on both sides of a header** (`AND THE BIGGEST LOSS OF ALL…`
+   then `THE BIGGEST LOSS COMES WHEN…`): NOTE.
+3. **A new descriptor with no source** (`THEY'RE PROFESSIONALS, AND A FAKE PHOTO
+   FOOLED THEM`): WARNING; identity comes from the source (dimension 1).
+4. **Recompute every total.** Add the figures that air; check it uses only those,
+   one currency, and no money returned. A total that doesn't hold (12/16: `OVER
+   $33,000`, the aired figures came to about $31,800 including $4,000 returned,
+   about $19,500 of it CAD) is a fact error: severity as dimension 1. Mixed
+   currency alone: WARNING.
+5. **Walkthrough lines match the clip's facts** (`THEN THEY SEND HER A CASE` when
+   the clip says another iPhone with a case, then two older phones), and stay in
+   one person (`YOU` doesn't turn into `HER` mid-walkthrough): WARNING.
+6. **JEFF notes against the edited copy.** A note anchored on a line that was cut:
+   NOTE, delete it. A note that is now the only place a dropped figure appears:
+   NOTE, say so, so the producer knows it's deliberate.
+7. **Safety advice lost in the edit** (12/16 cut the only line for viewers already
+   hit, `ALREADY SENT A PHONE? CALL YOUR PHONE COMPANY'S FRAUD LINE`): WARNING,
+   never a BLOCKER; it's the team's call.
+
 ## Fact-checking subsystem
 
 Treat every one of the following as a checkable claim:
@@ -552,7 +612,8 @@ Tag every issue, in both the annotated copy and the summary report:
 
 - **BLOCKER** — must be fixed before air. Contradicted stat presented as fact,
   safety-critical error, contact detail that doesn't work, legal risk,
-  fabricated-sounding attribution, PII overshare, missing protection beat,
+  fabricated-sounding attribution, PII overshare, a story with no protective
+  advice at all,
   copyright reproduction, unsourced cue **when the manifest is locked**.
 - **WARNING** — should be fixed, not fatal. Single weak source, voice drift,
   format inconsistency, sponsor placement awkward, `XXX` overdue.

@@ -15,7 +15,8 @@ pass. These are written into the document.
   him saves him work.)
 - **The open stacks stakes, pre-empts the objection** (`AND BEFORE YOU'RE LIKE,
   "BIG DEAL." OH, IT'S A BIG DEAL.`), **promises proof** (`IT'S CAUGHT ON
-  CAMERA`), **teases a human victim with a dollar figure**, and promises the fix.
+  CAMERA`), and **teases a human victim with a dollar figure**. No promise of a fix
+  (12/16).
   Stakes are stacked as separate facts, one per line — not as a built triplet
   sentence, which fails the paraphrase test.
 - **The tease's first lines match the opening video package** — what is on
@@ -24,11 +25,14 @@ pass. These are written into the document.
   startling moment, said plainly, and what it means for you; the command hook
   can come third. People in the tease are someone the viewer is `GOING TO SEE` or
   `MEET`, never `THIS FAMILY` (nobody is on screen yet). Then tease; **never give the story away**: no red flags, no
-  protection steps, no outcome a clip reveals. Promise the fix, don't state it.
-- **Open every tease with a concrete payoff promise**, not only a threat — and
-  write down every promise you make. Each one (`THE ONE MOVE`, `THE 5-SECOND
-  HABIT`) gets named in the body where it lands. See "Every promise in the tease
-  is paid off by name" in SKILL.md.
+  rules, no outcome a clip reveals.
+- **The tease shape (12/16):** a header with scale and urgency that names the
+  brand (`SWEEPING THE NATION RIGHT NOW ARE NEW CELL PHONE SCAMS TARGETING AT&T
+  AND OTHER CUSTOMERS`); three lines on why the scam fools people; `YOU'RE GOING
+  TO HEAR… / YOU'RE GOING TO MEET…` with the biggest number; `HIT LIKE AND
+  SUBSCRIBE | JOIN THE CHAT` on one line. **No promise** (`STICK AROUND FOR THE
+  ONE RULE…`, `THE ONE MOVE`): the closing protection list it pointed at is gone.
+  See "The 12/16 edits" in SKILL.md.
 - **Tease nouns must fit every case.** `A FREE SAMPLE OR A CRAZY DISCOUNT`, not
   `A FREE SAMPLE`, when one victim walked in for a $25 facial. `STORE`, not
   `MALL`, unless every case was in a mall.
@@ -124,9 +128,13 @@ pass. These are written into the document.
 ## Ad-lib and first person
 
 - **Ad-lib stays out** — the `by the way` asides and the chat shout-outs.
-  **The close is the exception (Ryan, 10/9): write it**, three short beats
-  before `-END OF SHOW` (share it with someone it protects, the next video, see
-  you next time). See "Seed the chat and write the close" in SKILL.md.
+  **Exception (12/16):** `-AND BY THE WAY…` is allowed as a scripted bridge
+  between stories (`-AND BY THE WAY… THE NEXT CROOKS DON'T NEED YOU TO ORDER
+  ANYTHING.`); the ban stays for asides inside a story.
+  **The close is the other exception (Ryan, 10/9): write it**, in the 12/16
+  order: guard-up line, total, `DON'T LET IT HAPPEN TO YOU…`, share line, `CHECK
+  OUT OUR LATEST INVESTIGATION…`, `IT'S RIGHT HERE ON YOUR SCREEN.`, `(((END
+  SCREEN: …)))`, `SEE YOU NEXT TIME.` See "The 12/16 edits" in SKILL.md.
 - **First person: Jeff's point of view throughout (producer, 11/29; replaces the
   old one-or-two-line cap).** Reactions, opinions and a personal stake at each
   turn — `I HATE SCAMMERS, BUT I LOVE IT WHEN THEY GET BUSTED`, `THIS ONE MAKES ME
@@ -135,8 +143,8 @@ pass. These are written into the document.
   when it exists
   (10/28: `-I'VE BEEN WARNING YOU ABOUT ONLINE CARD DECLINE SCAMS, BUT THEY STILL
   HAPPEN IN BRICK AND MORTAR STORES.` / `I REPORTED ON A SIMILAR ONLINE VERSION
-  OF THIS SCAM LAST YEAR`), the stock sponsor bridge, and `I PROMISED YOU`
-  payoffs. Only write a reporting-history line when the outline or research
+  OF THIS SCAM LAST YEAR`) and the stock sponsor bridge. `I PROMISED YOU`
+  payoffs are gone with the tease promise (12/16). Only write a reporting-history line when the outline or research
   shows the earlier coverage.
 - **Reaction lines never carry the load.** `I LOVE IT WHEN SOMEBODY STEPS IN`
   stays; Jeff may riff past it (Ryan, Oct 8, 2026). So a reaction line never
@@ -174,9 +182,26 @@ illustrates; inconsistent guest credentials; old footage sitting under a
 - **Reaction beats are welcome at every turn:** `UNREAL!`, `HAH! OKAY`, `THIS IS
   INFURIATING!!`.
   They never carry a fact (see "Reaction lines are optional by design").
-- **`RED FLAG` about once a story.** Other takeaways are plain rules: `-WHEN YOUR
-  BANK FLAGS A CHARGE AS FRAUD… BELIEVE YOUR BANK. NOT THE CLERK.`
+- **Every case ends on `-SO WHAT DO YOU DO?` and one rule (12/16)**, worded as a
+  `DON'T` or `NEVER`: `-NEVER READ A CODE TO ANYONE WHO CALLED YOU. NOBODY.` The
+  `RED FLAG` label is optional, at most once a story.
+- **Escalation openers before a story, no generic reactions after a clip
+  (12/16).** `THIS ONE MAY BE EVEN SCARIER.` / `THIS ONE MIGHT MAKE ME THE MOST
+  ANGRY.` / `IT GETS EVEN WORSE.` / `HERE'S HOW FAR THEY'LL TAKE IT.` / `AND WE'RE
+  JUST GETTING STARTED.` Cut `I HATE THIS ONE.`, `AND THAT'S WHAT GETS ME.`,
+  `THIS MAKES ME ANGRY!!` after a clip; react to the specific fact.
+- **No recaps as openers (12/16):** `-REMEMBER THAT MOM WHO…`, `-SAME SCAM. ANOTHER
+  FAMILY.`, `-YOU JUST HEARD…`.
+- **After a clip, one outcome line and one company line (12/16).** No second
+  dollar figure, regional stat or police count. Attribute in the line: `AT&T
+  SAYS IT RESOLVED IT`, `THE FTC SAYS…`.
+- **No Canada on air (12/16).** No country, province, city or Canadian carrier in
+  black copy (`HER CELL PHONE COMPANY`, not `ROGERS`). CAD figures get a JEFF note with
+  the US conversion.
 - **Viewer close:** `-THANK YOU [NAME] FOR SHARING YOUR STORY. VIEWERS CAN SHARE
   TIPS WITH US AT INFO@ROSSENMEDIA.COM`
-- **Pre-sponsor "next" lines are full sentences to the viewer:** `-NEXT… YOUR
-  DOCTOR'S OFFICE IS OFFERING A FREE MEDICARE KIT? THINK AGAIN`.
+- **Pre-sponsor "next" lines (F1) are full sentences to the viewer:** `-NEXT… YOUR
+  DOCTOR'S OFFICE IS OFFERING A FREE MEDICARE KIT? THINK AGAIN`. On F2 the 12/16
+  sponsor setup replaces them: a header quoting the victim, the data-breach
+  logic, `-NOW THERE'S A WAY TO CHECK YOUR RISK LEVEL… AND IT'S FREE. CHECK THIS
+  OUT!`, then the sponsor cues. No "next" lines.

@@ -20,6 +20,9 @@ Line classification:
   all-caps lines inside a graphic card         18pt regular red
   first line after an OUT:   re-entry line    23pt bold black
   [[PAGE BREAK]]             hard page break  between stories and cases
+  CLIP COPY – ...            clip transcript  12pt italic grey 444444 (optional,
+                                              12/16); the re-entry line still
+                                              comes after it
   everything else            spoken body      18pt regular black
 
 A {{JEFF PLEASE NOTE: ...}} span anywhere in a line is removed from the text
@@ -44,6 +47,7 @@ except ImportError:
 FONT = "Arial"
 BLACK = RGBColor(0x00, 0x00, 0x00)
 RED = RGBColor(0xFF, 0x00, 0x00)
+GREY = RGBColor(0x44, 0x44, 0x44)
 LINK_BLUE = "1155CC"
 
 CUE_OPEN = re.compile(r"^\(\(+")
@@ -54,6 +58,7 @@ CARD_OPENER = re.compile(r"CREATE FULL SCREEN GRAPHIC|TAKE FULLSCREEN")
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
 NOTE = re.compile(r"\{\{\s*(.*?)\s*\}\}")
 PAGE_BREAK = re.compile(r"^\[\[\s*PAGE BREAK\s*\]\]$", re.I)
+CLIP_COPY = re.compile(r"^CLIP COPY\s*[\u2013\u2014-]", re.I)
 COMMENT_AUTHOR, COMMENT_INITIALS = "Claude", "C"
 
 
@@ -61,11 +66,13 @@ def strip_md(s):
     return re.sub(r"\*+", "", s).strip()
 
 
-def set_font(run, size, bold, color):
+def set_font(run, size, bold, color, italic=False):
     run.font.name = FONT
     run.font.size = Pt(size)
     run.font.bold = bold
     run.font.color.rgb = color
+    if italic:
+        run.font.italic = True
     rpr = run._element.get_or_add_rPr()
     rfonts = rpr.find(qn("w:rFonts"))
     if rfonts is None:
@@ -121,7 +128,7 @@ def attach_notes(doc, par, notes):
                         initials=COMMENT_INITIALS)
 
 
-def emit(doc, text, size, bold, color, inline=True):
+def emit(doc, text, size, bold, color, inline=True, italic=False):
     """One paragraph. `inline` parses **bold** and [text](url) inside it."""
     par = doc.add_paragraph()
     pf = par.paragraph_format
@@ -131,7 +138,7 @@ def emit(doc, text, size, bold, color, inline=True):
     pf.space_after = Pt(0)
 
     if not inline:
-        set_font(par.add_run(strip_md(text)), size, bold, color)
+        set_font(par.add_run(strip_md(text)), size, bold, color, italic)
         return par
 
     for chunk in re.split(r"(\[[^\]]+\]\([^)]+\))", text):
@@ -180,6 +187,7 @@ def build(src, out):
             continue
 
         upper = s.upper()
+        is_copy = bool(CLIP_COPY.match(s))
         is_cue = bool(CUE_OPEN.match(s))
         is_out = upper.startswith("OUT:")
         is_bullet = bool(re.match(r"^-\s*\S", s))
@@ -198,7 +206,11 @@ def build(src, out):
         page_top = False
 
         # ---- classify and emit
-        if is_cue or is_out:
+        if is_copy:
+            # reference for the editor: the transcript of what airs
+            par = emit(doc, raw.strip(), 12, False, GREY, inline=False,
+                       italic=True)
+        elif is_cue or is_out:
             par = emit(doc, s, 18, True, RED)
         elif after_out:
             # first line out of a clip: Jeff's re-entry point
@@ -220,7 +232,7 @@ def build(src, out):
         attach_notes(doc, par, notes)
         if is_out:
             after_out = True
-        elif not is_cue:
+        elif not is_cue and not is_copy:
             after_out = False
 
         prev_was_clip = bool(re.search(r"PLAY CLIP", upper)) and is_cue

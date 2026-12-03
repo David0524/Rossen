@@ -33,7 +33,9 @@ OUT: (AND THAT'S WHEN SHE KNEW)
 
 The red source line under a FINAL clip is the outline's clip block: the outlet
 linked to the clip, in - out with each segment's outcue, `BUTT` between
-segments. Copy it from the outline; never retime it here. A MANUAL clip (no
+segments. Copy it from the outline; never retime it here. A window the outline
+marks `(transcript TC)` drops the mark in the bible, keeps it in the source log,
+and is listed in the chat reply as needing a check against the video (12/16). A MANUAL clip (no
 transcript) keeps a blank `OUT:` and only the linked outlet. This is the form
 the producer sent to Jeff on 10/14 (`references/examples/bible-sent-10-14.txt`).
 
@@ -44,10 +46,29 @@ Rules for both stages:
   orientation, and one with no orientation at all. Those are typos; normalize.
 - `OUT:` directly beneath, no blank line between.
 - Nothing else under the marker except, in FINAL, that one red source line
-  after a blank line. No clip-context block (Jeff removed it), no transcript, no
-  description. The candidate URL, in/out timecodes, what the clip is known to
+  after a blank line, plus the optional CLIP COPY below. No clip-context block
+  (Jeff removed it), no description. The candidate URL, in/out timecodes, what the clip is known to
   show and verification notes also go in the companion source log, keyed by
   clip number (FINAL) or beat id (DRAFT). A DRAFT has nothing under `OUT:`.
+- **Optional, when convenient (12/16): RUNS, CLIP COPY and PAUSE OPTION.** Add
+  them when the clip's transcript is in hand; skip them when it isn't.
+  - `· RUNS m:ss` at the end of the source line: the total airtime of the
+    segments (12/16: `… · BUTT · 1:37 - 1:49 (HOW AM I GOING TO PAY THIS BILL?
+    MAN.) · RUNS 1:03`).
+  - A `CLIP COPY –` paragraph right under the source line: the transcript of
+    the window as it airs, with `· BUTT ·` at each cut and a muted address shown
+    as `[address muted]`. Rendered Arial 12pt italic #444444, not bold, so it
+    reads as reference, not copy. In the draft: `CLIP COPY – "He offered me four
+    new iPhone Pro 17s." David Miller says… · BUTT · …`
+  - On a clip over about 1:15, a red pause cue under the CLIP COPY:
+    `(((PAUSE OPTION - CLIP 6 AT 1:09, AFTER "IT WAS A SCAM." JEFF: THREE PHONES
+    GONE… AND THEY STILL HAVE HER LICENSE. THEN ROLL IT.)))`
+- **A spoken address in a window gets a dip cue by default (12/16):**
+  `(((EDIT - DIP AUDIO m:ss-m:ss: ADDRESS)))`. Ask only when the address is the
+  point of the clip.
+- **Trim what the walkthrough already says (12/16).** The runway now teaches the
+  trick before each case, so an opening that re-explains it can go (clip 5:
+  65s to 42s). Say so in the reply; it changes the outline's window.
 - FINAL numbering runs 1, 2, 3… in document order with no gaps or repeats.
   BROLL beats are numbered in the same sequence.
 

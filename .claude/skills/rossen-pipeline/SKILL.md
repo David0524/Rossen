@@ -280,6 +280,14 @@ Every proposed segment needs a verbatim `outcue` from the transcript. Verify bef
 writing: the phrase must actually appear near the proposed out point. If you cannot
 find it, your timecode is wrong. Do not invent the quote.
 
+**Caption timecodes are approximate (12/16).** Auto-caption cue offsets run a
+second or more late: the team re-timed every 12/16 window by 1 to 4 seconds,
+almost always earlier (CBS Philadelphia 0:26→0:23 and 1:20→1:16, WSB 0:20→0:19,
+CTV 0:30→0:29). Mark any in–out taken from captions `(transcript TC)` in the
+outline's clip block, and say in the chat reply that those windows need a check
+against the video. When the media can be fetched, spot-check one cut per clip
+(Whisper word timestamps or ffprobe) and drop the mark on the ones you checked.
+
 **Check `expected_segments`.** A beat the extractor marked as expecting 2–3
 segments and that came back with one is probably a missed butt-cut, not a clean
 single. Four of 24 aired beats were butt-cuts pulling 2–3 slices from one source.
@@ -336,7 +344,8 @@ beat's `**CLIP — FIND · …:**` placeholder with the clip block — `**CLIP n
 (ORIENTATION):** [source — title](URL) · date · length`, a bold in–out line with each
 segment's outcue (`//` and `BUTT` between segments), and a `*Soundbite: "…"*` line
 quoted from the transcript — numbering clips 1..N in air order. In the **Build
-Sheet**, fill the beat's Status and Clip number. Manual-lane beats get the native post
+Sheet**, fill the beat's Status and Clip number. A window timed from captions
+carries `(transcript TC)` after its in–out (Step 7). Manual-lane beats get the native post
 link and a `⚠️ MANUAL` line, no invented timecode. Rung-3 beats get `· UNVERIFIED` and
 a `⚠️ UNVERIFIED` line. Empty beats get `EMPTY` and a reason, and go into Open calls.
 When an approved swap changes the case, rewrite that block's talking points and the

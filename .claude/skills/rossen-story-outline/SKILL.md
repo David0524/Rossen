@@ -30,7 +30,7 @@ outline is now **one document with two layers**:
 
 | Layer | Who it's for | What it is |
 |---|---|---|
-| **The outline** (front) | The room: producer, TJ, Jeff | The show top to bottom in air order. On-air headlines, talking points, each clip where it plays with its timecodes and soundbite, the break, the protection steps, the close. No tables. A beat is one block; moving a beat is cut and paste. |
+| **The outline** (front) | The room: producer, TJ, Jeff | The show top to bottom in air order. On-air headlines, talking points, each clip where it plays with its timecodes and soundbite, the break, each case's rule, the close. No tables. A beat is one block; moving a beat is cut and paste. |
 | **The Build Sheet** (back, after a page break) | Claude and the pipeline | The story's spine, the beats table (full names, places, dates, tags, status, what each clip adds, search specifics), Jeff notes, fix sources, gaps, open calls. Keyed to the front by beat id and clip number. The room can skip it. |
 
 **The front is the source of truth for the show**: order, headlines, talking points,
@@ -42,7 +42,7 @@ truth for the facts** behind the show: who, when, sources, status.
 | File | Load when |
 |---|---|
 | `templates/outline.md` | Every run. The skeleton to fill. |
-| `references/example_v3_1111.md` | Every run. The 11/11 outline in v3, including the producer's edits to the protection list. |
+| `references/example_v3_1111.md` | Every run. The 11/11 outline in v3, including the producer's edits to the protection list (that list was dropped 12/3; read it for everything else). |
 | `scripts/check_outline.py` | **Before every build.** `--stage beats` after Phase 1, `--stage videos` after Phase 2. |
 | `scripts/build_outline.py` | Rendering the `.docx`. |
 | `references/example_0925.md`, `references/example_1007_videos.md` | Old table format (v2). The beat register and the Videos-row reasoning still apply; the layout doesn't. `check_outline.py` still reads v2 outlines. |
@@ -60,7 +60,7 @@ it after.
 | THE HOOK, HOW IT WORKS | The beats, in order (front) |
 | Named people in the hook and sources | Who (Build Sheet) |
 | FOOTAGE WE NEED / BE HONEST ABOUT THIS | Clip tags (`HAVE` = a URL is already in the pre-bible) |
-| THE PAYOFF | The protection steps (front) and their sources (Build Sheet) |
+| THE PAYOFF | Each case's rule, its `Red flag:` line (front), and their sources (Build Sheet) |
 | NEEDS VERIFICATION, flagged lines | Gaps and Open calls (Build Sheet) |
 | Slot, confidence | The show list and Weight |
 
@@ -102,7 +102,7 @@ Three sentences: what happens, why the viewer should care, what they walk away a
 2. ONE NEIGHBOR FOUND THE BURGLARS' CAMERA… AND POLICE TURNED IT INTO A TRAP (clip 1)
 3. …
 4. //// Break: generic ad lead-in
-5. HERE'S HOW TO PROTECT YOURSELF (clips 7–8)
+5. …
 6. Close
 ```
 
@@ -118,13 +118,15 @@ Three sentences: what happens, why the viewer should care, what they walk away a
 
 `## THE TEASE`, its tag line (`` `A1 · the hook` ``, the hook beat's row in the
 Build Sheet), then three to six talking points in air order. It follows the
-bible's tease rules so the room reviews the real promise:
+bible's tease rules so the room reviews the real tease:
 - **The first two points grab** (Jeff, 11/11): the most startling moment in the
   open package and what it means for you. No warm-up.
 - People are someone the viewer is **going to see** (`You're going to see this
   family's own camera catch…`), never `This family…` (Jeff, 11/11).
-- It sells, never tells: nothing past the **Hold back** line. Name the payoff
-  promise (`the 30-second walk`) so the body can pay it off by name.
+- It sells, never tells: nothing past the **Hold back** line. **No promise of a
+  fix** (producer, 12/3: the tease promise and the closing list are dropped). The
+  12/16 shape: a header with scale and urgency naming the brand, why the scam
+  fools people, then who the viewer is going to meet, with the biggest number.
 - Evergreen: no holiday, season or relative date (Jeff, 11/11).
 
 ## One block per beat
@@ -186,7 +188,10 @@ The parts, in order:
      quotes, `//` and `BUTT` between segments: `**0:31–1:01 ("REALLY, REALLY
      SHOCKING") // BUTT 1:21–1:32 ("CAMOUFLAGED INTO THE BUSHES")**`. The times are
      on the copy the link points to (if the transcript came from a different copy,
-     re-time it or say so in Gaps).
+     re-time it or say so in Gaps). **Times taken from auto captions** get
+     `(transcript TC)` after the in–out, and the chat reply says they need a check
+     against the video: the team re-timed every 12/16 window by 1–4 seconds,
+     almost always earlier (0:26 became 0:23).
    - Sub-bullet: `*Soundbite: "…" // "…"*`, verbatim from the transcript, the key
      words of each segment, about 60 words a segment at most, `…` for cuts. This is
      how the room judges a clip without opening it.
@@ -196,9 +201,18 @@ The parts, in order:
      Build Sheet.
 5. **Out:** the line Jeff comes back in on: react, then pull forward to the next
    reason to keep watching (Jeff, 11/04). Never a date, a hedge or an attribution.
-6. **Red flag:** after each victim case, the takeaway in one plain line, tested
-   against the people the scam targets (Ryan, 10/9). The bible says `RED FLAG`
-   about once a story; the outline can label every one.
+6. **Red flag:** after each victim case, the case's one rule in one plain line,
+   worded as a `don't` or `never`, tested against the people the scam targets
+   (Ryan, 10/9). The bible writes it as `-SO WHAT DO YOU DO?` and the rule (12/16);
+   the `RED FLAG` label is optional there.
+
+**Each case's talking points (12/16).** Start with a second-person walkthrough of
+that case's twist (`Your phone rings. The caller ID says AT&T…`), then `It just
+happened to this man/woman`, then who they are. The points teach the trick and the
+clip proves it: hold back the outcome, never the mechanism. Trim a clip's opening
+when the walkthrough already says it. No Canada in the points: a Canadian case is
+`her cell phone company`, and its CAD figures go in Jeff should know with the US
+conversion.
 
 Beats without a clip still get a block: a Jeff-on-camera turn has headline, tag
 and talking points only; a guest beat says `**GUEST:** <name, role>` and lists the
@@ -222,41 +236,31 @@ answer: cut one now and say so in Open calls.
 ```
 
 After a victim's story and its red flag, never inside a case or on a cliffhanger.
-The *Next* names two or three specific payoffs. Two breaks are normal on a long
-Wednesday; one is fine.
+Two breaks are normal on a long Wednesday; one is fine.
 
-## HERE'S HOW TO PROTECT YOURSELF
+**F2 (12/16):** put the break right after the clip whose sound sets up data
+breaches, with a setup in place of *Next*: a headline quoting the victim (`SHE
+SAID IT HERSELF… THEY KNEW SO MUCH ABOUT HER.`), the breach logic in two or three
+points, then `Now there's a way to check your risk level… and it's free.` No
+*Next* specifics, and OmniWatch isn't named. **F1:** the *Next* names two or three
+specific payoffs.
 
-The payoff, in TJ's form (producer, 11/4: the producer replaced ours with his):
+## No protection list (producer, 12/3/2026)
 
-```
-## HERE'S HOW TO PROTECT YOURSELF
-`A8 · the fix`
-
-1. **CHECK YOUR BUSHES… AND YOUR NEIGHBOR'S**
-   - Look in bushes, planters and trees, and along fences.
-   - Look for anything pointed at your front door or driveway: a small camera or an old phone, a battery pack, tape, fake leaves or fake grass.
-2. **FOUND ONE? DON'T TOUCH IT. CALL POLICE.**
-   - …
-3. **GET A CAMERA THAT KEEPS RECORDING**
-   - So what holds up against a jammer? Listen.
-   - **CLIP 7 (HORIZONTAL):** [NBC News — …](https://…) · Dec 6, 2025 · 1:34
-     - **1:03–1:17 (RECORDS ON AN SD CARD)**
-     - *Soundbite: "…"*
-   - …
-```
-
-- Numbered steps, a bold command, plain sub-bullets in sentence case. **No source
-  parentheticals here**: each step's source goes in the Build Sheet (`The fix:
-  sources`), keyed by step number.
-- A clip that proves a step sits under it, in the same clip form, nested.
-- The tease's named promise lands here by name (`the 30-second walk`).
-- A step that can be shown (a search, a setting, a statement) is written as a
-  `DEMO` line; on a taped F2, offer a graphic or screenshot instead of a live demo.
+The outline no longer carries a `HERE'S HOW TO PROTECT YOURSELF` section (TJ's
+numbered form from 11/4 included): the producer dropped the closing list from the
+bible on every show. Each case's `Red flag:` line is its rule. A clip that proves a
+rule goes in that case's block. A step that can be shown (a search, a setting, a
+statement) is a `DEMO` line in its case; on a taped F2, offer a graphic or
+screenshot instead of a live demo.
 
 ## The close
 
-`## CLOSE`: share it with someone it protects, the next video, see you next time.
+`## CLOSE`, in the 12/16 order: the guard-up line (`So I want your guard up… every
+time your "phone company" calls`), the total (only figures that air, in US dollars,
+summed in the Build Sheet), `Don't let it happen to you… or anyone you know`, the
+share line, the next video (default: the most recent F2 investigation, marked for
+the producer to confirm) with its topic, then `See you next time`.
 
 # The Build Sheet (back)
 
@@ -285,6 +289,9 @@ One line each, per story:
 - **Payoff point**: the beat where the method lands, after the real result, the
   stakes and at least one complication (Jeff, 11/04).
 - **Weight**: share of the show and clip count.
+- **Total** (when the close adds up the damage, 12/16): each figure that airs with
+  its beat id and currency, CAD converted to US with the rate and date, and the
+  sum. Money returned doesn't count.
 
 ## Beats
 
@@ -342,13 +349,14 @@ One row per front block, same order, same ids.
 One line per fact, keyed by beat (`A5: all seven are charged; none convicted as of
 May`): a nuance that guards a line, the limit of a number, something left out on
 purpose and why, who a claim belongs to, a legal status, a case's date. The bible
-turns each into a `JEFF PLEASE NOTE` comment on the line it guards. About a dozen
-in a Wednesday show; `None.` if none.
+turns each into a `JEFF PLEASE NOTE` comment on the line it guards. A handful
+per show (12/16), only where an ad-lib could misstate a fact; a CAD figure always
+gets one with its US conversion; `None.` if none.
 
 ## The fix: sources
 
-One line per protection step, keyed by number, each ending with the issuing body's
-page in parentheses (`Step 4: hold mail, free, 3 to 30 days (USPS FAQ)`). A step you
+One line per case rule, keyed by beat id, each ending with the issuing body's page
+in parentheses (`A4: hold mail, free, 3 to 30 days (USPS FAQ)`). A rule you
 couldn't source gets ⚠️. Every phone number and URL is checked against the issuer's
 own page. Then the **do-nothing test** for any step involving a deadline, an
 enrollment, a plan, a dispute window or a default: what happens to the viewer who
@@ -376,7 +384,7 @@ sponsor spots. `None.` if none. Repeat them in the chat reply and the run's
 # Phase 1 — Beats
 
 From the approved pre-bible: page one, the tease, a block per beat with headline,
-tag and talking points, the protection steps, the close, and the whole Build Sheet
+tag and talking points, each case's rule, the close, and the whole Build Sheet
 with `—` in Status. Each clip slot is a placeholder the pipeline fills:
 
 ```
@@ -466,9 +474,8 @@ blocks, same order, same clips.**
 | Soundbite | What the runway's question sets up; never copied into the bible |
 | ⚠️ line | A red producer cue, or the fix it names |
 | Out | The bold re-entry line after the clip |
-| Red flag | The takeaway line after the case |
-| Break | `BUT FIRST, A QUICK WORD FROM OUR SPONSORS` and the sponsor cues |
-| Protection steps | `HERE'S HOW TO PROTECT YOURSELF`, numbered; sources go to the source log |
+| Red flag | `-SO WHAT DO YOU DO?` and the rule after the case (12/16) |
+| Break | F2: the 12/16 sponsor setup and the sponsor cues; F1: `BUT FIRST, A QUICK WORD FROM OUR SPONSORS` |
 | Build Sheet: Hold back | The limit on the tease, headlines and *Next* lines |
 | Build Sheet: Jeff should know, dating gaps | `JEFF PLEASE NOTE` comments |
 | Build Sheet: Who | The source log; the bible says `THIS WOMAN` |

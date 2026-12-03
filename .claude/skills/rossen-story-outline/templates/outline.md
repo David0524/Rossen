@@ -12,7 +12,7 @@
 2. <HEADLINE> (clip <n>)
 3. <HEADLINE> (clip <n>)
 4. //// Break: generic ad lead-in
-5. HERE'S HOW TO PROTECT YOURSELF (clip <n>)
+5. <HEADLINE> (clip <n>)
 6. Close
 
 ## THE TEASE
@@ -20,20 +20,20 @@
 
 - <The most startling moment in the open package, and what it means for you.>
 - <You're going to see… / You'll meet…>
-- <The next threat, as a promise, never the answer.>
-- <The named payoff promise: "the <name>".>
+- <Why the scam fools people, in two or three points.>
+- <You'll meet… with the show's biggest number. No promise of a fix.>
 
 ## <HEADLINE IN CAPS: SUBJECT FIRST, VERDICT VERB, IMPACT ON YOU>
 `A2 · <place> · <Mon YYYY>`
 
-- <Talking point, one thought, sentence case.>
-- <Talking point.>
-- <The question the clip answers.>
+- <Second-person walkthrough of this case's twist: "Your phone rings…">
+- <…ending at the turn.>
+- <It just happened to this man/woman. Who they are.>
 
 **CLIP — FIND · HORIZONTAL:** <the footage wanted, in a few words>
 
 - **Out:** <react, then the next reason to keep watching.>
-- **Red flag:** <the takeaway after this case.>
+- **Red flag:** <the case's one rule, as a don't or never. The bible says SO WHAT DO YOU DO? then the rule.>
 
 ## <NEXT HEADLINE>
 `A3 · <place> · <Mon YYYY>`
@@ -46,21 +46,15 @@
 - **Out:** <…>
 
 ////////////////////
-**BREAK** — generic ad lead-in. *Next:* <two or three specific payoffs, as sentences to the viewer.>
+**BREAK** — F2: <headline quoting the victim>, <the data-breach logic>, "Now there's a way to check your risk level… and it's free." F1: *Next:* <two or three specific payoffs, as sentences to the viewer.>
 ////////////////////
-
-## HERE'S HOW TO PROTECT YOURSELF
-`A<n> · the fix`
-
-1. **<COMMAND IN CAPS>**
-   - <Detail, sentence case.>
-2. **<COMMAND IN CAPS>**
-   - <Detail.>
 
 ## CLOSE
 
-- <Send this to someone it protects.>
-- <The next video to watch. See you next time.>
+- <So I want your guard up… every time <the disguise> calls.>
+- <The total, from the Build Sheet.>
+- <Don't let it happen to you… or anyone you know. Send this to someone who…>
+- <Check out our latest investigation: <most recent F2, confirm>. See you next time.>
 
 [[PAGE BREAK]]
 
@@ -78,6 +72,7 @@
 - **Open package:** clip <n>, <what is on screen>
 - **Payoff point:** <beat id>
 - **Weight:** <~% of show> · <n> clips
+- **Total:** <each aired figure with beat id and currency; CAD converted; the sum in US dollars>
 
 ## Beats
 
@@ -93,8 +88,8 @@
 
 ## The fix: sources
 
-- Step 1: <detail> (<issuing body's page>)
-- Do-nothing test: <what happens to the viewer who does nothing, or only step 1>
+- A2: <the case's rule> (<issuing body's page>)
+- Do-nothing test: <what happens to the viewer who does nothing, or only this rule>
 
 ## Gaps
 

@@ -23,7 +23,7 @@ later story boundary is normal.
 
 -[command hook: an order to YOU, tied to story A]   <- first line; Jeff says the slate himself
 **STORY A HEADLINE**              <- cold open, all caps, clipped, urgent
--4 to 6 dash lines: stakes in threes, victim + dollar figure, proof, fix
+-4 to 6 dash lines: why it fools you, YOU'RE GOING TO MEET + the biggest number (no promise, 12/16)
 **—------------------------------------------------**
 **STORY B HEADLINE**
 -4 to 6 dash lines
@@ -44,23 +44,20 @@ JOIN THE CHAT                     <- pipeline boundary. tease ends here.
 (((PLAY CLIP XXX HORIZONTAL)))    <- victim clip
 OUT:
 -one-line button
--HERE'S YOUR RED FLAG: [one line] + what to do  <- after every victim case,
-   before the next; it must work for the people the scam targets (Ryan 10/9)
+-SO WHAT DO YOU DO?
+-[one rule: DON'T… / NEVER…]      <- after every case, before the next (12/16);
+   it must work for the people the scam targets (Ryan 10/9)
 (JIM JOINS THE ROOM)              <- expert in
 (JIM EXPLAINS MECHANICS)
 **BUT IT GETS WORSE**             <- escalation, sayable, climbing
 ... clip beats, each with a button, each segment resolved ...
--[tease what's next: name 2-3 specific payoffs]
--BUT FIRST, A QUICK WORD FROM OUR SPONSOR.
+**[VICTIM'S OWN WORDS: SHE SAID IT HERSELF… THEY KNEW SO MUCH ABOUT HER.]**  <- F2 sponsor setup (12/16), after the clip that sets up breaches
+-[the data-breach logic, 3-4 lines]
+-NOW THERE'S A WAY TO CHECK YOUR RISK LEVEL… AND IT'S FREE. CHECK THIS OUT!
 (((SPONSOR TEASE - KILL BANNERS)))
--[personal bridge into the sponsor]
-(((PLAY SPONSOR)))
+(((OMNIWATCH SPOT)))              <- no "next" lines; OmniWatch not named in copy
 **THIS IS NOT A ONE-OFF**         <- scale beat
 -your bank might not have your back
-**HERE'S HOW TO PROTECT YOURSELF**
--HERE'S THE [TEASE PROMISE] I PROMISED: ...   <- name it, if the tease made one
--NUMBER ONE. command, because reason.
--NUMBER TWO. ...
 
 **STORY B TITLE**  same shape, shorter, often a live screen demo
 -[bridge: why this one is worse / closer to you]
@@ -68,14 +65,25 @@ OUT:
 **[EXPERT] QUESTIONS**            <- four, numbered
 -[Jeff's one-line bottom line after the expert exits]
 
--SEND THIS TO [SOMEONE IT PROTECTS]...       <- written close, three beats
--[THE NEXT VIDEO TO WATCH]
+-SO I WANT YOUR GUARD UP… EVERY TIME [THE SCAM'S DISGUISE] CALLS.   <- the close (12/16)
+-[THE TOTAL: only aired figures, US dollars, sum in the source log]
+-DON'T LET IT HAPPEN TO YOU… OR ANYONE YOU KNOW.
+-SEND THIS TO SOMEONE YOU LOVE WHO...
+-CHECK OUT OUR LATEST INVESTIGATION…
+-[ITS TOPIC; default the most recent F2]
+(((PRODUCER - CONFIRM NEXT VIDEO)))
+-IT'S RIGHT HERE ON YOUR SCREEN.
+(((END SCREEN: [THE VIDEO])))
 -SEE YOU NEXT TIME.
 -END OF SHOW
 ```
 
-Each segment inside a story runs hook → setup → clip → button → the red flag →
-what to do → bridge (Ryan's notes, `references/examples/ryan-notes-2026-10-09.md`).
+Each case inside a story runs (12/16): escalation opener → a 4–8 line
+second-person walkthrough of its twist → `IT JUST HAPPENED TO THIS [MAN/WOMAN].`
+→ tag → clip → one outcome line and one company line → `SO WHAT DO YOU DO?` and
+one rule → bridge (`AND BY THE WAY…` is allowed). No closing protection list and
+no tease promise. This extends Ryan's hook → setup → clip → button → red flag →
+what to do → bridge (`references/examples/ryan-notes-2026-10-09.md`).
 The 10/9 Friday content half is the model: why now → the phone → the mailbox →
 your own search (live demo) → the bill (callback to the open) → named-payoff
 tease → sponsor → guest → bottom line → recap matching every segment → close.
@@ -128,7 +136,7 @@ ________________________________________
 (((SPONSOR TEASE - KILL BANNERS)))
 (((PLAY SPONSOR)))
 
-[guest, Jeff's bottom line, recap matching every segment]
+[guest, Jeff's bottom line]
 -SEND THIS TO [SOMEONE IT PROTECTS]...       <- written close, Ryan 10/9
 -[THE NEXT VIDEO TO WATCH]
 

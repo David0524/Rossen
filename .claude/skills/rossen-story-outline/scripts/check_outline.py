@@ -8,7 +8,7 @@ Usage:
 
 v3 layout (producer, 11/10/2026): the front is the show in air order for the
 room (headlines, talking points, clip blocks with soundbites, the break, the
-protection steps, the close); the Build Sheet after a page break carries the
+each case's rule, the close); the Build Sheet after a page break carries the
 spine, the beats table, Jeff notes, fix sources, gaps and open calls. This
 checker makes the two agree. An old table-format outline (v2: "| # | Beat | Who
 | What happens | Clip |") is handed to check_outline_v2.py.
@@ -195,8 +195,9 @@ def check(md, stage, tx=None):
         err(f"Clips must run 1..N in air order; found {clip_nums}.")
     if not re.search(r"^/{6,}", front, re.M):
         warn("No //// break block in the front.")
-    if not re.search(r"^##\s+HERE'S HOW TO PROTECT YOURSELF", front, re.M):
-        warn("No '## HERE'S HOW TO PROTECT YOURSELF'.")
+    if re.search(r"^##\s+HERE'S HOW TO PROTECT YOURSELF", front, re.M):
+        warn("'## HERE'S HOW TO PROTECT YOURSELF': the producer dropped the closing "
+             "protection list on 12/3. Each case's Red flag line is its rule.")
 
     if not sheet:
         return stage
@@ -285,7 +286,7 @@ def check(md, stage, tx=None):
     fix = sheet.split("## The fix: sources", 1)[-1].split("##", 1)[0]
     for line in fix.splitlines():
         t = line.strip()
-        if t.startswith("- Step") and not re.search(r"\(.+\)|⚠️", t):
+        if re.match(r"- (Step|[A-Z]\d+\b)", t) and not re.search(r"\(.+\)|⚠️", t):
             warn(f"Fix source missing: '{t[:60]}'. End it with the issuing body's page, or ⚠️.")
     if "do-nothing" not in fix.lower():
         warn("The fix: sources has no do-nothing test line.")

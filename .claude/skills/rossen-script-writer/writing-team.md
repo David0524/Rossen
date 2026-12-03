@@ -113,11 +113,13 @@ without touching the previous one.
    people the scam targets (SKILL.md, Ryan's rule 5).
 7. **Unfinished research.** A company response left as an open decision when it
    can be found. A spelling or detail left as a question when a source settles it.
-8. **Structure.** RED FLAG said about once a story. Every case ends on one usable
-   takeaway. Every tease promise is paid off by name. The pre-sponsor tease names
-   specifics. No outlet in spoken copy. No unbooked guest in black.
-9. **Length and repetition.** Each takeaway said once in its stop and once in the
-   protection list, not five times. Cut lines that restate the clip or the
+8. **Structure.** Every case ends on `SO WHAT DO YOU DO?` and one rule (12/16);
+   RED FLAG at most once a story. No tease promise and no closing protection
+   list. F2 uses the 12/16 sponsor setup; an F1 pre-sponsor tease names
+   specifics. No `REMEMBER THAT` / `SAME SCAM` recaps; no generic reaction after a
+   clip. No Canada on air; a total adds up in one currency. No outlet in spoken copy. No unbooked guest in black.
+9. **Length and repetition.** Each takeaway said once, in its case. After a clip,
+   one outcome line and one company line. Cut lines that restate the clip or the
    button. Tease about 180 words at most. Don't cut to hit a word band; cut what
    is said twice.
 10. **Lines lifted from the brief or the packet.** Rewrite them.

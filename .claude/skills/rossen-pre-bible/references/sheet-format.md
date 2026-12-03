@@ -70,8 +70,8 @@ previewing.
 Frame it as broadly as the cases are: every noun has to be true of every case
 (`A FREE SAMPLE OR A CRAZY DISCOUNT`, `STORE` not `MALL` unless every case is in
 a mall). Lead with the victim whose money is actually gone; a near-miss goes
-second. If the tease promises a named payoff (`THE ONE MOVE`), THE PAYOFF below
-says which step it is. Ryan's notes, `producer-kit/jeff-and-ryan-rules.md`.
+second. No promise of a fix in the tease (producer, 12/3/2026: the tease promise
+and the bible's closing protection list are dropped). Ryan's notes, `producer-kit/jeff-and-ryan-rules.md`.
 
 Do not write a tease the sourcing can't support. This is the exact place the
 flagging rule bites — if the best line in the tease is an inference, it is going in

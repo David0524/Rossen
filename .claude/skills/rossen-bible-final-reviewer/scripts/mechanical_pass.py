@@ -41,7 +41,12 @@ BANNED = ["FOLKS", "CONSUMERS", "HOWEVER", "ALLEGEDLY", "REPORTEDLY", "ALLEGED",
 CLIP = re.compile(r"\(+\s*PLAY CLIP\s+([A-Z0-9]+)([^)]*)\)+", re.I)
 WELL_FORMED = re.compile(r"^\(\(\(PLAY CLIP (XXX|\d+) (HORIZONTAL|VERTICAL)"
                          r"( BROLL)?\)\)\)$", re.I)
-PROTECT = re.compile(r"HOW TO PROTECT YOURSELF|KEY TAKEAWAYS|TAKEAWAYS|\bTIPS FOR\b|BEFORE YOU (THROW|TOSS|BUY|HAND)")
+# 12/16 (producer, 12/3/2026): no closing list; each case ends on SO WHAT DO YOU DO? + one rule
+PROTECT = re.compile(r"SO WHAT DO YOU DO|HOW TO PROTECT YOURSELF|KEY TAKEAWAYS|TAKEAWAYS|\bTIPS FOR\b|"
+                     r"BEFORE YOU (THROW|TOSS|BUY|HAND)|RED FLAG")
+PROTECT_LIST = re.compile(r"HERE'?S HOW TO PROTECT YOURSELF")
+PROMISE_LINE = re.compile(r"\b(STICK AROUND FOR THE|I PROMISED|PLUS THE ONE (MOVE|THING|RULE|STEP))\b")
+CLIP_COPY_RE = re.compile(r"^\**\s*CLIP COPY\s*[\u2013\u2014-]", re.I)
 SPONSOR = re.compile(r"SPONSOR TEASE|PLAY (OMNIWATCH|CHAPTER )?SPONSOR", re.I)
 MONEY = re.compile(r"\$\s?[\d,]+(?:\.\d+)?(?:\s*(?:MILLION|BILLION|THOUSAND))?"
                    r"|[\d,]+(?:\.\d+)?\s*(?:MILLION|BILLION|THOUSAND)\s+DOLLARS",
@@ -66,21 +71,15 @@ DATEISH = re.compile(r"\b(19|20)\d{2}\b|\b(JANUARY|FEBRUARY|MARCH|APRIL|MAY|"
                      re.I)
 
 
-# ---------------------------------------------------------------- promises & red flags
-# Ryan (producer notes on the 10/14 bible, Oct 8 2026): a promise made in the
-# tease ("THE ONE MOVE", "THE 5-SECOND HABIT") has to be paid off BY NAME in the
-# body, and viewers get a takeaway after each case, not only at the end.
-PROMISE_NOUNS = (r"PIECE OF PAPER|QUESTION|HABIT|MOVE|TRICK|THING|WORD|PHRASE|"
-                 r"SETTING|CALL|STEP|RULE|MISTAKE|SIGN|BUTTON|NUMBER|TELL")
-PROMISE_RE = re.compile(
-    r"\b((?:ONE|\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN)"
-    r"(?:[- ](?:SECOND|MINUTE|WORD|STEP))?\s+(?:[A-Z']+\s+){0,2}?(?:"
-    + PROMISE_NOUNS + r"))\b")
+# ---------------------------------------------------------------- red flags
+# Ryan (Oct 8 2026): viewers get a takeaway after each case, not only at the
+# end. Producer, 12/3/2026: the tease promise and the closing protection list
+# are dropped; each case ends on SO WHAT DO YOU DO? and one DON'T/NEVER rule.
 NUMWORDS = {"1": "ONE", "2": "TWO", "3": "THREE", "4": "FOUR", "5": "FIVE",
             "6": "SIX", "7": "SEVEN", "8": "EIGHT", "9": "NINE", "10": "TEN"}
 # a takeaway the viewer can use: a labeled tell, a red flag, or the list itself
-TAKEAWAY_RE = re.compile(r"RED FLAG|\bTHE TELL\b|HERE'?S HOW TO PROTECT|ONE MOVE I PROMISED|"
-                         r"^-?\s*NUMBER ONE\b")
+TAKEAWAY_RE = re.compile(r"RED FLAG|\bTHE TELL\b|HERE'?S HOW TO PROTECT|SO WHAT DO YOU DO|"
+                         r"^-?\s*NUMBER ONE\b|^-?\s*(DON'?T|NEVER|HANG UP)\b")
 
 
 def norm_phrase(s):
@@ -88,22 +87,6 @@ def norm_phrase(s):
     s = re.sub(r"\b(\d+)\b", lambda m: NUMWORDS.get(m.group(1), m.group(1)), s)
     s = re.sub(r"[^A-Z0-9' ]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
-
-
-def tease_promises(tease_lines):
-    """Promise phrases in the tease, e.g. 'ONE MOVE', 'FIVE SECOND HABIT'."""
-    out = []
-    for l in tease_lines:
-        for m in PROMISE_RE.finditer(norm_phrase(l)):
-            p = m.group(1)
-            if p not in out:
-                out.append(p)
-    return out
-
-
-def unpaid_promises(tease_lines, body_lines):
-    body = " " + norm_phrase(" \n ".join(body_lines)) + " "
-    return [p for p in tease_promises(tease_lines) if f" {p} " not in body]
 
 
 def takeaway_gaps(body_lines, clip_re, limit=3):
@@ -285,6 +268,9 @@ def oct2026_checks(raw_lines, lines, boundary, add):
 def analyze(path, stage="draft"):
     raw = open(path, encoding="utf-8").read()
     raw_lines = raw.split("\n")
+    # CLIP COPY (optional, 12/16) is the clip's own transcript for the editor,
+    # not copy Jeff reads: blank it so the copyright and voice checks skip it
+    raw_lines = ["" if CLIP_COPY_RE.match(l.strip()) else l for l in raw_lines]
     lines = [strip_md(l) for l in raw_lines]
     F = []                                    # findings
 
@@ -350,7 +336,8 @@ def analyze(path, stage="draft"):
 
     # source pointer near each cue: URL within 3 lines either side
     for idx, l in enumerate([c[0] for c in cues]):
-        window = " ".join(lines[max(0, l - 2):l + 4])
+        near = [x for x in lines[l + 1:l + 12] if x][:3]
+        window = " ".join(lines[max(0, l - 2):l + 1] + near)
         if not re.search(r"https?://", window):
             sev = "BLOCKER" if stage == "final" else "NOTE"
             add(sev, "clip source", f"line {l+1}",
@@ -377,8 +364,8 @@ def analyze(path, stage="draft"):
     n_sponsor_reads = len([l for l in body if SPONSOR.search(l)])
     if n_protect == 0:
         add("BLOCKER", "structure", "whole document",
-            "No protection / takeaways beat anywhere. Every story in the aired "
-            "corpus lands on one.")
+            "No protection / takeaways beat anywhere. Every case ends on SO WHAT "
+            "DO YOU DO? and one rule (12/16).")
     else:
         # per-story check: a run of clip cues with no protection beat after it
         # is a story that never lands its takeaways
@@ -483,19 +470,24 @@ def analyze(path, stage="draft"):
             f"{len(shared)} figure(s) appear in both tease and body. Re-check "
             f"after any correction lands — that is when drift gets introduced.")
 
-    # ---------------------------------------------------------- tease promises
-    for p in unpaid_promises(tease, body):
-        add("WARNING", "consistency", "tease vs body",
-            f"The tease promises {p!r} and the body never names it. Ryan's "
-            f"rule (Oct 8, 2026): pay a tease promise off by name where it "
-            f"lands ('HERE'S THE {p} I PROMISED'), or cut it from the tease.")
+    # ---------------------------------------------------------- 12/16: no list, no promise
+    for i, l in enumerate(lines):
+        if PROTECT_LIST.search(l.upper().replace("\u2019", "'")):
+            add("NOTE", "structure", f"line {i+1}",
+                "A closing HERE'S HOW TO PROTECT YOURSELF list. The producer "
+                "dropped it on 12/16: each case's SO WHAT DO YOU DO? rule is the "
+                "advice.")
+        if PROMISE_LINE.search(l.upper()):
+            add("NOTE", "structure", f"line {i+1}",
+                "A tease promise or its payoff. Dropped on 12/16 with the closing "
+                "list.")
 
     # ---------------------------------------------------------- takeaways
     for g in takeaway_gaps(body, CLIP):
         add("WARNING", "structure", f"line {boundary + g + 1}",
             "Three sound clips run with no takeaway between them. Each victim "
-            "case should end with a one-line red flag (HERE'S YOUR RED FLAG: ...), not "
-            "wait for the guest or the closing list.")
+            "case should end on -SO WHAT DO YOU DO? and one DON'T/NEVER rule "
+            "(12/16), not wait for the guest.")
 
     # ---------------------------------------------------------- Oct 2026 notes
     oct2026_checks(raw_lines, lines, boundary, add)

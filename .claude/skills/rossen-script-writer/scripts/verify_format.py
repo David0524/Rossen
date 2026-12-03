@@ -63,6 +63,17 @@ def main(path):
                            f"{par.paragraph_format.line_spacing}, expected 1.15")
 
         is_cue = bool(CUE.match(text))
+        # optional CLIP COPY under a clip (12/16): 12pt italic grey 444444
+        if re.match(r"^CLIP COPY\s*[\u2013\u2014-]", text, re.I):
+            for run in par.runs:
+                if not run.text.strip():
+                    continue
+                if (run.font.size and run.font.size.pt != 12) or run.font.bold \
+                        or not run.font.italic:
+                    defects.append(f"p{i}: CLIP COPY is not 12pt italic, "
+                                   f"not bold ({text[:40]!r})")
+                    break
+            continue
         is_header = (text == text.upper() and not text.startswith("-")
                      and not is_cue and len(text.split()) <= 20
                      and all(r.font.size and r.font.size.pt == 23
@@ -114,7 +125,9 @@ def main(path):
     for k, par in enumerate(texted):
         if not par.text.strip().upper().startswith("OUT:"):
             continue
-        nxt = next((q for q in texted[k + 1:] if not CUE.match(q.text.strip())),
+        nxt = next((q for q in texted[k + 1:] if not CUE.match(q.text.strip())
+                    and not re.match(r"^CLIP COPY\s*[\u2013\u2014-]",
+                                     q.text.strip(), re.I)),
                    None)
         if nxt is None:
             continue
