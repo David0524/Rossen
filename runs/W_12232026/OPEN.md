@@ -17,3 +17,10 @@ Still open (the room's calls; repeated from the outline's Open calls):
 - [ ] Break: keep it after A7, or move it after clip 7.
 - [ ] End screen: the 9/2 tap-to-pay investigation, or a newer F2.
 - [ ] Re-time the clips against the video (front times are whole seconds; exact cuts are in Edit notes).
+
+## Bible (12/7)
+Bible: `bible/F2 Wed 12_23 -- Caught on Camera Credit Card Scams.docx`, plus its SOURCE LOG. Review log: `bible/REVIEW_LOOP.md`.
+- [ ] **Case 4 (Burger King) is unverified, clip and copy.** Confirm the quote, the 496, the plea, the 87 months and "online" against the court stream and the Lake County docket before taping, or cut it. If it's cut, the close's total falls back to the 132 CVS cards.
+- [ ] Courthouse clip swap: nothing better could be checked from here (YouTube is bot-walled). Hand-pull candidates: WRAL "Customers say their credit card information was stolen at drive-thru" (youtube -Ll12IFlu9g), WREG "McDonald's employee steals customer's card" (7UfWQJcSzN4), FOX 35 Flagler County Popeyes drive-thru arrest, WSB "Wendy's cashier runs away as police watch surveillance".
+- [ ] Clip 6: dip the spoken street address near 1:14 (confirm the time).
+- [ ] 7 JEFF notes: trim if the room wants fewer.
