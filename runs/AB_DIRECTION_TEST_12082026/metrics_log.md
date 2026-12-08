@@ -18,3 +18,6 @@ Arm B round 2: 3 sheet changes (2.6 duplicate row cut; 2.10 re-aimed because "ca
 | v3 (round 2: 3 sheet changes + 3 phrasing notes) | B | 231,710 | 4 | 106 s | 0 / 5 |
 
 Arm C added mid-test (request relayed from the parent session, attributed to the producer): fresh Opus writer, arm A's brief verbatim (only the save path differs), same packet, no beat sheet, up to 2 rounds.
+| v1 | C (Opus) | 230,699 | 21 | 257 s | 0 / 5 (fixed 3 warnings itself) |
+
+Arm C round 1: 7 notes.
