@@ -30,3 +30,4 @@ Bible: `bible/F2 Wed 12_23 -- Caught on Camera Credit Card Scams.docx`, plus its
 - [ ] Clip 6: confirm the out lands before the suspects' names (~1:32), and blur the victims at the ATM.
 - [ ] Clip 5: blur the unnamed mugshot at 0:52–0:55; the out drops ABC's cartoon.
 - [ ] Close line "ONE SKIMMER GRABBED 73 TRANSACTIONS. ONE WORKER, UP TO 70 CARDS A SHIFT." Keep it or cut it.
+- Drive (12/8): V2 Google Doc https://docs.google.com/document/d/1PFNDObEFnBmPsBsZSJltEZdWl4pH-k5Dwyd39McY_n8/edit and its SOURCE LOG https://docs.google.com/document/d/1laaNXbUroH0aoVHxrolZvbW_RBz26M5uyN3cuUH0ewg/edit, both in the 12/23 folder. The Doc doesn't carry the JEFF PLEASE NOTE comments (the HTML conversion drops them); the .docx has them.
