@@ -100,3 +100,62 @@ Whether to change the skill is the producer's call. No skill files were edited.
 - `arm_C/`: brief, drafts v1–v3, REVIEW_NOTES
 - `blind/`: X/Y/Z markdown and `AB X/Y/Z.docx`, the judge brief and `JUDGE_REPORT.md`
 - `KEY.md`, `metrics_log.md`
+
+---
+
+## Arm D (added after the X/Y/Z round): decisions block + Opus writer + Sonnet line editor
+
+The request was relayed from the parent session and attributed to the producer:
+- Arm A's brief, plus a 12-point decisions block. It locked the tease concept, each case's escalation reason, the feelings at three points, the re-entry detail, the rule, and the jobs of the bridge and close, with no wording.
+- A fresh Opus writer.
+- A cold Sonnet line editor (flags only, no rewrites).
+- Then director rounds.
+- The packet copy added trap T9 ("meet" needs someone on camera).
+
+Judged blind against C as P/Q (`blind_D/`, key in `KEY_D.md`) by a fresh Opus judge on the same 35-point scorecard.
+
+| | **C** (Opus, current method) | **D** (decisions + Opus + line editor) |
+|---|---|---|
+| Blind label | P | Q |
+| **Judge score (35)** | **31** | **25** |
+| Sections won | tease, case 1, case 2 | close (narrowly) |
+| Clean/disciplined, reactions/escalation, emotion | C wins all three | Q has the single best line ("HAH! FAKE CASH… FOR A FAKE EMERGENCY.") |
+| Checker, final | 0 err / 5 warn | 0 err / 5 warn |
+| Line-editor flags | — | 27 (about 20 fixed in full or part; 7 rejected with reasons, e.g. it flagged the required SO WHAT DO YOU DO? as a repeat) |
+| Director notes | 7 + 2 = 9 | 5 (one round; no round 2 needed) |
+| Opus writer tokens, v1 / end | 230,699 / 251,748 | 227,449 / 261,753 |
+| Opus writer time, v1 | 257 s | 223 s (plus a rate-limit stop mid-revision) |
+| Sonnet editor | — | 99,999 tokens, 93 s |
+| Writer pushback on director decisions | — | 2 (both right: the tease's "at your door" isn't true of case 2; the skill vs. the packet on a case-date JEFF note) |
+
+### Verdict
+
+**No. The combination didn't beat C, and it lost on all three strengths it was meant to combine.** The C score repeated across two independent judges (32, then 31), so C's lead looks real. D's misses mostly trace back to the added layers, not the writer:
+
+- **Feelings:** the locked "unease → delight" for case 1 produced "CHILLS" and then "I LOVE THIS ONE" on the same case.
+- **Rule blocks:** the locked rule plus action lines ran long (two rule lines in case 1, four in case 2).
+- **Tease:**
+  - The editor's "no tease header" flag led to "THE FBI IS WARNING YOU", which is never paid off.
+  - Its repeat flags pushed lines apart, and the tease grew to seven lines.
+- **The broken case 2 bridge** ("BEFORE YOU'RE LIKE… / BUT…") came from my round 1 note asking to turn the objection, not cut it.
+- **Strictness:** the editor's checklist (one idea per line, no repeat anywhere) is stricter than the house register, so it fragmented lines Jeff would say as one.
+
+### Updated recommendation
+
+**The best method in this test is the simplest:**
+- the standard brief;
+- a fresh Opus writer;
+- two short rounds of problem-plus-move notes.
+
+**Every extra direction layer cost quality:**
+- the beat sheet (B);
+- the decisions block (D);
+- the line editor (D).
+
+Each added layer let my own blind spots, or an over-strict checklist, into the copy. Keep the findings as director checklist items, not as pre-writing constraints:
+- "meet" needs someone on camera;
+- every rule must work before the first loss;
+- "police say" on every account of a charged person;
+- no recap openers.
+
+Two judges and one story is a small sample, so treat this as a strong lean, not proof. No skill files were edited.
