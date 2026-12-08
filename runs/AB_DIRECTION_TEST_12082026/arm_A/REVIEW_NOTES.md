@@ -14,3 +14,13 @@ Save the revision as `arm_A/draft_v2.md`; don't touch v1. Notes are problems plu
 8. **Producer cues.** Three red cues in a row before the close read as clutter, and the producer wants few. Move: put the Seaford swap cue under case 1's handoff line, where it applies. Drop the FBI-figure cue (it's in the packet; the producer can raise it). Keep CONFIRM NEXT VIDEO.
 
 Re-run the checker and reply with the counts and what you changed per note.
+
+## Round 2 (on draft_v2.md)
+
+Save as `arm_A/draft_v3.md`. A tightening pass; three notes.
+
+1. **Case 2 never says the $25,000.** The figure is in the tease, but the case itself only says the money is "gone", and the clip window doesn't say it either. The viewer who just watched case 1 never hears the killer number where it lands. Move: put her loss in the handoff line (the 74-year-old, what she handed over), and take "gone" out of either the header or the escalation line so it isn't said twice in a row (lines 28–29).
+2. **Two NEVERs in case 1 (lines 23 and 25).** The guardrail now reads as a second rule, so the case has two. Move: keep the police-first guardrail as a plain warning in Jeff's voice, without NEVER/DON'T, so the only NEVER is the rule after SO WHAT DO YOU DO?.
+3. **Tease line 3 restates the header** ("in jail" twice in a row). Move: make line 3 the most unsettling part of the call itself (the urgency, the "right now" pressure) without repeating the header's words.
+
+Re-run the checker and reply with the counts.
