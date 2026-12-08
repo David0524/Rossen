@@ -188,7 +188,7 @@ OUT: (EVERY SINGLE SHIFT)
 
 **UP TO 70 CARDS… EVERY SINGLE SHIFT!!**
 
--HE GOT CAUGHT. HE **PLEADED GUILTY**… AND GOT PROBATION. {{JEFF PLEASE NOTE: 2014 case, reported June 2014. Don't call it new. Two years' probation. Police say up to 70 cards a shift; never say 70 victims.}}
+-HE GOT CAUGHT. HE **PLEADED GUILTY**… AND GOT PROBATION. {{JEFF PLEASE NOTE: Crime was January 2013; ABC aired it June 2014. Don't call it new. Two years' probation. The 70 is ABC's "up to" per shift; the police report said 30 to 70 people a day. Never say 70 victims.}}
 
 -THAT'S A LOT OF STOLEN CARDS FOR **PROBATION**.
 
@@ -280,13 +280,13 @@ OUT: (IN LESS THAN 30 MINUTES)
 
 -I'VE WARNED YOU ABOUT THIS ONE BEFORE. NOW IT'S **ON CAMERA**.
 
--POLICE SAY THEY CUT **AROUND THE CHIP**. {{JEFF PLEASE NOTE: Nothing ties the charged woman to the woman at this man's door; never say she's the one. The chip detail is police's claim, via the anchor. She's charged, not convicted.}}
+-POLICE SAY THEY CUT **AROUND THE CHIP**. {{JEFF PLEASE NOTE: Police say this man identified the charged woman as the one who came to his door. She's charged, not convicted, in Harris County, with similar allegations in Brazoria County. The chip detail is police's claim.}}
 
 -IT LOOKS DESTROYED. IT ISN'T.
 
 -POLICE SAY THAT THE INTACT CHIP IS WHAT LET HER KEEP STEALING.
 
--FORTUNATELY SHE WAS CAUGHT BY POLICE.
+-FORTUNATELY, POLICE HAVE CHARGED A WOMAN.
 
 -LISTEN TO WHAT THE POLICE SAY SHE DID. THIS IS SICK.
 

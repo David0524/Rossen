@@ -24,3 +24,9 @@ Bible: `bible/F2 Wed 12_23 -- Caught on Camera Credit Card Scams.docx`, plus its
 - [ ] Courthouse clip swap: nothing better could be checked from here (YouTube is bot-walled). Hand-pull candidates: WRAL "Customers say their credit card information was stolen at drive-thru" (youtube -Ll12IFlu9g), WREG "McDonald's employee steals customer's card" (7UfWQJcSzN4), FOX 35 Flagler County Popeyes drive-thru arrest, WSB "Wendy's cashier runs away as police watch surveillance".
 - [ ] Clip 6: dip the spoken street address near 1:14 (confirm the time).
 - [ ] 7 JEFF notes: trim if the room wants fewer.
+
+## Bible V2 (12/8)
+`bible_v2/F2 Wed 12_23 -- Caught on Camera Credit Card Scams V2.docx`, plus its SOURCE LOG. It is built on the producer's finished bible, with McDonald's (clip 5, ABC) and Clearwater (clip 6, WFLA) replacing Burger King and CVS.
+- [ ] Clip 6: confirm the out lands before the suspects' names (~1:32), and blur the victims at the ATM.
+- [ ] Clip 5: blur the unnamed mugshot at 0:52–0:55; the out drops ABC's cartoon.
+- [ ] Close line "ONE SKIMMER GRABBED 73 TRANSACTIONS. ONE WORKER, UP TO 70 CARDS A SHIFT." Keep it or cut it.
