@@ -15,3 +15,6 @@ Arm B round 1: 6 beat-sheet rows corrected (director errors: T5 age in tease, 1.
 Note: the harness's per-stop usage line isn't consistent about cumulative vs. per-run (A's figures rose across rounds; B's round 1 reported 2 tool uses / 51 s). Report raw figures and treat the first-draft figures as the comparable ones.
 
 Arm B round 2: 3 sheet changes (2.6 duplicate row cut; 2.10 re-aimed because "came back for more" was planted in five rows; X4 "parents") + 3 phrasing notes.
+| v3 (round 2: 3 sheet changes + 3 phrasing notes) | B | 231,710 | 4 | 106 s | 0 / 5 |
+
+Arm C added mid-test (request relayed from the parent session, attributed to the producer): fresh Opus writer, arm A's brief verbatim (only the save path differs), same packet, no beat sheet, up to 2 rounds.
