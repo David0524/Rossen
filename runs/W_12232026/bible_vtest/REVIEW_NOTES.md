@@ -15,3 +15,6 @@
 
 ## Round 2
 Not needed: all 11 round-1 notes were addressed cleanly in draft_v2.md.
+
+## Tease rewrite (producer, 12/8): no cold open
+The tease now opens on its own header. The open-package cue and the case-1 narration are gone (draft_v4.md).

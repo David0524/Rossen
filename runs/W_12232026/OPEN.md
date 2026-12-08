@@ -34,6 +34,6 @@ Bible: `bible/F2 Wed 12_23 -- Caught on Camera Credit Card Scams.docx`, plus its
 
 ## Bible vTest (12/8): the new process (Opus writer)
 `bible_vtest/F2 Wed 12_23 -- Caught on Camera Credit Card Scams vTest.docx`, plus its SOURCE LOG. Written fresh from the v2 outline plus Kyle's swaps (McDonald's, Clearwater). The writer never saw the producer's bible or V2. Break after Delray (~32%). One director round; review loop fixed 1 BLOCKER (the case 6 hang-up rule).
-- Drive, in folder 12/23 → Test (https://drive.google.com/drive/folders/15Sp4bDaJ-h2B957XDoGm4_oKpFdoGn1Q): Doc https://docs.google.com/document/d/1_1VmEr2SXDgjA3cmLNwhL7_6viFhoK4Cu-F0mCuzTzE/edit and SOURCE LOG https://docs.google.com/document/d/1cEzGjdo8jXFf8QGofATcJTwZqolefG2Tbk9LmGLPCZA/edit. The Doc has no JEFF notes (the .docx does).
+- Drive, in folder 12/23 → Test (https://drive.google.com/drive/folders/15Sp4bDaJ-h2B957XDoGm4_oKpFdoGn1Q): Doc https://docs.google.com/document/d/1NfKCqPmmV8_aNklbAyfHctZHMecZboHCaEoTurZFDmQ/edit (v4, tease without cold open; the first upload was trashed) and SOURCE LOG https://docs.google.com/document/d/1cEzGjdo8jXFf8QGofATcJTwZqolefG2Tbk9LmGLPCZA/edit. The Doc has no JEFF notes (the .docx does).
 - [ ] Case 6 JEFF note: the reviewer says FOX 26 names the doorbell man as one of the charged woman's two victims. Check, and update the note if so.
 - [ ] Re-check the windows for clips 1, 3, 4, 7 and 8 against the video; clip 6's out before the names.
