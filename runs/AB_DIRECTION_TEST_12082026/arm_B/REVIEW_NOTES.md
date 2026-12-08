@@ -20,3 +20,19 @@ Save as `arm_B/draft_v2.md`; don't touch v1. Work from `arm_B/beat_sheet_v2.md`:
 5. **X6 (line 54) is a weak hook.** "You need to see these" says nothing. Move: name the threat in that investigation in plain terms (the phone that shows up, the bill you get), with no figures.
 
 Re-run the checker and reply with the counts, plus any row you still think is wrong.
+
+## Round 2 (on draft_v2.md)
+
+Save as `arm_B/draft_v3.md`. Work from `arm_B/beat_sheet_v3.md` (rows marked **[v3]** changed). The last round.
+
+### Sheet changes (the director's misses)
+- **2.6 is cut.** Lines 36 and 37 said the same thing because the sheet asked for it twice. Write no line for 2.6.
+- **2.10 changes.** "They came back for more" was planted in five rows: the tease, the header, 2.8, 2.10 and the rule. Line 40 is the fourth time in a row. The new 2.10 ties Jeff's feeling to their using her fear for her daughter.
+- **X4 changes:** no "parents" (you flagged it; you were right).
+
+### Phrasing notes
+1. **T5 (line 6) is a run-on.** The two halves are spliced with an ellipsis and no joining word, so it reads as two thoughts colliding. Move: make the callback a clear second beat of the same sentence.
+2. **1.R3 (line 25) says "police" twice in nine words.** Move: one mention of police, then the advice as Jeff's own instruction.
+3. **2.RULE2 (line 49):** "These police ask for exactly that" is stiff. Move: keep the attribution, but say it the way Jeff would, short, or fold it into the action.
+
+Re-run the checker and reply with the counts.

@@ -10,3 +10,8 @@ Agent usage figures are cumulative per writer agent (the harness reports totals 
 | v1 | B | 211,039 | 16 | 212 s | 0 / 7 (one ERROR, banned "reportedly", self-cleared) |
 
 Arm B round 1: 6 beat-sheet rows corrected (director errors: T5 age in tease, 1.5 unsourced "lawyer sends", 1.6 first name + place, 2.9 place, 1.R3 "first" + DON'T making a 2nd rule, 1.6c cue splitting the runway) + 5 phrasing notes. The writer caught all six sheet errors itself and flagged them.
+| v2 (round 1: 6 sheet rows + 5 phrasing notes) | B | 226,123 | 2 | 51 s | 0 / 5 |
+
+Note: the harness's per-stop usage line isn't consistent about cumulative vs. per-run (A's figures rose across rounds; B's round 1 reported 2 tool uses / 51 s). Report raw figures and treat the first-draft figures as the comparable ones.
+
+Arm B round 2: 3 sheet changes (2.6 duplicate row cut; 2.10 re-aimed because "came back for more" was planted in five rows; X4 "parents") + 3 phrasing notes.
