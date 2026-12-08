@@ -33,8 +33,8 @@ Do not open <other drafts or earlier bibles for this show>.
 
 ## Write the whole bible, in this order
 
-<The show's shape, from the outline: title line; super tease (open package,
-command hook, stacked stakes, the objection turned around, YOU'RE GOING TO MEET
+<The show's shape, from the outline: title line; super tease (its own header, no cold
+open or open-package cue; command hook, stacked stakes, the objection turned around, YOU'RE GOING TO MEET
 with the biggest number, no promise, about 180 words at most); each case with its
 walkthrough, IT JUST HAPPENED TO THIS…, clip, one outcome line and one company
 line, and SO WHAT DO YOU DO? plus one rule; escalation openers and bridges; the

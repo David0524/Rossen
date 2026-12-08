@@ -47,7 +47,8 @@ fact, and never walks into a trap the director already found. It holds:
   - advice that fails the people the scam targets (a "confirmation email" number when the
     scam is a fake email; the back of an airline credit card, which reaches the bank).
 - **What the director decided** about clip numbering, cues the skill turns into red
-  production lines (an open package, a demo), the sponsor, and the guest.
+  production lines (a demo), the sponsor, and the guest. No open package: the
+  tease never opens on footage (12/8).
 - **The open decisions** for the producer, so the writer can carry two or three as red cues.
 
 The packet carries **facts, not wording**. Never put a sample line in it (see

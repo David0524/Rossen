@@ -116,7 +116,8 @@ become the runway, its clip block (link, in–out, soundbite) becomes the number
 marker, `OUT:` and red source line, its `Out:` line the re-entry line and its `Red
 flag:` the case's rule (`-SO WHAT DO YOU DO?`); the break and the close carry over in
 order. **The Build Sheet** behind it carries what the copy obeys but doesn't say:
-the Hold back (the tease's limit), the Open package (the tease's first lines), the
+the Hold back (the tease's limit), the Open package (not used for the tease: no
+cold opens, producer 12/8), the
 Climb (the escalators between clips), Who with full names and dates (the source
 log), the **Jeff should know** lines and dating gaps (each a `JEFF PLEASE NOTE` on
 the line it guards) and the fix sources (the source log). An old table-format
@@ -770,14 +771,17 @@ regardless:
   viewer could skip the show after the tease, it gave too much away. The
   checker warns when a tease line repeats a body red flag or rule.
 - **The super tease's first two lines grab (Jeff, 11/11).** They are the
-  hardest-hitting lines in the show. **Default (producer, 11/29): Jeff straight to
-  camera on the scam itself** — the most unsettling thing about it and what it
-  means for you (`YOUR PHONE COMPANY CALLS WITH A "REWARD"… IT'S A TRAP!! / THE
-  PHONE THAT SHOWS UP AT YOUR DOOR IS REAL… AND YOU GET THE BILL!!`). Write the
-  open over a clip (describing what the package shows) only when the outline or
-  the producer names an open package and that clip shows something startling; on
-  12/16 the producer rejected an open built on the lead case's clip ("I don't know
-  why you keep leaning on it"). Either way a person in the tease is someone the
+  hardest-hitting lines in the show. **No cold opens (producer, 12/8/2026: "We
+  don't do cold opens like that").** The tease starts on its own 23pt header, a
+  hook about the whole show's danger to the viewer, then Jeff straight to camera
+  on the scam itself: the most unsettling thing about it and what it means for
+  you (`YOUR PHONE COMPANY CALLS WITH A "REWARD"… IT'S A TRAP!! / THE PHONE THAT
+  SHOWS UP AT YOUR DOOR IS REAL… AND YOU GET THE BILL!!`). Never an
+  open-package cue, never an open over footage, and never lines narrating one
+  case's clip ahead of the header, even when the outline names an open package.
+  On 12/16 the producer rejected an open built on the lead case's clip ("I don't
+  know why you keep leaning on it"); on 12/23 vTest she rejected an
+  open-package cue plus two lines about case 1. A person in the tease is someone the
   viewer is `GOING TO SEE`, not `THIS FAMILY`. Then a quick run of the cases, one
   line each, the viewer's objection turned around (`AND BEFORE YOU'RE LIKE, "I'D
   JUST SAY NO"… YOU'RE GOING TO MEET A MAN WHO DID.`), and the biggest number. No
@@ -876,8 +880,9 @@ Jeff's notes on the 11/11 F2, with before/after lines in
 notes above; where an older rule here says otherwise, these win.
 
 1. **Grab people at the top.** The first two spoken lines are the most
-   startling moment in the open package, said plainly, and what it means for
-   the viewer (`-A BURGLAR… CRAWLING ACROSS SOMEONE'S LIVING ROOM. AND THE FAMILY
+   startling thing about the scam, said plainly to camera, and what it means for
+   the viewer. (Since 12/8 never over footage: no cold opens; see "The super
+   tease's first two lines grab".) (`-A BURGLAR… CRAWLING ACROSS SOMEONE'S LIVING ROOM. AND THE FAMILY
    WASN'T HOME.`). The command hook can come third. No warm-up line, no date,
    no `BEFORE YOU…` ahead of the picture.
 2. **Evergreen.** No holidays, seasons or relative dates in spoken copy (`THIS
@@ -900,7 +905,7 @@ notes above; where an older rule here says otherwise, these win.
 
 `check_bible.py` warns on dated lines, `THIS …` people in the tease, a stretch
 between two clips with no escalator, and any outlet in a spoken line. Note 1 is
-judgment: read the first three spoken lines against the open package.
+judgment: read the first three spoken lines against the scam's most startling fact.
 
 ## Retention: Ryan's structure rules
 
@@ -958,7 +963,7 @@ to segment openers and bridges.
   MEDICARE IDENTITIES SELL FOR AS LITTLE AS 8 DOLLARS`) opens the segment,
   against the big number. A curiosity hook (`THE FAKE CARD LOOKS NICER THAN THE
   REAL ONE. AND THAT'S THE GIVEAWAY.`) leads; the reveal comes inside.
-- **Don't play coy about what the open already revealed.** If the cold open
+- **Don't play coy about what the open already revealed.** If the tease
   named the catheters, `WAIT UNTIL YOU HEAR WHAT HE WAS BILLED FOR` insults the
   viewer. Make it a callback: `REMEMBER THE VETERAN FROM THE TOP OF THE SHOW?`
 
@@ -1224,8 +1229,8 @@ script can't see:
   a development, with no point proved twice; headers name the subject first and
   end on the viewer; every re-entry line and topic change gives a reason to keep
   watching; every payoff is followed by the next complication or takeaway.
-- Jeff's 11/11 notes: the first two spoken lines are the most startling moment
-  in the open package; nothing dates the video (no holidays, seasons or
+- Jeff's 11/11 notes, as amended 12/8: the tease opens on its own header, no
+  cold open; the first two spoken lines are the scam's most startling fact; nothing dates the video (no holidays, seasons or
   relative dates); the tease shows people the viewer is `GOING TO SEE`; every
   clip after the first is brought in on an escalator; no outlet in any spoken line.
 - No setup spoils its clip; no setup asks a question the clip can't be shown to

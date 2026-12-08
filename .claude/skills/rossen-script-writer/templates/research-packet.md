@@ -7,7 +7,7 @@ only. No sample lines: anything written here as wording gets copied.
 
 - Airdate, taping date, show (F1/F2), story count, guest (booked or none), sponsor and number of breaks.
 - The approved outline: path, and its version.
-- Decisions already made: clip numbering, the open package (a red cue, never a clip marker in the tease), any demo (a red cue; pre-recorded on a taped show), the working title options.
+- Decisions already made: clip numbering, any demo (a red cue; pre-recorded on a taped show), the working title options.
 
 ## Facts the copy may use
 

@@ -23,7 +23,7 @@ show (producer, 12/8/2026; SKILL.md, "Break placement").
 **SHOW TITLE / DATE**
 
 -[command hook: an order to YOU, tied to story A]   <- first line; Jeff says the slate himself
-**STORY A HEADLINE**              <- cold open, all caps, clipped, urgent
+**STORY A HEADLINE**              <- tease header, all caps, clipped, urgent. No cold open over footage (12/8)
 -4 to 6 dash lines: why it fools you, YOU'RE GOING TO MEET + the biggest number (no promise, 12/16)
 **—------------------------------------------------**
 **STORY B HEADLINE**
