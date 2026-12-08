@@ -31,3 +31,4 @@ Arm C round 2: 2 notes.
 |---|---|---|---|---|---|
 | v1 | Opus writer | 227,449 | 23 | 223 s | 0 / 5 |
 Writer pushed back on 2 decisions (tease "at your door" not supported for case 2; skill vs packet on case-date JEFF note). Both fair.
+| editor pass on v1 | Sonnet line editor | 99,999 | 4 | 93 s | 27 flags |
