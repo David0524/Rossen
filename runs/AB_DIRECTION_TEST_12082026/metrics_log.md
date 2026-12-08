@@ -24,3 +24,4 @@ Arm C round 1: 7 notes.
 | v2 (round 1, 7 notes) | C (Opus) | 245,582 | 24 | 349 s | 0 / 5 |
 
 Arm C round 2: 2 notes.
+| v3 (round 2, 2 notes) | C (Opus) | 251,748 | 26 | 381 s | 0 / 5 |
