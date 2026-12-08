@@ -40,7 +40,7 @@ T = {
     "excl_rate": (0.08, 0.20),           # aired documents 0.114-0.150
     "runway_min": 6,                     # 6-10 dash lines above a marker
     "runway_exceptions": 1,              # aired lead story has one short runway
-    "first_person": (1, 3),
+    "first_person": (1, 40),             # producer 11/29: Jeff's POV throughout; warn only on a runaway count
     "open_decisions": (2, 3),
     # Wednesday bands are per story and scale with --stories. Derived from the
     # four-story per-block rows in measurements.md; provisional until aired
@@ -98,20 +98,24 @@ CUE_ANY = re.compile(r"\(\(+[^)]")
 PROTECTION_HEADER = "HERE'S HOW TO PROTECT YOURSELF"
 
 
-# ---------------------------------------------------------------- promises & red flags
-# Ryan (producer notes on the 10/14 bible, Oct 8 2026): a promise made in the
-# tease ("THE ONE MOVE", "THE 5-SECOND HABIT") has to be paid off BY NAME in the
-# body, and viewers get a takeaway after each case, not only at the end.
-PROMISE_NOUNS = (r"PIECE OF PAPER|QUESTION|HABIT|MOVE|TRICK|THING|WORD|PHRASE|"
-                 r"SETTING|CALL|STEP|RULE|MISTAKE|SIGN|BUTTON|NUMBER|TELL")
-PROMISE_RE = re.compile(
-    r"\b((?:ONE|\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE|TEN)"
-    r"(?:[- ](?:SECOND|MINUTE|WORD|STEP))?\s+(?:[A-Z']+\s+){0,2}?(?:"
-    + PROMISE_NOUNS + r"))\b")
+# ---------------------------------------------------------------- takeaways
+# Ryan (Oct 8 2026): viewers get a takeaway after each case, not only at the end.
+# Producer, 12/3/2026: the closing protection list and the tease promise are
+# dropped; every case ends on SO WHAT DO YOU DO? and one DON'T/NEVER rule.
+PROMISE_LINE = re.compile(r"\b(STICK AROUND FOR THE|I PROMISED|PLUS THE ONE (MOVE|"
+                          r"THING|RULE|STEP))\b")
+# 12/16: never say Canada on air
+CANADA_RE = re.compile(
+    r"\b(CANADA|CANADIANS?|ONTARIO|QUEBEC|BRITISH COLUMBIA|B\.C\.|ALBERTA|MANITOBA|"
+    r"SASKATCHEWAN|NOVA SCOTIA|NEW BRUNSWICK|NEWFOUNDLAND|PRINCE EDWARD ISLAND|"
+    r"TORONTO|VANCOUVER|MONTREAL|CALGARY|OTTAWA|EDMONTON|WINNIPEG|HALIFAX|ROGERS|"
+    r"TELUS|BELL CANADA|FIDO|KOODO|FREEDOM MOBILE|SASKTEL|VIDEOTRON)\b")
+# 12/16 (optional, when convenient): a transcript paragraph under a FINAL clip
+CLIP_COPY_RE = re.compile(r"^\**\s*CLIP COPY\s*[–—-]", re.I)
 NUMWORDS = {"1": "ONE", "2": "TWO", "3": "THREE", "4": "FOUR", "5": "FIVE",
             "6": "SIX", "7": "SEVEN", "8": "EIGHT", "9": "NINE", "10": "TEN"}
 # a takeaway the viewer can use: a labeled tell, a red flag, or the list itself
-TAKEAWAY_RE = re.compile(r"RED FLAG|\bTHE TELL\b|HERE'?S HOW TO PROTECT|ONE MOVE I PROMISED|"
+TAKEAWAY_RE = re.compile(r"RED FLAG|\bTHE TELL\b|HERE'?S HOW TO PROTECT|SO WHAT DO YOU DO|"
                          r"^-?\s*NUMBER ONE\b|"
                          # 10/28: most takeaways are plain rules, not labeled
                          r"^-?\s*(WHEN YOUR|BELIEVE|DON'?T|NEVER|STOP|CALL|CHECK|CLOSE|"
@@ -135,22 +139,6 @@ def norm_phrase(s):
     s = re.sub(r"\b(\d+)\b", lambda m: NUMWORDS.get(m.group(1), m.group(1)), s)
     s = re.sub(r"[^A-Z0-9' ]+", " ", s)
     return re.sub(r"\s+", " ", s).strip()
-
-
-def tease_promises(tease_lines):
-    """Promise phrases in the tease, e.g. 'ONE MOVE', 'FIVE SECOND HABIT'."""
-    out = []
-    for l in tease_lines:
-        for m in PROMISE_RE.finditer(norm_phrase(l)):
-            p = m.group(1)
-            if p not in out:
-                out.append(p)
-    return out
-
-
-def unpaid_promises(tease_lines, body_lines):
-    body = " " + norm_phrase(" \n ".join(body_lines)) + " "
-    return [p for p in tease_promises(tease_lines) if f" {p} " not in body]
 
 
 def takeaway_gaps(body_lines, clip_re, limit=3):
@@ -228,6 +216,18 @@ def check(path, day="wednesday", stories=2, stage="draft"):
         sys.exit(2)
 
     lines = [l.rstrip() for l in raw.split("\n")]
+    # CLIP COPY is reference for the editor, not copy: check where it sits,
+    # then blank it so no spoken-copy check reads it (line numbers kept)
+    clip_copy = 0
+    for i, l in enumerate(lines):
+        if CLIP_COPY_RE.match(l.strip()):
+            clip_copy += 1
+            prev = [x for x in lines[:i] if strip_md(x)]
+            if not prev or not SOURCE_LINE.match(strip_md(prev[-1])):
+                r.warn(f"line {i+1}: CLIP COPY belongs directly under its clip's "
+                       f"red source line (12/16).")
+            lines[i] = ""
+    raw = "\n".join(lines)
     if day == "callin":
         band = T["callin"]
     elif day.startswith("w"):
@@ -244,6 +244,7 @@ def check(path, day="wednesday", stories=2, stage="draft"):
         band = T["fri"]
     r.stats["stage"] = stage
     r.stats["stories"] = stories
+    r.stats["clip_copy"] = clip_copy
 
     # ---------------------------------------------------- tease boundary
     boundary = None
@@ -566,34 +567,26 @@ def check(path, day="wednesday", stories=2, stage="draft"):
         r"USA TODAY|WASHINGTON POST|NEW YORK TIMES|WALL STREET JOURNAL|"
         r"ASSOCIATED PRESS|REUTERS|INVESTIGATETV|ABC\d+|[KW][A-Z]{2,3} NEWS|[KW][A-Z]{3} ?\d+|"
         r"[KW][A-Z]{2,3}'S (REPORTING|STORY|INVESTIGATION))\b")
-    # 10/21: name the outlet once, in the lead-in to its first clip (fair use).
-    outlet_hits, lead_ins, seen = [], [], {}
+    # Jeff (11/11 notes): "no need for 'CBS shows this'". Outlets stay out of
+    # every spoken line, clip lead-ins included (replaces the 10/21 lead-in
+    # rule). The red source line credits the outlet; the edit credits it on screen.
+    outlet_hits, lead_ins = [], []
     for i, l in enumerate(body):
         s_ = strip_md(l)
         if (not s_ or CUE_ANY.search(s_) or s_.upper().startswith(("(", "OUT:"))
                 or not OUTLETS.search(s_.upper())):
             continue
         nxt = [strip_md(x) for x in body[i + 1:i + 8] if strip_md(x)][:3]
-        if any(CLIP_LOOSE.search(x.upper()) for x in nxt):
-            lead_ins.append(s_)
-            m_ = OUTLETS.search(s_.upper())
-            key = re.split(r"[.,!?…]", s_.upper()[m_.start():])[0].strip()
-            key = " ".join(key.split()[:3])
-            seen[key] = seen.get(key, 0) + 1
-        else:
-            outlet_hits.append(s_)
+        (lead_ins if any(CLIP_LOOSE.search(x.upper()) for x in nxt)
+         else outlet_hits).append(s_)
     r.stats["outlet_mentions"] = len(outlet_hits)
     r.stats["outlet_lead_ins"] = len(lead_ins)
-    if outlet_hits:
-        r.warn(f"{len(outlet_hits)} spoken line(s) name a news outlet outside a "
-               f"clip lead-in. Name the outlet only as Jeff brings in its clip; "
-               f"everywhere else say 'REPORTERS', 'THE INVESTIGATION', or "
-               f"attribute to the police, court or agency. {outlet_hits[:3]}")
-    again = [k for k, v in seen.items() if v > 1]
-    if again:
-        r.warn(f"outlet(s) named in more than one clip lead-in: {again}. Name "
-               f"each outlet once, on its first clip (10/21: 'just mention NPR "
-               f"once').")
+    if outlet_hits or lead_ins:
+        r.warn(f"{len(outlet_hits) + len(lead_ins)} spoken line(s) name a news "
+               f"outlet: {(lead_ins + outlet_hits)[:3]}. Jeff (11/11): no 'CBS "
+               f"shows this'. Lead into the clip on the moment ('WATCH THIS.'); "
+               f"elsewhere say 'REPORTERS' or attribute to the police, court or "
+               f"agency. The red source line and the on-screen credit name the outlet.")
     fam = [s for s in spoken if re.search(
         r"\b(YOUR (AGING |ELDERLY )?PARENTS?|YOUR MOM AND DAD|A PARENT WITH|"
         r"YOUR GRANDPARENTS?)\b", s.upper())]
@@ -689,17 +682,16 @@ def check(path, day="wednesday", stories=2, stage="draft"):
             r.warn("no on-screen chat question after JOIN THE CHAT. Add one "
                    "specific question as a red cue (Ryan note 11).")
 
-    # ---------------------------------------------------- protection headers
-    if PROTECTION_HEADER.replace("'", "") not in U.replace("'", ""):
-        r.warn("no HERE'S HOW TO PROTECT YOURSELF section found.")
-
-    # ---------------------------------------------------- tease promises
-    promised = tease_promises(tease)
-    r.stats["tease_promises"] = promised
-    for p in unpaid_promises(tease, body):
-        r.err(f"the tease promises {p!r} but the body never names it. Pay it "
-              f"off by name where it lands (-HERE'S THE {p} I PROMISED: ...), "
-              f"or cut it from the tease.")
+    # ---------------------------------------------------- no closing list, no promise (12/16)
+    if PROTECTION_HEADER.replace("'", "") in U.replace("'", ""):
+        r.warn("a HERE'S HOW TO PROTECT YOURSELF list. The producer dropped the "
+               "closing protection list on 12/16: each case's rule (SO WHAT DO YOU "
+               "DO? + one DON'T or NEVER) is the advice.")
+    prom = [strip_md(l)[:50] for l in lines if PROMISE_LINE.search(strip_md(l).upper())]
+    if prom:
+        r.warn(f"promise or payoff line(s) {prom[:2]}. The tease promise and its "
+               f"payoff were dropped on 12/16: end the tease on YOU'RE GOING TO "
+               f"MEET… and the biggest number.")
 
     # ---------------------------------------------------- takeaways per case
     gaps = takeaway_gaps(body, CLIP_LOOSE)
@@ -864,9 +856,10 @@ def check(path, day="wednesday", stories=2, stage="draft"):
         if NOTE_RE.search(l) and not strip_md(l):
             r.err(f"line {i+1}: a JEFF PLEASE NOTE on a line of its own. Anchor "
                   f"it to the line it guards.")
-    if day == "wednesday" and len(notes) > 15:
-        r.warn(f"{len(notes)} JEFF PLEASE NOTEs. The team kept 11 of 27 on 10/28; "
-               f"aim for about a dozen, each guarding a line that airs.")
+    if day == "wednesday" and len(notes) > 6:
+        r.warn(f"{len(notes)} JEFF PLEASE NOTEs. The team kept 2 of 12 on 12/16: "
+               f"a handful per show, only where an ad-lib could misstate a fact "
+               f"on that line.")
 
     # ---------------------------------------------------- 10/28 producer edits
     U_sp = [x.upper().replace("\u2019", "'") for x in spoken]
@@ -879,7 +872,8 @@ def check(path, day="wednesday", stories=2, stage="draft"):
     seg, counts = 0, {}
     for l in body:
         t = strip_md(l).upper()
-        if PROTECTION_HEADER in t.replace("\u2019", "'"):
+        if (PROTECTION_HEADER in t.replace("\u2019", "'") or PAGE_BREAK_RE.match(l)
+                or re.match(r"^(—[-—]{3,}|_{4,}|-{6,})", t)):
             seg += 1
         elif CLIP_LOOSE.search(t) and "BROLL" not in t:
             counts[seg] = counts.get(seg, 0) + 1
@@ -905,7 +899,331 @@ def check(path, day="wednesday", stories=2, stage="draft"):
         r.warn(f"the tease gives the person's age: {aged[:1]}. Keep the tease "
                f"person generic ('A WOMAN'); age and job are body details (10/28).")
 
+    # ---------------------------------------------------- Jeff's notes, 11/04
+    jeff_1104(r, lines, boundary, body, clips, day)
+    jeff_1111(r, lines, boundary, clips)
+    edits_1216(r, lines, boundary, body, tease, clips, day)
+
     return r
+
+
+# Jeff (11/04 F2 notes, relayed Oct 30 2026): one-off subjects are THIS WOMAN,
+# not SHERRI; headlines read like a newspaper (subject first, impact on you);
+# a real result before the stats; no tutorial before the story earns it; the
+# re-entry line out of a clip rebuilds energy instead of dating or hedging.
+NAME_STOP = set("""THIS THAT THESE THOSE SHE HE THEY IT WHO WHAT WHEN WHERE WHY HOW
+EVERY EVERYONE EVERYBODY ONE SOMEONE SOMEBODY NOBODY ANYONE POLICE REPORTERS
+INSPECTORS DETECTIVES INVESTIGATORS OFFICIALS EXPERTS JEFF YOU WE I THERE HERE
+STATES BANKS SCAMMERS CROOKS THIEVES WORKERS EMPLOYEES MEMBERS PEOPLE MOST SOME
+MANY FAMILY FAMILIES NOW THEN BUT AND SO LATER TODAY CUSTOMERS SHOPPERS VIEWERS
+AMAZON WALMART TARGET COSTCO KROGER CHASE APPLE GOOGLE FACEBOOK MEDICARE
+TEMU PAYPAL ZELLE VENMO NETFLIX LET LETS FBI FTC IRS CBS ABC NBC FOX""".split())
+NAME_VERBS = (r"IS|WAS|SAYS|SAID|SEARCHED|BUYS|BOUGHT|SHOPS|SHOPPED|WORKED|WORKS|"
+              r"LOST|PAID|PAYS|GOT|HAD|HAS|LIVED|LIVES|THOUGHT|CALLED|FOUND|SENT|"
+              r"NOTICED|CHECKED|OPENED|ANSWERED|CLICKED|WENT|TOLD|TRIED|WANTED|"
+              r"KEPT|GETS|SPENT|JUST|NEVER|ALMOST|NEARLY")
+NAME_RE = re.compile(r"^-?\s*(?:(?:AND|BUT|SO|NOW|THEN)\s+)?(?:IN [A-Z ]+,\s*)?"
+                     r"([A-Z]{3,})(?:\s+AND\s+([A-Z]{3,}))?(?:'S\b|\s+(?:" + NAME_VERBS +
+                     r")\b)")
+PROCESS_VERBS = re.compile(r"\b(ANNOUNCED|ANNOUNCES|ANNOUNCING|FILED|FILES|"
+                           r"ARE SUING|IS SUING|SUED|LAUNCHED|LAUNCHES|UNVEILED|"
+                           r"RELEASED|ISSUED|REPORTED)\b")
+VIEWER_RE = re.compile(r"\b(YOU|YOUR|YOU'RE|YOU'VE|YOURS|YOURSELF)\b")
+PERSON_RE = re.compile(r"\b(WOMAN|MAN|COUPLE|SHE|HE|HER|HIS|HUSBAND|WIFE|MOM|DAD|"
+                       r"GRANDMOTHER|FAMILY|VETERAN|SHOPPER|NEIGHBOR)\b")
+WALK_CUE = re.compile(r"NARRATES OVER|LIVE DEMO|WALKTHROUGH|SCREEN SHARE|SCREEN RECORDING")
+STEP_RE = re.compile(r"^-?\s*(?:THEN |FINALLY |NEXT,? )?(CLICK|TYPE|ENTER|TAP|SELECT|"
+                     r"GO TO|OPEN|SCROLL|CHOOSE|PICK)\b")
+FLAT_REENTRY = re.compile(r"\b(THIS|THAT|IT) (WAS|HAPPENED) (BACK )?IN (19|20)\d\d\b|"
+                          r"^-?\s*(SHE|HE|THEY) SAYS? THAT'?S WHAT|"
+                          r"^-?\s*(THIS|THAT) WAS (LAST|BACK)\b")
+
+
+def edits_1216(r, lines, boundary, body, tease, clips, day="wednesday"):
+    """The producer's 12/16 rulings (12/3/2026): every case ends on SO WHAT DO
+    YOU DO? + one rule; no recaps; no generic reactions after a clip; no Canada
+    on air; totals that add up; the F2 sponsor setup; the close with an END
+    SCREEN cue."""
+    def up(l):
+        return strip_md(l).upper()
+
+    def is_spoken(l):
+        s = strip_md(l)
+        return bool(s) and not CUE_ANY.search(s) and not s.upper().startswith("OUT:")
+
+    # every case (a page-break or separator segment with a sound clip) ends on
+    # a takeaway after its last clip
+    SEP = re.compile(r"^(—[-—]{3,}|_{4,}|-{6,})")
+    segs, cur = [], []
+    for i in range(boundary, len(lines)):
+        l = lines[i]
+        if PAGE_BREAK_RE.match(l) or SEP.match(strip_md(l)):
+            segs.append(cur)
+            cur = []
+        else:
+            cur.append(i)
+    segs.append(cur)
+    so_what = sum(1 for l in lines if "SO WHAT DO YOU DO" in up(l))
+    r.stats["so_what_do_you_do"] = so_what
+    missing = []
+    for seg in segs:
+        sound = [i for i in seg if CLIP_LOOSE.search(up(lines[i]))
+                 and "BROLL" not in up(lines[i])]
+        if not sound:
+            continue
+        after = [up(lines[i]) for i in seg if i > sound[-1] and is_spoken(lines[i])]
+        if not any("SO WHAT DO YOU DO" in x or TAKEAWAY_RE.search(x) for x in after):
+            missing.append(sound[0] + 1)
+    if missing:
+        r.warn(f"case(s) with no takeaway after the last clip (clips at lines "
+               f"{missing[:6]}). End every case on -SO WHAT DO YOU DO? and one "
+               f"rule worded as a DON'T or NEVER (12/16).")
+
+    # no recap openers
+    RECAP = re.compile(r"^-?\s*(REMEMBER THAT\b|SAME SCAM\b|YOU JUST HEARD\b)")
+    recaps = [(i + 1, strip_md(lines[i])[:50]) for i in range(boundary, len(lines))
+              if is_spoken(lines[i]) and RECAP.search(up(lines[i]))]
+    if recaps:
+        r.warn(f"recap opener(s) {recaps[:3]}. The 12/16 and AI sob stories edits "
+               f"cut REMEMBER THAT… / SAME SCAM… / YOU JUST HEARD…: open the next "
+               f"case on a fresh reason to stay (an escalation, or AND BY THE WAY…).")
+
+    # generic reactions right after a clip
+    GENERIC_REACT = re.compile(r"\b(I HATE THIS( ONE)?|THAT'S WHAT GETS ME|THIS MAKES "
+                               r"ME (SO )?ANGRY|I CAN'T STAND THIS)\b")
+    generic = []
+    for c in clips:
+        seen = 0
+        for j in range(c + 1, min(len(lines), c + 12)):
+            if not is_spoken(lines[j]):
+                continue
+            seen += 1
+            if GENERIC_REACT.search(up(lines[j])):
+                generic.append((j + 1, strip_md(lines[j])[:50]))
+            if seen >= 3:
+                break
+    if generic:
+        r.warn(f"generic reaction(s) after a clip {generic[:3]}. React to the "
+               f"specific fact the clip showed; put Jeff's feeling before the next "
+               f"story as an escalation (THIS ONE MAY BE EVEN SCARIER) (12/16).")
+
+    # no Canada on air
+    can = [(i + 1, m.group(0)) for i, l in enumerate(lines) if is_spoken(l)
+           for m in [CANADA_RE.search(up(l))] if m]
+    r.stats["canada_mentions"] = len(can)
+    if can:
+        r.warn(f"Canada in black copy {can[:4]}. Never say Canada on air (12/16): "
+               f"no country, province, city or Canadian carrier (HER PHONE COMPANY, "
+               f"not ROGERS). A CAD figure gets a JEFF note with the US conversion.")
+
+    # a show-wide total
+    TOTAL = re.compile(r"\b(IN THESE STORIES|ALL TOGETHER|ALTOGETHER|COMBINED|IN "
+                       r"TOTAL|ADDS? UP TO|ADDED UP)\b")
+    totals = [(i + 1, strip_md(l)[:60]) for i, l in enumerate(lines)
+              if is_spoken(l) and TOTAL.search(up(l)) and FIGURE_RE.search(up(l))]
+    if totals:
+        r.warn(f"a total {totals[:2]}: add only figures that air, in US dollars "
+               f"(convert CAD, never add it silently), never money returned, and "
+               f"show the sum line by line in the source log. The 12/16 $33,000 "
+               f"didn't hold.")
+
+    # the F2 sponsor setup
+    if day == "wednesday":
+        if any("BUT FIRST, A QUICK WORD" in up(l) for l in lines):
+            r.warn("BUT FIRST, A QUICK WORD FROM OUR SPONSOR on an F2. Since 12/16 "
+                   "the F2 setup is a header quoting the victim, the data-breach "
+                   "logic, -NOW THERE'S A WAY TO CHECK YOUR RISK LEVEL… AND IT'S "
+                   "FREE. CHECK THIS OUT!, then the sponsor cues. No 'next' lines.")
+        omni = [i + 1 for i, l in enumerate(lines) if is_spoken(l) and "OMNIWATCH" in up(l)]
+        if omni:
+            r.warn(f"OmniWatch named in black copy (lines {omni[:3]}). On F2 the "
+                   f"copy doesn't name it; the spot does the selling (12/16).")
+
+    # the close
+    if not day.startswith("f") and day != "callin":
+        end_i = next((i for i, l in enumerate(lines)
+                      if up(l).lstrip("- ").startswith("END OF SHOW")), len(lines))
+        tail = " ".join(up(x) for x in lines[max(0, end_i - 25):end_i])
+        if "END SCREEN" not in tail:
+            r.warn("no (((END SCREEN: …))) cue in the close. 12/16 order: guard-up "
+                   "line, total, DON'T LET IT HAPPEN TO YOU…, share line, CHECK OUT "
+                   "OUR LATEST INVESTIGATION… + topic, IT'S RIGHT HERE ON YOUR "
+                   "SCREEN., END SCREEN cue, SEE YOU NEXT TIME.")
+    if any(re.search(r"NEXT VIDEO.*NAME IT", up(l)) for l in lines):
+        r.warn("an empty 'NEXT VIDEO? NAME IT' cue. Default to the most recent F2 "
+               "investigation with a PRODUCER - CONFIRM NEXT VIDEO cue (12/16).")
+    if any(re.search(r"DIP IT OR (LEAVE|KEEP) IT", up(l)) for l in lines):
+        r.warn("a 'dip it or leave it' question. A spoken address gets "
+               "(((EDIT - DIP AUDIO m:ss-m:ss: ADDRESS))) by default (12/16).")
+
+
+def jeff_1104(r, lines, boundary, body, clips, day="wednesday"):
+    up = lambda x: strip_md(x).upper().replace("\u2019", "'")
+    spoken = [(i, up(l)) for i, l in enumerate(lines) if i >= boundary
+              and strip_md(l).startswith("-") and not CUE_ANY.search(strip_md(l))]
+    headers = [(i, up(l)) for i, l in enumerate(lines)
+               if l.strip().startswith("**") and not CUE_ANY.search(l)
+               and up(l) and up(l) == strip_md(l).upper() and not up(l).startswith("-")
+               and not up(l).startswith("OUT:") and words(up(l)) <= 22]
+    head_words = set(w for _, h in headers for w in re.findall(r"[A-Z]+", h))
+
+    # 1. one-off first names
+    found = {}
+    for i, t in spoken:
+        m = NAME_RE.match(t)
+        if not m:
+            continue
+        for nm in (m.group(1), m.group(2)):
+            if nm and nm not in NAME_STOP and nm not in head_words \
+                    and not nm.endswith("PD") and not re.fullmatch(US_STATES, nm):
+                found.setdefault(nm, i + 1)
+    names = []
+    if day == "callin":  # callers are the show; they keep the cleared name
+        found = {}
+    for nm, first in found.items():
+        hits = [i for i, t in spoken if re.search(r"\b" + nm + r"\b", t)]
+        # developed = mentioned on both sides of at least one clip
+        developed = any(c for c in clips if min(hits) < c < max(hits)) and len(hits) >= 3
+        if not developed:
+            names.append(f"{nm} (line {first})")
+    r.stats["one_off_names"] = len(names)
+    if names:
+        r.warn(f"{len(names)} one-off subject(s) named in copy: {names[:6]}. "
+               f"Jeff (11/04): 'THIS WOMAN', not 'SHERRI', unless the story "
+               f"develops them across beats. Booked guests, the accused and "
+               f"thanked viewers keep names. Check any false hits (a brand).")
+
+    # 2. newspaper headlines: subject first, impact on the viewer
+    proc = [h for _, h in headers if PROCESS_VERBS.search(h)
+            and PROTECTION_HEADER not in h]
+    if proc:
+        r.warn(f"header(s) lead with a process verb: {proc[:3]}. Jeff (11/04): "
+               f"write it like a newspaper, subject first, verdict verb, impact "
+               f"on you — 'DOLLAR GENERAL JUST GOT BUSTED FOR OVERCHARGING YOU', "
+               f"not 'NOW THE FTC AND 20 STATES ARE SUING'.")
+    body_heads = [h for i, h in headers if i > boundary and PROTECTION_HEADER not in h]
+    no_you = [h for h in body_heads if not VIEWER_RE.search(h)]
+    if body_heads and len(no_you) > len(body_heads) // 2:
+        r.warn(f"{len(no_you)} of {len(body_heads)} body headers never reach the "
+               f"viewer (no YOU/YOUR): {no_you[:3]}. Jeff (11/04): make the impact "
+               f"on the viewer clear in the headline.")
+
+    # 3. a real result before the stats (first story)
+    first = next((i for i, _ in headers if i > boundary), None)
+    if first is not None:
+        opening = [t for i, t in spoken if i > first][:4]
+        figs = sum(1 for t in opening if FIGURE_RE.search(t))
+        people = sum(1 for t in opening if PERSON_RE.search(t))
+        if figs >= 2 and people == 0:
+            r.warn(f"the A story opens on {figs} stat lines with no person "
+                   f"(line {first + 1}). Jeff (11/04): show a real result early "
+                   f"— lead with the strongest success or loss, then the scale.")
+
+    # 4. tutorial before the story has earned it (per segment between sponsors)
+    seg_bounds = [boundary] + [i for i, l in enumerate(lines) if i > boundary
+                               and re.search(r"SPONSOR|OMNIWATCH SPOT", up(l))
+                               and CUE_ANY.search(strip_md(l))] + [len(lines)]
+    for a, b in zip(seg_bounds, seg_bounds[1:]):
+        sound = [c for c in clips if a < c < b and "BROLL" not in up(lines[c])]
+        walk = None
+        for i in range(a, b):
+            t = up(lines[i])
+            if WALK_CUE.search(t):
+                walk = i
+                break
+            if STEP_RE.match(t):
+                run = [j for j in range(i, min(b, i + 14)) if STEP_RE.match(up(lines[j]))]
+                if len(run) >= 3:
+                    walk = i
+                    break
+        if walk is not None and len(sound) >= 3:
+            before = sum(1 for c in sound if c < walk)
+            if before * 2 < len(sound):
+                r.warn(f"line {walk + 1}: the walkthrough runs after {before} of "
+                       f"{len(sound)} sound clips in its story. Jeff (11/04): build "
+                       f"to the payoff — promise the method early, deliver it after "
+                       f"the success story, the stakes and the complications.")
+
+    # 5. flat re-entry out of a clip
+    flat = []
+    for c in clips:
+        for j in range(c + 1, min(len(lines), c + 6)):
+            t = up(lines[j])
+            if not t or t.startswith("OUT:") or SOURCE_LINE.match(strip_md(lines[j])) \
+                    or t.startswith("BUTT"):
+                continue
+            if FLAT_REENTRY.search(t):
+                flat.append(f"line {j + 1}: {strip_md(lines[j])[:50]!r}")
+            break
+    if flat:
+        r.warn(f"{len(flat)} re-entry line(s) after a clip let the air out: "
+               f"{flat[:3]}. Jeff (11/04): react, then give a fresh reason to keep "
+               f"watching; dates and attributions go in a JEFF note or the setup.")
+
+
+# Jeff (feedback on the 11/11 F2, relayed Nov 9 2026): grab people harder at
+# the top; keep it evergreen (no holidays, no seasons, nothing that dates the
+# video); in the tease, show the viewer who they'll see ("YOU'RE GOING TO SEE
+# THIS FAMILY…"), not "THIS FAMILY"; amp up between videos, every bridge moves
+# the story forward ("AND NOW IT'S SPREADING"); no outlet names (above).
+MONTHS = (r"JANUARY|FEBRUARY|MARCH|APRIL|MAY|JUNE|JULY|AUGUST|SEPTEMBER|OCTOBER|"
+          r"NOVEMBER|DECEMBER")
+DATED_RE = re.compile(
+    r"\b(HOLIDAYS?|HOLIDAY SEASON|THANKSGIVING|CHRISTMAS|HANUKKAH|NEW YEAR'?S|"
+    r"BLACK FRIDAY|CYBER MONDAY|EASTER|FOURTH OF JULY|LABOR DAY|MEMORIAL DAY|"
+    r"HALLOWEEN|VALENTINE'?S|SPRING BREAK|BACK[- ]TO[- ]SCHOOL|TAX SEASON|"
+    r"(THIS|LAST|NEXT|EARLIER THIS|LATER THIS) (FALL|AUTUMN|WINTER|SPRING|SUMMER|"
+    r"SEASON|WEEK|WEEKEND|MONTH|YEAR|" + MONTHS + r")|"
+    r"(IN|THIS|LAST) (" + MONTHS + r")\b(?! \d)|THIS TIME OF YEAR)\b")
+TEASE_THIS_RE = re.compile(r"^-?\s*(AND |BUT |THEN |PLUS )?(THIS|THESE) (FAMILY|WOMAN|"
+                           r"MAN|COUPLE|GRANDMOTHER|GRANDFATHER|MOM|DAD|VETERAN|"
+                           r"NEIGHBOR|HOMEOWNER|SHOPPER|DRIVER|BOY|GIRL|TEEN|PEOPLE|"
+                           r"FAMILIES|NEIGHBORS|WOMEN|MEN)\b")
+AMP_RE = re.compile(r"\b(NOW|BUT|EVEN|WORSE|WORST|SPREADING|SPREAD|NOT JUST|NOT ONLY|"
+                    r"BIGGER|CLOSER|NEXT|GETS|GETTING|AGAIN|ANOTHER|NEW|ALREADY|"
+                    r"EVERYWHERE|ACROSS THE COUNTRY|NATIONWIDE|WAIT|MORE|FASTER|"
+                    r"HERE'S THE PROBLEM|HERE'S THE KICKER|IT'S NOT|THEN)\b")
+
+
+def jeff_1111(r, lines, boundary, clips):
+    up = lambda x: strip_md(x).upper().replace("\u2019", "'")
+    spoken = [(i, up(l)) for i, l in enumerate(lines)
+              if up(l) and not CUE_ANY.search(strip_md(l))
+              and not up(l).startswith(("(", "OUT:"))
+              and not SOURCE_LINE.match(strip_md(l))]
+
+    # evergreen: nothing that dates the video
+    dated = [f"line {i + 1}: {m.group(0)}" for i, t in spoken
+             for m in [DATED_RE.search(t)] if m]
+    r.stats["dated_lines"] = len(dated)
+    if dated:
+        r.warn(f"{len(dated)} line(s) date the video: {dated[:4]}. Jeff (11/11): "
+               f"keep it evergreen — no holidays, seasons or 'this week'. Old cases "
+               f"aren't dated in copy; the date goes in a JEFF note, or say the "
+               f"year ('IN 2024') if leaving it out would mislead.")
+
+    # the tease shows the viewer who they'll see
+    tease_this = [f"line {i + 1}: {t[:50]}" for i, t in spoken
+                  if i < boundary and TEASE_THIS_RE.match(t)]
+    if tease_this:
+        r.warn(f"tease introduces someone as 'THIS …': {tease_this[:3]}. Jeff "
+               f"(11/11): in the tease, 'YOU'RE GOING TO SEE THIS FAMILY…' / "
+               f"'YOU'LL MEET A WOMAN WHO…'. 'THIS WOMAN' is for the body, "
+               f"over the video.")
+
+    # amp up between videos: each run of copy from one clip to the next moves
+    # the story forward with an escalator
+    flat = []
+    for a, b in zip(clips, clips[1:]):
+        seg = [t for i, t in spoken if a < i < b]
+        if seg and not any(AMP_RE.search(t) for t in seg):
+            flat.append(f"lines {a + 1}-{b + 1}")
+    r.stats["flat_bridges"] = len(flat)
+    if flat:
+        r.warn(f"{len(flat)} stretch(es) between clips with no escalator: "
+               f"{flat[:4]}. Jeff (11/11): keep amping up between videos — each "
+               f"bridge moves the story forward ('AND NOW IT'S SPREADING', 'BUT "
+               f"IT GETS WORSE', 'IT'S NOT JUST ONE HOUSE').")
 
 
 def main():

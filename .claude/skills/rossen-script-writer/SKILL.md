@@ -9,9 +9,13 @@ description: Write or revise a Bible Script for the Jeff Rossen show (Rossen Rep
 
 | File | Load when |
 |---|---|
+| `writing-team.md` | **Every new bible or whole-bible rewrite, first.** How it gets written: the director's research packet, the writer subagent's voice prep and draft, up to three director rounds, then the review loop. |
+| `templates/research-packet.md` | Building the research packet (the director, before anyone writes). |
+| `templates/writer-brief.md` | Briefing the writer subagent. |
 | `references/line-rules.md` | **Every draft and every voice pass.** The team's line-level rules: open, clip in/out, tips, hedging, first person. |
 | `references/jeff-notes.md` | **Every draft.** What goes in a JEFF PLEASE NOTE comment instead of the copy. |
-| `references/producer-kit/rossen-voice.md` | Every draft. Jeff's voice from five livestreams and the 12-point checklist. |
+| `references/examples/voice-2026-team-bibles.md` | **Every draft, before writing a line.** The team's own edited bibles across 2026 (5/6, 6/17, hand-written 7/1–7/22, Kyle's 11/25 V2, TJ's 12/2 edits): the register to match. Read with "Jeff's point of view" below. |
+| `references/producer-kit/rossen-voice.md` | **Every draft, all of it, before writing a line**, with three aired livestream transcripts (`writing-team.md`, step 2). Jeff's voice from five livestreams and the 12-point checklist. |
 | `references/clip-contract.md` | Placing clip beats; any marker error from the checker. DRAFT/FINAL markers, BROLL, orientation, lead-ins. |
 | `running-orders.md` | Laying out a document. Skeletons for every show shape and the Friday walkthrough. |
 | `references/producer-kit/bible-format-ghost-tapping.md` | Background on the skeleton every scam bible follows. |
@@ -21,6 +25,9 @@ description: Write or revise a Bible Script for the Jeff Rossen show (Rossen Rep
 | `references/examples/bible-sent-10-14.txt` | **Every story-show draft.** The 10/14 F2 as the producer sent it to Jeff, after her edits. What a finished FINAL looks like (`.docx` beside it). |
 | `references/examples/ryan-notes-2026-10-09.md` | **Every draft.** Ryan's 11 structure and retention notes on the 10/09 F1, with before/after pairs. The worked example for "Retention: Ryan's structure rules". |
 | `references/examples/producer-edits-2026-10-28.md` | **Every draft.** The team's edits to the 10/28 F2 draft, with before/after pairs and 13 lessons: Jeff's own archive, viewer-facing headers, how much investigation earns air, hedges, the viewer-segment close. The worked example for "What the producer cut on 10/28". |
+| `references/examples/jeff-notes-2026-11-04.md` | **Every draft.** Jeff's own seven notes on the 11/04 F2: build to the payoff, a real result early, every clip adds something, newspaper headlines, energy at every transition, momentum after each payoff, no one-off names. The worked example for "Story shape: Jeff's notes (11/04)". |
+| `references/examples/jeff-notes-2026-11-11.md` | **Every draft.** Jeff's five notes on the 11/11 F2: grab them in the first two lines, evergreen (no holidays, seasons or relative dates), `YOU'RE GOING TO SEE` people in the tease, amp up between every clip, no outlets in spoken copy. The worked example for "Grab, evergreen, amp up: Jeff's notes (11/11)". |
+| `references/examples/producer-edits-2026-12-16.md` | **Every draft.** The team's edits to the 12/16 F2 draft (seven cases of one scam) and the producer's 12/3 rulings: a walkthrough before every case, `SO WHAT DO YOU DO?` and one rule, no closing list or tease promise, the F2 sponsor setup, no Canada on air, totals, the close. The worked example for "The 12/16 edits". |
 | `review-loop.md` | **Every new bible or whole-bible rewrite, before building.** The BLOCKER-only reviewer loop: the agent prompt, the fix rules, the two-round stop. |
 | `references/producer-kit/facts-to-get-right.md` | Before any number goes in. |
 | `reference-segments.md` | Checking line-level layout against aired copy. |
@@ -31,11 +38,27 @@ description: Write or revise a Bible Script for the Jeff Rossen show (Rossen Rep
 | `scripts/check_bible.py` | **Before delivering. Always.** |
 | `scripts/build_bible.py`, `scripts/build_source_log.py`, `scripts/verify_format.py` | Rendering and confirming. |
 
-The workflow is **draft → check → fix → repeat → review loop → build →
-verify**. The review loop (`review-loop.md`) runs the final reviewer on the
-draft in a background agent and fixes **BLOCKERs only**: wrong facts, unsafe
-advice, legal exposure. It stops after two rounds, and every WARNING and NOTE
-goes to the producer untouched.
+The workflow (producer, 11/11/2026) is **research packet → voice prep → writer
+draft → director rounds (up to 3) → review loop → build → verify**. Details are in
+`writing-team.md`:
+
+- **This session is the director.** It builds the research packet first: every
+  fact with its source and dates, every clip window re-read against its
+  transcript, and the traps.
+- **One Opus writer subagent writes every word** (12/8 test: Opus beat Sonnet, and
+  extra direction layers such as a beat sheet or line editor made the copy
+  worse). It reads Jeff's voice guide and three aired livestreams before
+  drafting, and runs `check_bible.py` itself.
+- **The director's notes name the problem and the move, never a replacement
+  line.** The director never edits the draft.
+- **The review loop (`review-loop.md`) runs last.** A fresh reviewer fixes
+  **BLOCKERs only**: wrong facts, unsafe advice, legal exposure. It stops after
+  two rounds, and every WARNING and NOTE goes to the producer untouched.
+
+A small targeted edit (a line or two, no new facts or clips) skips the split and
+the loop.
+
+Everything below is the craft the writer follows and the director checks against.
 
 ## Precedence — one order, applied everywhere
 
@@ -75,6 +98,9 @@ conflict in the chat reply so the file can be fixed.
   The only constraint: old footage never sits under a "brand new" or "this week"
   line, and the news peg must be current.
 - **US cases first.** Canadian cases are acceptable support; a US case leads.
+  **Never say Canada on air (12/16):** no country, province, city or Canadian
+  carrier in black copy; CAD figures get a JEFF note with the US conversion (see
+  "The 12/16 edits").
 - **Deals stories belong to Friday**, not Wednesday.
 - **Target is not off-limits, but never the title or the main story** (Jeff,
   10/7). A passing mention inside a bigger story is fine.
@@ -83,11 +109,18 @@ conflict in the chat reply so the file can be fixed.
 
 ## Input and stage
 
-The bible is written **from the approved Outline w/ Videos** (`rossen-story-outline`):
-the beats, the clip picked for each, its transcript excerpt, orientation and
-timecodes. Its **Open package** line sets the tease's first lines, and each
-**Jeff should know** line becomes a `JEFF PLEASE NOTE` comment on the line it
-guards. The pre-bible pitch sheet is upstream of that and is a weaker input —
+The bible is written **from the approved Outline w/ Videos** (`rossen-story-outline`).
+Since 11/10/2026 (v3) it has two layers. **The front** is the show in air order:
+each block's headline becomes the bible header as written, its talking points
+become the runway, its clip block (link, in–out, soundbite) becomes the numbered
+marker, `OUT:` and red source line, its `Out:` line the re-entry line and its `Red
+flag:` the case's rule (`-SO WHAT DO YOU DO?`); the break and the close carry over in
+order. **The Build Sheet** behind it carries what the copy obeys but doesn't say:
+the Hold back (the tease's limit), the Open package (the tease's first lines), the
+Climb (the escalators between clips), Who with full names and dates (the source
+log), the **Jeff should know** lines and dating gaps (each a `JEFF PLEASE NOTE` on
+the line it guards) and the fix sources (the source log). An old table-format
+outline (v2) maps the same way: beat rows to headers, Videos rows to clips. The pre-bible pitch sheet is upstream of that and is a weaker input —
 it has unwatched candidate clips and stories Jeff hasn't approved.
 
 Decide the stage first and say which one you are writing:
@@ -101,8 +134,8 @@ Decide the stage first and say which one you are writing:
 approved outline before the bible is written, so the normal case is a FINAL
 written from the Outline w/ Videos with its clips already picked, numbered and
 timed. A FINAL clip beat is the marker, `OUT:` with the outcue, then one red
-source line exactly as the outline's Videos row gives it (the sent 10/14 bible
-is the model):
+source line exactly as the outline's clip block gives it (link, in–out and
+outcues; the sent 10/14 bible is the model):
 
 ```
 (((PLAY CLIP 3 HORIZONTAL)))
@@ -134,7 +167,7 @@ the things he **cannot** improvise:
 - the proper nouns — company, agency, state, platform, product
 - the mechanics of the scam, in the order they happen
 - the turn into each clip
-- the protection steps
+- each case's rule
 
 He supplies the performance, the asides, and the outrage. The document supplies
 the spine and the facts. **In a FINAL, the bible carries what Jeff says, and no
@@ -150,8 +183,11 @@ David's notes (Oct 2026): condense the longer lines. Jeff glances at the
 prompter mid-sentence; a long line makes him read instead of talk.
 
 - **One short thought per line.** If a line needs a comma and an `AND`, it is
-  two lines — or one line and a cut. The checker warns on any spoken line over
-  16 words.
+  usually two lines — or one line and a cut. The checker warns on any spoken line
+  over 16 words; treat that as a guide, not a wall (producer, 11/29). The team's
+  bibles let lines run on with ellipses, the way Jeff talks (`THEY LOAD YOUR STUFF
+  ON THE TRUCK… AND HOLD IT HOSTAGE… UNTIL YOU PAY THOUSANDS MORE!`). Punchy
+  fragments are for punches; a bible made only of fragments reads telegraphic.
 - **Data only where something is on screen.** A figure lands when a clip, a
   graphic or a screenshot carries it. With nothing on screen, give the one
   number that matters and stop; a run of stats read cold is wordy and hard to
@@ -169,7 +205,8 @@ how he says a line or answers a live question — but that shouldn't be said on
 air — goes in a **Word comment anchored on that line**, opening with
 `JEFF PLEASE NOTE:`. In the draft, append it to the line as
 `{{JEFF PLEASE NOTE: ...}}`; `build_bible.py` turns it into a comment. One or
-two sentences, point first; most stories need one to three. Verification
+two sentences, point first; a handful per show, only where an ad-lib could
+misstate a fact on that line (12/16). Verification
 status stays in the source log; staging calls stay as red open decisions. What
 qualifies, with examples, is in `references/jeff-notes.md` — load it for every
 draft.
@@ -190,15 +227,25 @@ them the subject.
 
 - Every clip beat in a threat story introduces its human **before** the clip,
   by identity — never "her," then roll.
+- **Keep the introduction simple (Jeff, 11/04).** Identity means who they are,
+  not what they're called: `THIS WOMAN IS 88`, `THIS COUPLE IN CALIFORNIA`, `A
+  FORMER EMPLOYEE`. **No first name for a one-off subject** — someone who
+  appears in one case and is gone. A name is for a person the story develops:
+  they carry more than one beat, or Jeff comes back to them later (the recap,
+  the close). If you think someone qualifies, keep the name and raise it as an
+  open decision. Exceptions: booked guests, the accused (full names, with the
+  police department and the charge), and viewers who sent in their story (the
+  thank-you close uses their first name).
 - **Identity comes from the source, never from inference.** Use what the
-  reporting says: name, age, place, relationship, job. Do not upgrade it to make
+  reporting says: age, place, relationship, job. Do not upgrade it to make
   the person vivid — no `GRANDMOTHER`, `WIDOW`, `RETIRED`, `LIFE SAVINGS`,
   `SINGLE MOM` unless a source says so. If all you have is
-  `KAREN WHITAKER, 79, BERMUDA DUNES`, that is the introduction. The same rule
+  `KAREN WHITAKER, 79, BERMUDA DUNES`, the introduction is `THIS WOMAN IS 79`
+  (the full name stays in the outline and the source log). The same rule
   covers what happened: no detail about the scam, the loss or the outcome that
   the source doesn't state.
-- Policy and settlement mechanics belong in the mechanics run and the protection
-  list, not as the spine.
+- Policy and settlement mechanics belong in the walkthrough and the case's rule,
+  not as the spine.
 
 **Scope.** The rule governs threat stories — scams, fraud, hidden fees,
 dangerous products, anything with a victim. A non-scam segment (a money-saver, a
@@ -224,8 +271,24 @@ Rejected: `THE GUARANTEED DELIVERY REFUND` / `NOW - THE SIZE OF THESE CHECKS`.
 Those file the material instead of escalating it. Every mid-story header is
 sayable and the sequence escalates (`BUT`, `EVEN MORE`, `NOW`, `WORSE`, `IT GETS
 CRAZIER`, `WAIT UNTIL YOU HEAR THIS`, `YOU AREN'T GOING TO BELIEVE THIS
-VIDEO…`). A noun phrase with no verb is almost always a label. The protection
-header is fixed and flat on purpose: `HERE'S HOW TO PROTECT YOURSELF`.
+VIDEO…`). A noun phrase with no verb is almost always a label.
+
+**Headers are newspaper headlines (Jeff, 11/04).** Jeff's own rewrite:
+
+| Written | Jeff |
+|---|---|
+| `NOW THE FTC AND 20 STATES ARE SUING DOLLAR GENERAL` | `DOLLAR GENERAL JUST GOT BUSTED FOR OVERCHARGING YOU` |
+
+The formula is **who + what they did, in plain words + what it means for you.**
+Name the subject in the first words (the company, the state, the scam — not
+the agency or the process acting on it). Use a verdict verb a reader gets at a
+glance (`BUSTED`, `CAUGHT`, `OVERCHARGING`, `TAKING`), not a process verb
+(`ANNOUNCED`, `FILED`, `ARE SUING`). End on the viewer: `YOU`, `YOUR MONEY`,
+`YOUR STATE`. The process (who sued, how many states) goes in the lines under
+it. Escalators (`BUT`, `NOW`, `EVEN WORSE`) still help, in front of a named
+subject, never instead of one. This applies to story headers, mid-story
+headers and the tease headline.
+More rewrites in `references/examples/jeff-notes-2026-11-04.md`.
 
 **Headers talk to the viewer: a warning, or an escalation in scope (10/28).**
 The producer rewrote every place-led, plot-summary header:
@@ -238,9 +301,7 @@ The producer rewrote every place-led, plot-summary header:
 
 Never open a header on a state (`IN CALIFORNIA…`, `AND IN NEW MEXICO…`): the place
 goes in the first line under it. Never summarize the case's plot in its header.
-Escalate by venue or reach (stores → spas → online). When a protection list
-covers several segments, put a header above it that ties them together: `IN
-STORES AND ONLINE, YOU NEED TO FOLLOW THE SAME STEPS`. The checker warns on a
+Escalate by venue or reach (stores → spas → online). The checker warns on a
 state-led header.
 
 ## The hard contract with the clip pipeline
@@ -252,11 +313,13 @@ detail and variants in `references/clip-contract.md`.
 - Every clip beat on its own line, three parens each side, orientation always:
   `(((PLAY CLIP XXX HORIZONTAL)))` in DRAFT, `(((PLAY CLIP 1 HORIZONTAL)))` in
   FINAL. `OUT:` directly beneath — blank in DRAFT, the outcue in FINAL.
-- **Under `OUT:` in a FINAL, one red source line and nothing else** —
+- **Under `OUT:` in a FINAL, one red source line** —
   `((([Outlet](URL) · in - out (OUTCUE) · BUTT · …)))`, as in the sent 10/14
-  bible. No clip-context block, no transcript, no description: those go in the
-  companion source log, which also carries every link and timecode. A DRAFT has
-  nothing under the marker.
+  bible. No clip-context block and no description: those go in the companion
+  source log, which also carries every link and timecode. **Optional, when
+  convenient (12/16):** `· RUNS m:ss` at the end of the source line, a `CLIP COPY
+  –` transcript paragraph under it, and a `PAUSE OPTION` cue on a clip over about
+  1:15 (`references/clip-contract.md`). A DRAFT has nothing under the marker.
 - Mute footage Jeff talks over carries `BROLL`:
   `(((PLAY CLIP XXX VERTICAL BROLL)))`.
 - Stills, graphics and screen shares use their own cues and are never clip beats.
@@ -325,31 +388,35 @@ the version the producer sent (1,373 words, 9 clips). The full sent text is in
 `references/examples/bible-sent-10-14.txt`. Write the first draft this way so
 the producer is not making the same cuts every week.
 
-**Outlets: named once, in the clip lead-in, and nowhere else.** Since 10/21 the
-producer wants the outlet named when Jeff leads into its clip, to support fair
-use: `-HERE SHE IS, TALKING TO NPR. LISTEN.` / `-HERE'S CBS LOS ANGELES. LOOK AT
-THIS.` Name each outlet **once per show**, on the lead-in to its first clip. Every
-other line that leans on that outlet's reporting stays `REPORTERS` / `THE
-INVESTIGATION` (10/28: NPR named once at clip 1; the peg, the anonymity line and
-the door-knock header went back to `REPORTERS`). Every other line follows the
-10/14 cuts: `CBS LOS ANGELES CAUGHT ONE STORE` became
-`THIS REPORTER CAUGHT ONE STORE`; `THE OWNER TOLD ABC15` became `THE OWNER
-SAID`; `WMBF NEWS PULLED THE PAPERWORK` became `THE NEWS PULLED THE PAPERWORK`;
-`INSIDE EDITION COULDN'T REACH HER` became `REPORTERS COULDN'T REACH HER`;
-`CBS REPORTS LAPD IS INVESTIGATING` became `LAPD IS INVESTIGATING`. Outlets
-still appear in the red clip source lines, which Jeff does not read. Agencies,
-police departments, regulators, courts and companies are still named.
+**Outlets: never in a spoken line (Jeff, 11/11).** Jeff: "no need for 'CBS shows
+this'." This replaces the 10/21 rule that named each outlet once in its clip
+lead-in. The lead-in is the moment (`-WATCH WHAT HAPPENS WHEN THEY COME BACK.`),
+not the outlet (`-HERE'S CBS BOSTON. WATCH THIS.`). Every line that leans on an
+outlet's reporting says `REPORTERS` / `THE INVESTIGATION`, or attributes to the
+police, court or agency, as in the 10/14 cuts: `CBS LOS ANGELES CAUGHT ONE STORE`
+became `THIS REPORTER CAUGHT ONE STORE`; `THE OWNER TOLD ABC15` became `THE OWNER
+SAID`; `INSIDE EDITION COULDN'T REACH HER` became `REPORTERS COULDN'T REACH HER`;
+`CBS REPORTS LAPD IS INVESTIGATING` became `LAPD IS INVESTIGATING`. Outlets stay
+in the red clip source lines, which Jeff does not read, and the edit credits them
+on screen. Agencies, police departments, regulators, courts and companies are
+still named.
 
-**Victims: first name or "this woman," never a surname.** `KATHRYN TAYLOR IS
-84` became `THIS WOMAN IS 84`; `LETTIE IS 79` became `NOW THIS WOMAN IS 79`;
-`NORA ROWLAND` became `NORA`; `JIMMY WRIGG` became `THIS MAN`. A first name the
-victim used on camera is fine (Donna, Amanda, Nora). Identify people by who
-they are (age, situation), which still satisfies the people rule. **The
+**Victims: "this woman," never a surname — and since 11/04, no first name
+either unless the story develops them.** `KATHRYN TAYLOR IS 84` became `THIS
+WOMAN IS 84`; `LETTIE IS 79` became `NOW THIS WOMAN IS 79`; `JIMMY WRIGG` became
+`THIS MAN`. The 10/14 allowance for a first name used on camera (Donna, Amanda,
+Nora) is replaced by Jeff's 11/04 note: `THIS WOMAN`, not `SHERRI`, unless the
+person carries more than one beat (see "Build stories out of people").
+Identify people by who they are (age, situation), which still satisfies the
+people rule. **The
 accused keep their full names**, with the police department and the charge.
 
-**Locate by state, not by town.** `IN FLORIDA…` / `AND IN ARIZONA…` / `BUT IN
-WASHINGTON STATE…` as the victim headers, so the geography does the escalating.
-Cities, the victim's home state of origin and street-level detail come out.
+**No places on people (producer, 11/29; replaces "locate by state").** `THIS MAN`,
+`THIS WOMAN`, `THIS MOM`, `THIS SCHOOL BUS DRIVER`: no state, province or country
+attached to a person (`THIS MAN IN GEORGIA` → `THIS MAN`). Towns, states and
+countries go in the JEFF notes and the source log. A place stays in spoken copy only
+when it is the story itself (a state's law, a police department's arrest, a scale
+figure tied to an agency), never as a victim's address.
 
 **Cut what Jeff won't say.** The producer cut product model names (`GENESIS
 Z`, `SAPPHIRE X`), timelines with dates (`MARCH 2024… APRIL 17TH…` became
@@ -379,8 +446,14 @@ loses the hedge (`SHE SAYS THE CHARGES WERE DROPPED` became `THE CHARGES WERE
 LATER DROPPED BUT STILL…`), and a quote the family gave on camera does not need
 `HER FAMILY SAYS`. A trailing `BUT STILL…` hands Jeff the riff.
 
-**Lead-ins are short:** `LISTEN TO THIS.` / `LOOK AT THIS.` / `WATCH WHAT
-HAPPENED.` The question above carries the setup.
+**Lead-ins are short, and they carry feeling.** `WATCH THIS. THIS IS CRAZY.` /
+`LISTEN TO THIS. THIS IS HEARTBREAKING.` / `CHECK THIS OUT. THIS IS CREEPY.` / `WATCH
+THIS. THIS IS SICK.` / `WATCH HOW IT UNFOLDS… SO YOU KNOW IT WHILE IT'S HAPPENING
+TO YOU.` The walkthrough above carries the setup (it teaches the trick, the clip
+proves it; 12/16); the tag tells the viewer how to feel about what's coming. Vary it to fit each clip and don't hang the
+same tag on every one (the checker errors on any lead-in phrase used more than
+twice), but don't strip them: on the 12/16 draft a director note removed every
+tag as a formula, and the producer said the bible had lost something (11/29).
 
 **The tease and the "next" lines hide the payoff.**
 - `HIS CAREGIVER ANSWERS: YOUR DAD DIED` became `HIS CAREGIVER ANSWERS… WITH
@@ -390,8 +463,8 @@ HAPPENED.` The question above carries the setup.
 - `NEXT, THE WALMART REGISTER THAT CHARGED MORE THAN THE SIGN` became `NEXT,
   THE STORE CHECKOUT THAT CHARGED TOO MUCH`. A "next" line is a tease too.
 - Three or four lines per story in the tease; join two beats on one line with
-  `…`. End the A tease on the promise of the fix (`PLUS THE ONE MOVE THAT
-  STOPS THIS BEFORE IT STARTS.`).
+  `…`. No promise of a fix (12/16): the A tease ends on the person the viewer
+  is going to meet and the biggest number.
 - **The body does not repeat the tease's headline.** Each story opens on a new
   header that puts the viewer in the moment: `WHAT REALLY HAPPENS WHEN YOU SIT
   DOWN FOR THAT FREE DEMO`; `YOU TRUST THEM WITH YOUR DAD… THEN THE DEED HAS
@@ -405,9 +478,8 @@ silently, since it changes the outline.
 **Scale beat early in a consumer C story:** `AND IT'S NOT JUST ONE STORE. LAST
 YEAR [CHAIN] AND [CHAIN] STORES WERE FINED FOR…`, before the first clip.
 
-**Graphics:** when a protection list becomes a full-screen graphic, put
-`(((INSERT GRAPHIC 001)))` (bold red) directly under its `HERE'S HOW TO PROTECT
-YOURSELF` header, numbered in show order, and write the ChatGPT image prompt in
+**Graphics:** put `(((INSERT GRAPHIC 001)))` (bold red) on its own line directly
+above the lines it illustrates, numbered in show order, and write the ChatGPT image prompt in
 the chat reply.
 
 **Bold:** roughly one bold phrase in about half the spoken lines: the figure,
@@ -418,13 +490,140 @@ SAME DAY**`). Not whole lines.
 they are for the producer: the version sent to Jeff has none. They get
 answered and removed before it goes out.
 
+## The 12/16 edits (producer, 12/3/2026)
+
+The team's FINAL of the 12/16 F2 (phone-company scams, seven cases), set against
+Claude's draft, plus the producer's rulings on it. The before/after pairs are in
+`references/examples/producer-edits-2026-12-16.md` (read it). Where an older rule
+in this file says otherwise, these win.
+
+1. **No closing protection list and no tease promise, on any show.** The
+   `HERE'S HOW TO PROTECT YOURSELF` header and its numbered list are gone. So is
+   every promise that pointed at them (`STICK AROUND FOR THE ONE RULE THAT STOPS
+   THIS COLD`, `THE ONE MOVE`, `I PROMISED YOU`). The advice lives in each case's
+   rule (note 2).
+2. **Every case runs: walkthrough, handoff, clip, outcome, rule.**
+   - **Walkthrough.** 4–8 lines, second person, present tense, on *that case's*
+     twist, ending at the turn: `-THEN A BRAND NEW PHONE SHOWS UP AT YOUR DOOR. A
+     REAL ONE. / -AND THEY CALL BACK. WRONG PHONE. SHIP IT BACK. / -YOU SHIP IT…
+     RIGHT TO THE CROOKS.` This extends the 11/11 "here's how it works" run to
+     every case. 11/04 note 1 ("a walkthrough waits for the payoff") is about the
+     *protection method*; how the scam works is taught before the clip.
+   - **Handoff.** `-IT JUST HAPPENED TO THIS MAN.` (`WOMAN`, `MOM AND HER
+     HUSBAND`), plus a line or two on who they are, then the tag and the clip.
+   - **The runway teaches the trick; the clip proves it.** Hold back the
+     outcome (the bill, the denial), never the mechanism. Say what the danger
+     is instead of asking: `-THAT CODE IS THE KEY TO YOUR ACCOUNT. NOW THEY CAN
+     SIGN IN AS YOU.`, not `WHAT DID THAT ONE CODE COST HER?`. No `SO WHAT
+     HAPPENS…?` questions. The feeling tag stays; a new one: `WATCH HOW IT
+     UNFOLDS… SO YOU KNOW IT WHILE IT'S HAPPENING TO YOU.` Trim any part of the
+     clip the walkthrough already says (clip 5 went from 65s to 42s), and say so
+     in the reply, since it changes the outline's window.
+   - **After the clip: one outcome line, one company line.** React to the
+     specific fact, then the result: `-HE SHIPPED THE PHONES TO THE CROOKS
+     HIMSELF!! / -AND GUESS WHAT HIS BILL WAS? $5,128!! / -AT&T SAYS IT RESOLVED
+     IT… AFTER A TV STATION CALLED.` Cut a second dollar figure, a regional stat
+     or a police count (`STILL ON THE HOOK FOR MORE THAN $4,000`, `ABOUT 20
+     REPORTS IN A FEW WEEKS`); it competes with the main number. A figure that
+     guards a line can live in a JEFF note.
+   - **Attribute in the line.** `AT&T SAYS IT RESOLVED IT`, `SHE SAYS AFFIRM HAS
+     CLEARED IT`, `THE FTC SAYS…`, unless a document shows the outcome itself.
+   - **The rule.** `-SO WHAT DO YOU DO?`, then one rule worded as a `DON'T` or
+     `NEVER`: `-NEVER READ A CODE TO ANYONE WHO CALLED YOU. NOBODY.` / `-DON'T
+     ORDER A "REPLACEMENT" FOR A CALLER. EVERY ONE IS ANOTHER PHONE ON YOUR
+     BILL.` The `RED FLAG` label is optional (12/16 used none). Test the rule
+     against the people the scam targets (Ryan, note 5).
+3. **Jeff's feeling goes before a story, not after a clip.** Rank the cases out
+   loud as they climb: `THIS ONE MAY BE EVEN SCARIER.` / `THIS ONE MIGHT MAKE ME
+   THE MOST ANGRY.` / `IT GETS EVEN WORSE.` / `HERE'S HOW FAR THEY'LL TAKE IT.` /
+   `AND WE'RE JUST GETTING STARTED.` After a clip, react to what it showed
+   (`"NOT AFFILIATED"… WITH YOUR OWN PHONE COMPANY'S STORE? COME ON.`), never a
+   general `I HATE THIS ONE.`, `AND THAT'S WHAT GETS ME.` or `THIS MAKES ME
+   ANGRY!!`.
+4. **Bridges.** No `REMEMBER THAT…` callbacks, no `SAME SCAM. ANOTHER FAMILY.`
+   recaps, no `YOU JUST HEARD…`. The next case opens on a fresh reason to stay.
+   (Ryan's callback to the cold open, `REMEMBER THE VETERAN FROM THE TOP OF THE
+   SHOW?`, still stands; this is about recapping the last case.)
+   `AND BY THE WAY…` is allowed as a scripted bridge between stories: `-AND BY
+   THE WAY… SHE SENT BACK THREE PHONES. THE NEXT WOMAN SENT BACK SIX!!` (The
+   line-rules ban on `by the way` covers asides, not this bridge.)
+5. **The tease, in this order.**
+   1. A header with scale and urgency that names the brand most viewers have:
+      `SWEEPING THE NATION RIGHT NOW ARE NEW CELL PHONE SCAMS TARGETING AT&T AND
+      OTHER CUSTOMERS`.
+   2. Three lines on why the scam fools people: `-THE CALLER ID SAYS YOUR PHONE
+      COMPANY. THE PHONE THAT SHOWS UP IS REAL. / -AND THEY ALREADY KNOW YOUR
+      NAME. YOUR ADDRESS. YOUR PHONE COMPANY. / -BUT YOU GET THE BILL!!`
+   3. `YOU'RE GOING TO HEAR… / YOU'RE GOING TO MEET…`, with the show's biggest
+      number: `-YOU'RE GOING TO MEET A WOMAN WHO SHIPPED BACK SIX PHONES… AND GOT
+      A BILL FOR ALMOST $17,000.`
+   4. `HIT LIKE AND SUBSCRIBE | JOIN THE CHAT` on one line.
+   5. No promise.
+6. **The F2 sponsor setup.** It goes right after the clip whose sound sets up
+   data breaches, in this order:
+   1. Its own header, quoting the victim: `SHE SAID IT HERSELF… THEY KNEW SO MUCH
+      ABOUT HER.`
+   2. The data-breach logic: `-YOUR NAME. YOUR ADDRESS. YOUR PHONE COMPANY. /
+      -HOW DO THEY KNOW ALL THAT? / -EXPERTS WHO TRACK SCAM CALLS SAY IT COMES
+      FROM DATA BREACHES. / -YOUR PERSONAL INFORMATION CAN END UP FOR SALE ON THE
+      DARK WEB.`
+   3. `-NOW THERE'S A WAY TO CHECK YOUR RISK LEVEL… AND IT'S FREE. CHECK THIS
+      OUT!`
+   4. `(((SPONSOR TEASE - KILL BANNERS)))`, then `(((OMNIWATCH SPOT)))`.
+
+   OmniWatch is not named in the copy. No "next" specifics before it, and the
+   story after the break does not refer back to the sponsor. The breach logic
+   is a claim like any other: source it in the log.
+7. **Never say Canada on air.** No country, province, city or Canadian carrier
+   name in black copy (`HER CELL PHONE COMPANY`, not `ROGERS`; the 12/16 FINAL
+   still said `ROGERS SAYS…` once, and this rule cuts it). US cases still
+   lead; a Canadian case is support. A Canadian-dollar figure gets a JEFF note
+   with the country and the US conversion (`{{JEFF PLEASE NOTE: CANADIAN CASE.
+   ABOUT 17,000 CANADIAN DOLLARS, ROUGHLY 12,300 US.}}`), and the source log
+   records the rate and date.
+8. **Totals.** A show-wide total (`-THE PEOPLE IN THESE STORIES GOT HIT WITH OVER
+   $33,000 IN BILLS.`) adds only figures that air, in US dollars (Canadian
+   figures converted, never added silently), never money that was returned, and
+   the source log shows the sum line by line. The 12/16 total didn't hold: the
+   aired figures came to about $31,800, including $4,000 that was returned, and
+   about $19,500 of it was Canadian.
+9. **The close, in this order.**
+   ```
+   -SO I WANT YOUR GUARD UP… EVERY TIME YOUR "PHONE COMPANY" CALLS.
+   -[THE TOTAL]
+   -DON'T LET IT HAPPEN TO YOU… OR ANYONE YOU KNOW.
+   -[THE SHARE LINE: SEND THIS TO SOMEONE YOU LOVE WHO…]
+   -CHECK OUT OUR LATEST INVESTIGATION…
+   -[ITS TOPIC, IN ONE LINE]
+   -IT'S RIGHT HERE ON YOUR SCREEN.
+   (((END SCREEN: [THE VIDEO])))
+   -SEE YOU NEXT TIME.
+   ```
+   The first line names the scam's disguise. The next video defaults to the most
+   recent F2 investigation, with a red `(((PRODUCER - CONFIRM NEXT VIDEO)))` cue;
+   never leave an empty `NEXT VIDEO? NAME IT` cue.
+10. **A spoken address in a clip gets a dip cue by default:**
+    `(((EDIT - DIP AUDIO m:ss-m:ss: ADDRESS)))`. Ask only when the address is the
+    point of the clip.
+11. **Fewer JEFF notes.** 12 became 2 for seven stories. Keep a note only where an
+    ad-lib could misstate a fact on that line (`references/jeff-notes.md`).
+12. **CLIP COPY and RUNS, when convenient.** The FINAL added `· RUNS m:ss` to each
+    source line and a `CLIP COPY –` transcript paragraph under each clip, plus a
+    `PAUSE OPTION` cue on a long clip. Add them when the transcript is in hand;
+    they are optional (`references/clip-contract.md`).
+
+`check_bible.py` warns on a story with no `SO WHAT DO YOU DO?` or other takeaway,
+Canada words in black copy, a total with no sum in the source log, `REMEMBER
+THAT` / `SAME SCAM` openers, and generic reactions right after a clip.
+
 ## What the producer cut on 10/28
 
 Learned from the 10/28 F2: Claude's draft against the team's preliminarily final
 version. Full before/after pairs are in
 `references/examples/producer-edits-2026-10-28.md`. The bones held: story order,
-cases, the promise and its payoff, both protection lists, the guest block. What
-changed:
+cases, the promise and its payoff, both protection lists, the guest block (the
+promise and the protection lists were dropped on 12/16; see "The 12/16 edits").
+What changed:
 
 - **Jeff's own coverage comes first.** When he has covered the scam before, open
   the story with a first-person line that frames today against his warning
@@ -432,12 +631,16 @@ changed:
   IN BRICK AND MORTAR STORES.`), and propose his video as that beat's clip ahead
   of any third-party explainer: `(((ROLL JEFF VIDEO - DEC 15, 2025 SHORT)))`
   (see `references/clip-contract.md`). His reporting history doesn't count
-  against the first-person cap. Never bury it in a JEFF note as "say so if you
+  against anything (it is always welcome). Never bury it in a JEFF note as "say so if you
   like."
-- **Give the safety step in the intro.** The draft held it back for the "one
-  move" payoff; the team put it in the intro (`-BEFORE YOU HAND OVER ANOTHER
-  CARD… CHECK WHETHER THE FIRST ONE WAS ALREADY CHARGED.`) and kept the payoff
-  later, by name. A payoff may repeat a step the intro already gave.
+- **Give one safety line in the intro, not the answer.** The draft held it
+  back for the "one move" payoff; the team put it in the intro (`-BEFORE YOU
+  HAND OVER ANOTHER CARD… CHECK WHETHER THE FIRST ONE WAS ALREADY CHARGED.`)
+  and kept the fuller advice for later. **Limit (Jeff, 11/04):** one protective
+  line, never the method. A how-to, a protection walkthrough or the full answer
+  waits for the payoff point (how the *scam* works is taught before each case;
+  see "The 12/16 edits") (see
+  "Story shape: Jeff's notes (11/04)").
 - **Air only the investigation the viewer needs.** Cut: who owns which brand,
   which company settled where, the headquarters door-knock clip, the lawyers'
   statement, the anonymous FTC-complaint case. A went from five outside clips to
@@ -463,7 +666,8 @@ changed:
   takeaways as rules. The checker warns past one per story.
 - **Name the scam in plain words, and let Jeff react.** Added: `-IT'S A CLASSIC
   PHISHING SCAM`, which also sets up the guest. Added: `UNREAL!` and `HAH! OKAY`.
-  One or two reaction beats per story; they never carry a fact.
+  Reaction beats are welcome at every turn now (see "Jeff's point of view");
+  they never carry a fact.
 - **Viewer segments close with thanks and the tip line.** First name, when they
   sent it, then `-THANK YOU [NAME] FOR SHARING YOUR STORY. VIEWERS CAN SHARE TIPS
   WITH US AT INFO@ROSSENMEDIA.COM`. If the name isn't in yet, write `XXX` in the
@@ -471,11 +675,12 @@ changed:
 - **The pre-sponsor tease talks to the viewer.** `-NEXT… YOUR DOCTOR'S OFFICE IS
   OFFERING A FREE MEDICARE KIT? THINK AGAIN` / `-A FORMER SECRET SERVICE AGENT IS
   HERE TO TELL YOU HOW TO SPOT THIS COMMON SCAM.` Full sentences with verbs, not
-  noun phrases.
+  noun phrases. On F2 the 12/16 sponsor setup replaces it ("The 12/16 edits",
+  note 6).
 - **Fewer notes and cues.** 27 JEFF notes became 11; every survivor guards a line
   that still airs. Gone: the on-screen chat cue (taped F2), the guest
-  pre-interview cue, answered producer cues. Aim for about a dozen notes in a
-  Wednesday show.
+  pre-interview cue, answered producer cues. 12/16 cut again, 12 to 2: aim for
+  a handful per show (`references/jeff-notes.md`).
 - **Crop names out of borrowed B-roll.** Kyle, on the KOB 4 B-roll: crop out her
   name, it's a different case at the same store. Muting isn't enough; see
   `references/clip-contract.md`.
@@ -538,20 +743,20 @@ regardless:
   ONE-OFF`), your bank might not have your back, practical close. B is the same
   shape, shorter, often a screen demo. Lead with the most fear-inducing story,
   not the biggest dollar figure.
-- **Every victim case ends with a red flag — a usable takeaway before the next
-  case starts.** One line, after the case's last clip button: `-HERE'S YOUR RED
-  FLAG: NOBODY FROM A STORE SHOULD EVER DRIVE YOU TO THE BANK.` Don't hold all
-  the advice for the guest or the closing list; the best-performing live shows
+- **Every victim case ends on `-SO WHAT DO YOU DO?` and one rule (12/16) — a
+  usable takeaway before the next case starts.** After the case's last clip
+  button, one rule worded as a `DON'T` or `NEVER`: `-SO WHAT DO YOU DO? / -NEVER
+  READ A CODE TO ANYONE WHO CALLED YOU. NOBODY.` Don't hold the advice for the
+  guest or the end; the best-performing live shows
   hand the viewer something useful throughout (Ryan, Oct 8, 2026: "four clips
   run before any protection tip"). Ryan's word for this is "the tell" — producer
   shorthand. **Never put "the tell" on air**: it never appears in the aired
   transcripts, while `RED FLAG` appears about 40 times, in Jeff's own lines
-  (`THAT'S A RED FLAG`, `RED FLAG NUMBER ONE`). The closing `HERE'S HOW TO
-  PROTECT YOURSELF` list still runs, and may repeat a red flag as a numbered
-  step. The red flag is Jeff's line, not the expert's. The checker warns on
+  (`THAT'S A RED FLAG`, `RED FLAG NUMBER ONE`). There is no closing protection
+  list (12/16): each case's rule is the advice. The rule is Jeff's line, not the expert's. The checker warns on
   three sound clips with no takeaway between them. **The label `RED FLAG` is
-  said about once a story (10/28)**; the other cases still end on a takeaway,
-  written as a plain rule: `-WHEN YOUR BANK FLAGS A CHARGE AS FRAUD… BELIEVE YOUR
+  optional (12/16 used none) and said at most once a story (10/28)**; the
+  cases still end on a plain rule: `-WHEN YOUR BANK FLAGS A CHARGE AS FRAUD… BELIEVE YOUR
   BANK. NOT THE CLERK.`
 - **Inside a story, lead with the case where the money is actually gone.** A
   real loss sets the stakes; a near-miss (stopped by a bank teller, caught in
@@ -559,22 +764,26 @@ regardless:
   first since the victim actually lost money." The header follows the lead case,
   so `COST HER $26,000` beats `ALMOST COST HER $50,000`. This orders *cases
   within a story*; the rule above orders *stories within a show*.
-- **Every promise in the tease is paid off by name.** If the tease says `THE ONE
-  MOVE`, `THE 5-SECOND HABIT` or `THE ONE PIECE OF PAPER`, the body says that
-  phrase where it lands: `-HERE'S THE ONE MOVE I PROMISED YOU: DON'T SIT DOWN.`
-  An unlabeled payoff reads as a broken promise to a live viewer. The checker
-  errors on any tease promise the body never repeats.
 - **The super tease sells the story; it doesn't tell it.** Tease the threat and
-  the question, never the answer: no red flags, no protection steps, no
+  the question, never the answer: no red flags, no rules, no
   outcome a clip reveals, no "the letter is real, the call isn't" payoff. If a
   viewer could skip the show after the tease, it gave too much away. The
-  checker warns when a tease line repeats a body red flag or protection step.
-- **The super tease's first lines match the packaging.** The top of the tease
-  runs over the opening video package, so its first two or three lines describe
-  what that video shows — the moment, the person, the object on screen — not a
-  general statement about the topic. Build them from the A story's lead clip
-  (the outline names it); if the package isn't known, say so in the reply and
-  write them from the lead clip.
+  checker warns when a tease line repeats a body red flag or rule.
+- **The super tease's first two lines grab (Jeff, 11/11).** They are the
+  hardest-hitting lines in the show. **Default (producer, 11/29): Jeff straight to
+  camera on the scam itself** — the most unsettling thing about it and what it
+  means for you (`YOUR PHONE COMPANY CALLS WITH A "REWARD"… IT'S A TRAP!! / THE
+  PHONE THAT SHOWS UP AT YOUR DOOR IS REAL… AND YOU GET THE BILL!!`). Write the
+  open over a clip (describing what the package shows) only when the outline or
+  the producer names an open package and that clip shows something startling; on
+  12/16 the producer rejected an open built on the lead case's clip ("I don't know
+  why you keep leaning on it"). Either way a person in the tease is someone the
+  viewer is `GOING TO SEE`, not `THIS FAMILY`. Then a quick run of the cases, one
+  line each, the viewer's objection turned around (`AND BEFORE YOU'RE LIKE, "I'D
+  JUST SAY NO"… YOU'RE GOING TO MEET A MAN WHO DID.`), and the biggest number. No
+  promise. The full 12/16 shape (a scale-and-urgency header naming the brand,
+  three lines on why it fools people, `YOU'RE GOING TO MEET…`) is in "The 12/16
+  edits", note 5.
 - **Frame the scam as broadly as its cases are.** Every noun in a story's header
   and tease lines has to be true of every case in it. When the cases come in
   different ways — one through a free sample, one through a cheap facial — name
@@ -588,8 +797,13 @@ regardless:
   CONFIRM OR CUT)))`. Never put an unbooked person's name or organization in
   black copy.
 - **The sponsor goes after the victim's story, never inside it or on a
-  cliffhanger.** Tease what's next, then `BUT FIRST, A QUICK WORD FROM OUR
-  SPONSOR`, then a personal bridge into OmniWatch. First read usually lands 13–20
+  cliffhanger.** **On F2 (12/16):** its own header quoting the victim, the
+  data-breach logic, `-NOW THERE'S A WAY TO CHECK YOUR RISK LEVEL… AND IT'S FREE.
+  CHECK THIS OUT!`, then `(((SPONSOR TEASE - KILL BANNERS)))` and `(((OMNIWATCH
+  SPOT)))`; OmniWatch is not named in the copy and nothing teases what's next
+  ("The 12/16 edits", note 6). **On F1**, until the producer says otherwise:
+  tease what's next, then `BUT FIRST, A QUICK WORD FROM OUR SPONSOR`, then a
+  personal bridge into OmniWatch. First read usually lands 13–20
   minutes in. A second break is fine at the next real story boundary. Disclose on
   air any guest who works for a sponsor or is related to staff.
 - **Friday deals are not scripted.** The live-request pitch with specific
@@ -598,11 +812,93 @@ regardless:
   prices if not supplied; **do not invent products or prices.** Quote the current
   price from the deal link, and say when a price is Subscribe and Save.
 
+## Story shape: Jeff's notes (11/04)
+
+Jeff's own notes on the 11/04 F2, the worked example with before/after lines
+in `references/examples/jeff-notes-2026-11-04.md` (read it). They sit above
+Ryan's retention rules below and agree with them; where an older rule here
+says otherwise, these win. Headlines (note 4) are in "Mid-story headers" and
+names (note 7) in "Build stories out of people".
+
+1. **Build toward the payoff.** The opening states the **stakes**, never the
+   full answer. A how-to, a walkthrough, a demo clip or
+   the complete list of steps lands after the success story, the stakes and at
+   least one complication have earned it. One protective line in the intro is
+   fine (10/28); a tutorial is not. If the lead clip itself teaches the method,
+   pick a different lead clip or trim it to the result. This note is about the
+   *protection method*. How the scam itself works is walked through before each
+   case (12/16).
+2. **Show a real result early.** The first case in a story is its most
+   compelling real outcome, before the scale numbers: the woman who found 108
+   thousand dollars, then `SHE'S NOT ALONE. STATES ARE HOLDING ABOUT 70 BILLION
+   DOLLARS.` In a threat story the real result is the loss (the money-gone case
+   still leads); in a money-back or how-to story it is the win. Never open a
+   story on a run of statistics with no person attached.
+3. **Every clip adds something.** For each clip, write in your head what it
+   adds: **evidence** (proves the claim, or a bigger version of it), **stakes**
+   (it is worse, or closer to the viewer, than we thought), or a **development**
+   (a new turn: the company's response, why it isn't fixed, the next risk). Two
+   clips with the same answer: cut one, and flag it, since it changes the
+   outline. Clips may share a theme, but the copy around them never re-proves
+   the same point (11/04 ran the shelf-versus-register price comparison three
+   times).
+4. **Rebuild energy coming out of every clip and into every topic.** The bold
+   re-entry line after a clip is a reaction **plus a forward pull**: what the
+   clip proved, then why to keep watching (`A LOT OF NERVE… AND IT GETS WORSE IF
+   YOUR MONEY WAS IN STOCK.`). Never re-enter on a date, a hedge or an
+   attribution (`THIS WAS BACK IN 2021.` / `SHE SAYS THAT'S WHAT A MANAGER TOLD
+   HER.`); those go in a JEFF note or the setup. Every change of topic opens on a
+   line that gives a fresh reason to stay, not a recap of what just happened.
+   Every clip gets a button, including the last one before the close.
+5. **Keep momentum after each payoff.** Once a question is answered, the next
+   line opens the next complication, risk or takeaway. 11/04 did this well:
+   after the free search, `FINDING YOUR MONEY IS STEP ONE… GETTING IT CAN BE
+   HARDER`; after the state-seizure case, `AND THE MINUTE YOU START LOOKING… SO
+   DO THE CROOKS`. A story only ends on its close or its rule,
+   never on an answer with nothing after it.
+
+`check_bible.py` warns on one-off first names, header formula misses,
+stat-led story openings, flat re-entry lines and a walkthrough cue in the
+first third of a story. Read the rest.
+
+## Grab, evergreen, amp up: Jeff's notes (11/11)
+
+Jeff's notes on the 11/11 F2, with before/after lines in
+`references/examples/jeff-notes-2026-11-11.md` (read it). They extend the 11/04
+notes above; where an older rule here says otherwise, these win.
+
+1. **Grab people at the top.** The first two spoken lines are the most
+   startling moment in the open package, said plainly, and what it means for
+   the viewer (`-A BURGLAR… CRAWLING ACROSS SOMEONE'S LIVING ROOM. AND THE FAMILY
+   WASN'T HOME.`). The command hook can come third. No warm-up line, no date,
+   no `BEFORE YOU…` ahead of the picture.
+2. **Evergreen.** No holidays, seasons or relative dates in spoken copy (`THIS
+   HOLIDAY SEASON`, `THIS FALL`, `THIS SPRING`, `LAST DECEMBER`, `LAST YEAR`,
+   `THIS WEEK`). A case's date goes in a JEFF note. Only when leaving it out
+   would mislead a viewer about what to do, say the year (`IN 2024`), never a
+   relative date. The peg picks the story; the copy doesn't carry it. This
+   replaces the old `LAST YEAR` / `LAST FALL` dating rule.
+3. **The tease shows the viewer who they'll see.** `YOU'RE GOING TO SEE THIS
+   FAMILY'S OWN CAMERA… CATCH A BURGLAR…` / `YOU'LL MEET A NEIGHBOR WHO…`, never
+   `THIS FAMILY…` (nobody is on screen yet). `THIS WOMAN` is for the body, over
+   the video. Still no names, still generic (11/04, 10/28).
+4. **Amp up between videos.** The line that brings in each clip after the first
+   escalates and moves the story forward: scope (`AND NOW IT'S SPREADING`),
+   speed (`THEY DIDN'T EVEN WAIT A DAY`), closeness (`RIGHT UP TO YOUR DOOR`) or
+   severity (`BUT IT GETS WORSE`). Climb the outline's Climb axis out loud.
+   Place and date never open a new clip (`THIS WAS LAST YEAR, IN LOS ANGELES` is
+   flat twice over).
+5. **No outlets in spoken copy** (see "Outlets" above).
+
+`check_bible.py` warns on dated lines, `THIS …` people in the tease, a stretch
+between two clips with no escalator, and any outlet in a spoken line. Note 1 is
+judgment: read the first three spoken lines against the open package.
+
 ## Retention: Ryan's structure rules
 
 Ryan's notes on the 10/09 F1 (`references/examples/ryan-notes-2026-10-09.md`,
-read it) extend his 10/14 notes in Structure above (a red flag after every case,
-the money-lost case first, tease promises paid off by name). They are the layer
+read it) extend his 10/14 notes in Structure above (a takeaway after every case,
+the money-lost case first; the tease promises were dropped on 12/16). They are the layer
 above line voice: **make the logic easy to follow, and
 give every segment a reason to keep watching.** The line-level rules above make
 a page sound like Jeff. These make a viewer stay to the end. The reviewer checks
@@ -675,8 +971,8 @@ Each segment runs **hook → setup → clip → button → the red flag → what
 bridge**. Never leave a segment on fear with no move, and never cut to a sponsor
 from one: viewers who leave at the ad leave scared and unprotected. One action
 line is enough (`DON'T CALL THE NUMBER ON IT. REPORT IT TO 1-800-MEDICARE.`).
-The protection list or recap may repeat them; **the recap covers every segment,
-one for one**.
+On 12/16 the rule is `-SO WHAT DO YOU DO?` plus one `DON'T` or `NEVER`; there is
+no closing list or recap.
 
 ### 7. Name the payoffs before the ad
 
@@ -684,7 +980,8 @@ The tease before `BUT FIRST, A QUICK WORD FROM OUR SPONSOR` names two or three
 specific things still ahead, by name: `FACEBOOK. A JOB SCAM. THE MICROSOFT
 SCAM.` (envelope episode). A generic `STICK AROUND` gives no reason to sit
 through a read. `check_bible.py` warns when the lines before the sponsor carry
-no specifics.
+no specifics. **This holds on F1 only.** On F2 the 12/16 sponsor setup replaces
+it: no "next" specifics ("The 12/16 edits", note 6).
 
 ### 8. Guests: safe scripted answers, then Jeff's bottom line
 
@@ -729,10 +1026,12 @@ write the live demo only when the producer asks for one.
   DID THEY SAY?)))`. A second in the first half can feed the guest; write `JEFF:
   (READS ONE QUESTION FROM THE CHAT)` into the guest block. Where-are-you-watching-
   from stays Jeff's ad-lib.
-- **Write the close.** Three short beats before `-END OF SHOW`: share it with
-  someone it protects (`SEND THIS TO SOMEONE ON MEDICARE… BEFORE THEIR PHONE
-  RINGS!!`; never "your parents"), the next video to watch, and `SEE YOU NEXT
-  TIME.` On a Friday it closes the content half, right before the deals handoff
+- **Write the close.** The 12/16 order ("The 12/16 edits", note 9): the
+  guard-up line, the total, `DON'T LET IT HAPPEN TO YOU… OR ANYONE YOU KNOW.`,
+  the share line (`SEND THIS TO SOMEONE ON MEDICARE… BEFORE THEIR PHONE
+  RINGS!!`; never "your parents"), `CHECK OUT OUR LATEST INVESTIGATION…` with its
+  topic, `IT'S RIGHT HERE ON YOUR SCREEN.`, the `(((END SCREEN: …)))` cue, and
+  `SEE YOU NEXT TIME.` On a Friday it closes the content half, right before the deals handoff
   (`OK. NOW LET'S SAVE YOU SOME MONEY!!`), as in Ryan's revision; the deals half
   is unscripted. The ending closes; it doesn't dissolve.
 
@@ -751,8 +1050,50 @@ Full rules in `references/line-rules.md`; corpus tables in `measurements.md`.
 - **Tone: not PG, not bleak.** Grim material, deaths included, is allowed when it
   is genuinely the story — but don't build unbroken dread. He swears
   occasionally; don't sanitize his voice and don't manufacture profanity.
-- On air, soften the most violent verbs; don't locate victims below the state
-  level unless the place is the story.
+- On air, soften the most violent verbs. No place names on people (see "No
+  places on people").
+
+### Jeff's point of view (producer, 11/29/2026)
+
+The 12/16 bible came out accurate and well built, and the producer said it didn't
+sound like our bibles: "something is missing." Set beside the team's own edited
+bibles from across 2026 (`references/examples/voice-2026-team-bibles.md`), what was
+missing was Jeff. The rules that kept drafts careful (a first-person cap, short
+lines, cutting tags, three-line company responses) had sanded him out. Write these
+in every bible; they replace the old first-person cap.
+
+- **Jeff takes a side, all the way through.** Anger at the crooks, delight when
+  they're caught, a personal stake, a "you and me" moment: `I HATE SCAMMERS, BUT I
+  LOVE IT WHEN THEY GET BUSTED`, `I LOVE SHOPPING AT COSTCO. SO THIS ONE MAKES ME
+  ANGRY.`, `THIS SCAM IS GENIUS… AND EVIL`, `PEOPLE LIKE YOU AND ME HAVE HAD ENOUGH.`
+  A reaction at each turn, specific to that case. Never invent his life, his
+  accounts, his habits or a past report he didn't do.
+- **Say the genius of the scam out loud, once, early.** The team explains the
+  psychology: `THIS IS THE GENIUS OF THE SCAM… ZELLE REALLY DOES HAVE TRANSFER
+  LIMITS… IT'S PSYCHOLOGY. THEY'VE TOLD YOU SOMETHING TRUE… SO YOU ASSUME THE NEXT
+  THING THEY TELL YOU IS TRUE, TOO!` Find the true thing the scam leans on (the
+  phone is real; the email really comes from PayPal) and name it.
+- **A "here's how it works" run before every case (12/16).** Second person,
+  present tense, step by step (`YOU GET A QUOTE, PAY THE FEE… THEN ON MOVING
+  DAY…`), 4–8 lines on that case's twist, then `IT JUST HAPPENED TO THIS
+  [MAN/WOMAN].` and the clip.
+- **Lead-ins carry a tag** (see "Lead-ins are short, and they carry feeling").
+- **Feeling goes before a story (12/16):** `THIS ONE MAY BE EVEN SCARIER.` /
+  `HERE'S HOW FAR THEY'LL TAKE IT.` After a clip, react to the specific fact,
+  never a general `I HATE THIS ONE.`
+- **Re-entry lines react, then say what it means.** The bold first line after a
+  clip is a gut reaction plus the meaning: `THEY BLOCKED THEM IN!! THAT'S NOT ONE
+  THIEF. THAT'S A CREW!!` / `30 MINUTES!! THAT'S HOW FAST YOUR MONEY CAN BE GONE!!`
+  Not a restated number alone.
+- **Company responses in one line.** `THEY'RE CHARGED… NOT CONVICTED.` / `COMCAST
+  CREDITED THE MONEY BACK… AND SAYS IT ADDRESSED THE EMPLOYEE.` Every required
+  response still airs; it just doesn't take three lines.
+- **A scale line.** `THIS ISN'T ONE COUPLE. IN LOS ANGELES, POLICE COUNTED MORE
+  THAN 140 VICTIMS!!` / `IT'S EXPLODING… IT'S HAPPENING EVERYWHERE!!`, built on a
+  sourced figure, scoped to what the figure covers.
+- **Headers short and hot, ending on `!!` where it fits:** `SAY NO TO THESE
+  CREWS… AND THEY CAN TURN ON YOU!!`, `HERE'S WHERE IT REALLY GETS DANGEROUS!`
+  Still no spoilers.
 
 ## Leave the document open
 
@@ -821,12 +1162,14 @@ F2 Wed 10_14 -- He Said He Was Tom Selleck -- SOURCE LOG.docx
 
 Format detail in `docx-format.md`.
 
-The chat reply is short: first the **review loop** summary (rounds run,
+The chat reply is short: first the **director rounds** in a line each (what
+each round changed), then the **review loop** summary (rounds run,
 BLOCKERs fixed with before → after, any still blocking, and the count of notes
 left for the producer), then the stage, anything assumed (story count), any clip
 change against the outline, anything declined and why, the open decisions, and
-what in the source log needs a human before air. The loop's log is
-`REVIEW_LOOP.md` in the run folder.
+what in the source log needs a human before air. The run folder keeps the
+research packet, every draft round, `REVIEW_NOTES.md` (the director's notes) and
+`REVIEW_LOOP.md` (the loop's log).
 
 ## Do not over-correct
 
@@ -834,8 +1177,7 @@ Recent drafts got real things right; fixing everything above must not cost
 them: teaser architecture and separators; the like/subscribe close; the sponsor
 tease at a real story boundary; mechanism reveals that pass the paraphrase test;
 and the **operational specificity** — exact click paths, the settlement URL, the
-hotline numbers — which lives in the mechanics run, the walkthrough and the
-protection list.
+hotline numbers — which lives in the walkthroughs and each case's rule.
 
 ## Producer one-offs are not rules
 
@@ -854,22 +1196,44 @@ script can't see:
 
 - The user's instructions — show day, story count, guest, stage — were followed,
   and anything assumed is stated in the reply.
+- The process in `writing-team.md` ran: a research packet exists, the writer
+  read the voice guide and three aired livestreams before drafting, and every
+  director note named a problem and a move, not a line. No line in the bible
+  comes from the brief or the packet.
+- Every clip window was read whole, plus about 20 seconds after the out: no phone
+  number, address or minor, and no accusation left unanswered.
+- No header, runway, pre-sponsor tease or `NEXT` line gives away an outcome the
+  clip delivers. Accused people stay accused everywhere, including the tease.
+  Every refund, demo and rule is stated no bigger than the source.
+- Every piece of advice works for the people the scam targets.
 - Every caution flag from the input is honoured in the copy, including the
   tease, and logged.
 - Every person is introduced by identity drawn from the source, with nothing
-  added to make them vivid.
+  added to make them vivid, and no one-off subject is named (`THIS WOMAN`, not
+  `SHERRI`).
+- Jeff's 11/04 story-shape notes: the opening sets the stakes without teaching
+  the protection method; each story opens on its strongest real result; every clip adds evidence, stakes or
+  a development, with no point proved twice; headers name the subject first and
+  end on the viewer; every re-entry line and topic change gives a reason to keep
+  watching; every payoff is followed by the next complication or takeaway.
+- Jeff's 11/11 notes: the first two spoken lines are the most startling moment
+  in the open package; nothing dates the video (no holidays, seasons or
+  relative dates); the tease shows people the viewer is `GOING TO SEE`; every
+  clip after the first is brought in on an escalator; no outlet in any spoken line.
 - No setup spoils its clip; no setup asks a question the clip can't be shown to
   answer; no setup is interchangeable.
 - Mid-story headers are sayable and climb.
 - The `line-rules.md` checks pass: command hook, cue + verdict in and a button
-  out of every clip, numbered tips with reasons, sponsor entered with a tease and
-  a bridge, the company's response, no doesn't-say words.
+  out of every clip, each case's rule, the sponsor setup (F2) or tease and bridge
+  (F1), the company's response, no doesn't-say words.
 - No unbooked expert named in black copy; guest names match between copy and
   cues.
 - Every aphorism candidate the checker named has had the paraphrase test.
-- First person: one or two lines, nothing invented about Jeff's life. Jeff's own
-  reporting history (`I'VE BEEN WARNING YOU…`, `I REPORTED ON…`) and the stock
-  sponsor bridge don't count against it.
+- Jeff's point of view at every turn ("Jeff's point of view"): reactions,
+  opinions, a personal stake, nothing invented about his life, his accounts or his
+  habits. The genius of the scam named once, a "here's how it works" run, re-entry
+  lines that react and then say what it means, one-line company responses, a scale
+  line. Read against `references/examples/voice-2026-team-bibles.md`.
 - Two or three open decisions left for the team.
 - Lines are short; no stat runs with nothing on screen; every story opens on a
   hook, not its title.
@@ -881,10 +1245,10 @@ script can't see:
   anchored on their line.
 - Both files exist under the standard bible title (`F2 Wed 10_14 -- <Working Title>`).
 - FINAL: clips match the outline, numbered in air order, `OUT:` and the red
-  source line from the Videos rows, nothing added, cut or swapped without saying
+  source line from the clip blocks, nothing added, cut or swapped without saying
   so.
 - The producer's cuts (`What the producer cuts before it goes to Jeff`): no news
-  outlet in a spoken line except its clip lead-in, once per outlet; victims by first name or `THIS WOMAN`/`THIS MAN`;
+  outlet in any spoken line, lead-ins included (Jeff, 11/11); victims as `THIS WOMAN`/`THIS MAN` unless the story develops them;
   state, not town; no `YOUR PARENTS`; the tease and every `NEXT,` line hold the
   payoff back; no story's body opens on its tease headline; no slate or
   like/subscribe housekeeping copy.
@@ -893,17 +1257,25 @@ script can't see:
   transition names the connection; segment openers are hooks and each bridge
   says why the next one is worse; every red flag works for the people the scam
   targets; every segment ends on what to do before the bridge or sponsor; the
-  pre-sponsor tease names specific payoffs; Jeff restates the takeaway after the
+  F1 pre-sponsor tease names specific payoffs (F2 uses the 12/16 sponsor setup); Jeff restates the takeaway after the
   guest; precise claims (issuer, exceptions, QR line, dates that agree); a live
   demo where a tip can be shown (screenshot or graphic on a taped F2); an
   on-screen chat question on live shows only; a written close.
 - The 10/28 edits (`references/examples/producer-edits-2026-10-28.md`): Jeff's
-  own coverage opens the story and is proposed as a clip; the safety step is in
+  own coverage opens the story and is proposed as a clip; one safety line (not the method) is in
   the intro; one case per story with a guest; headers are warnings or scope
   escalations, never state-led; the tease person is generic; second person over
-  B-roll; no hedge lines in black; `RED FLAG` about once a story; viewer segment
-  ends on thanks plus INFO@ROSSENMEDIA.COM; about a dozen JEFF notes; a crop cue
+  B-roll; no hedge lines in black; `RED FLAG` at most once a story; viewer segment
+  ends on thanks plus INFO@ROSSENMEDIA.COM; a handful of JEFF notes; a crop cue
   on borrowed B-roll; no header or accusation left dangling by a cut.
+- The 12/16 edits (`references/examples/producer-edits-2026-12-16.md`): no
+  closing protection list and no tease promise; every case runs walkthrough →
+  `IT JUST HAPPENED TO THIS…` → clip → one outcome line and one company line →
+  `SO WHAT DO YOU DO?` and one rule; escalation openers before stories, no
+  generic reactions after clips; no `REMEMBER THAT` or `SAME SCAM` recaps; the
+  tease shape; the F2 sponsor setup; no Canada on air; the total adds up in one
+  currency with the sum in the source log; the close in order with an
+  `END SCREEN` cue; a dip cue on any spoken address.
 - The review loop ran (or the producer waived it): BLOCKERs fixed or listed as
   still blocking, no WARNING or NOTE "fixed", any clip change stated and
   mirrored in the outline, `REVIEW_LOOP.md` written.

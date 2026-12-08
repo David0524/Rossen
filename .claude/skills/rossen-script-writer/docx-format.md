@@ -42,6 +42,7 @@ must be Node, the classification table below is the spec to port.
 | `[[PAGE BREAK]]` | hard page break — between every story and every case (A1, A2…) |
 | `{{JEFF PLEASE NOTE: …}}` at the end of a line | Word comment anchored on that line; never printed in the copy |
 | Hyperlinks | blue 1155CC, underlined, 18pt |
+| `CLIP COPY – …` under a clip's source line (optional, 12/16) | 12pt italic grey 444444, not bold; blank paragraphs around it like any line |
 
 Page: US Letter, 1" margins all sides, line spacing 1.15.
 
@@ -65,6 +66,7 @@ Written down so a draft can be authored to render correctly the first time.
 | first non-cue line after an `OUT:` | 23pt bold black, inline links kept |
 | `[[PAGE BREAK]]` alone on a line | page break, no blank paragraph around it |
 | `{{JEFF PLEASE NOTE: ...}}` inside a line | stripped from the text, attached as a comment |
+| `CLIP COPY –` at line start | clip copy, 12pt italic grey; does not count as the re-entry line |
 | anything else | spoken body |
 
 Inline `**bold**` becomes a bold run in place. `[text](url)` becomes a blue

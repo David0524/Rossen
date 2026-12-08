@@ -3,7 +3,9 @@
 Lifted unedited from the library. **These are the record for line-level layout and
 register.** They do not override SKILL.md on marker syntax (aired typos are
 normalized) or on rules the team has changed since; see the precedence order in
-SKILL.md.
+SKILL.md. **Since 12/16 the closing `HERE'S HOW TO PROTECT YOURSELF` list and the
+tease promise are gone** ("The 12/16 edits" in SKILL.md); the aired examples below
+still show them. Read them for layout and register, not for that structure.
 
 Note the aired documents carry their own typos — a clip marker with two parens, a
 hyphen between the number and the orientation, an `OUT:` already filled. Those are
@@ -84,8 +86,8 @@ JOIN THE CHAT
 ## Lead story — `F2 TOP STORIES, week of 07/13`
 
 786 words, 51 bullets, 5 clip beats, 7 pages. The shape of every story 1. Note
-the 6–10 setup lines carrying specifics before each clip, and the protection list
-landing at the end as a flat run of dashes.
+the 6–10 setup lines carrying specifics before each clip. (Its protection list at
+the end is no longer written; 12/16.)
 
 ```
 **THIS NEW ATM/DEBIT CARD SCAM TAKES YOUR MONEY WITHOUT STEALING YOUR CARD**
