@@ -30,8 +30,8 @@ Built by the director before the writer starts. Facts, decisions and traps only.
 |---|---|---|
 | 1 | Martin County: fake bank sends a woman to the door for the debit cards | 1 |
 | 2 | Delray Beach: "you dropped a 20" | 2 |
-| 3 | Tampa Lowe's: self-checkout skimmer, then they come back for it | 3, then 4. One case, one rule after clip 4 |
-| Break | F2 sponsor setup → OmniWatch. It sits here because the Lowe's skimmer just stole numbers: where do they go? | — |
+| Break | F2 sponsor setup → OmniWatch. Producer rule: breaks land 28–40% of the way in. After Delray is ~30%; after Lowe's would be ~47%. Bridge: both crooks so far needed your actual card, but what they're after is the number, and stolen numbers get sold (F13). | — |
+| 3 | Tampa Lowe's: self-checkout skimmer, then they come back for it | 3, then 4. One case, one rule after clip 4. Its opener doesn't refer back to the sponsor. |
 | 4 | McDonald's, Boca Raton: the drive-thru worker swipes your card twice | 5 |
 | 5 | Clearwater: jammed ATM, a "helpful" stranger swaps your card while a partner learns your PIN | 6 |
 | 6 | Houston: the "bank worker" at the door cuts the card in half and keeps the chip | 7, then 8. One case, one rule after clip 8 |
@@ -170,7 +170,7 @@ Clip 6 sound (verbatim):
   - Clearwater, Oct 2025;
   - Houston doorbell, May 2025.
   - "It just happened to…" fits only Martin County (Aug 2026) and the Lowe's (Nov 2026).
-- **The sponsor setup.** There's no victim quote before the break. Bridge from the Lowe's skimmer's 73 transactions to where stolen numbers go (sold, F13). Then the setup per SKILL.md item 6.
+- **The sponsor setup** (after Delray). There's no victim quote before the break. Bridge from "they needed your actual card" to the number being what they're after, and where stolen numbers go (sold, F13). Then the setup per SKILL.md item 6.
 
 ## Open decisions for the producer (2–3 as red cues)
 
