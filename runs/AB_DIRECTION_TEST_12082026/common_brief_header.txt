@@ -1,0 +1,3 @@
+SKILL=/root/.claude/skills/synced/39224737-caf5-4782-aef7-26c8e748369d_63bc9648-3ffb-425f-9044-2ec29f778263/rossen-script-writer
+PREBIBLE=/root/.claude/skills/synced/39224737-caf5-4782-aef7-26c8e748369d_63bc9648-3ffb-425f-9044-2ec29f778263/rossen-pre-bible
+RUN=/home/user/Rossen/runs/AB_DIRECTION_TEST_12082026
