@@ -25,3 +25,9 @@ Arm C round 1: 7 notes.
 
 Arm C round 2: 2 notes.
 | v3 (round 2, 2 notes) | C (Opus) | 251,748 | 26 | 381 s | 0 / 5 |
+
+## Arm D (decisions block + Opus writer + Sonnet line editor)
+| Event | Agent | Tokens | Tool uses | Time | Checker |
+|---|---|---|---|---|---|
+| v1 | Opus writer | 227,449 | 23 | 223 s | 0 / 5 |
+Writer pushed back on 2 decisions (tease "at your door" not supported for case 2; skill vs packet on case-date JEFF note). Both fair.
