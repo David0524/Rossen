@@ -12,3 +12,6 @@
 9. McDonald's walkthrough pre-says "clone", which the clip says. Consider "70 cards" (F15).
 10. Clearwater opener calls charged men "THE CROOK". Use the role instead.
 11. Tease door/wallet/person is a mini rundown. Compress it if it reads as a list of cases.
+
+## Round 2
+Not needed: all 11 round-1 notes were addressed cleanly in draft_v2.md.
