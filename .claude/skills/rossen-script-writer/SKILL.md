@@ -804,7 +804,15 @@ regardless:
   ("The 12/16 edits", note 6). **On F1**, until the producer says otherwise:
   tease what's next, then `BUT FIRST, A QUICK WORD FROM OUR SPONSOR`, then a
   personal bridge into OmniWatch. First read usually lands 13–20
-  minutes in. A second break is fine at the next real story boundary. Disclose on
+  minutes in.
+- **Break placement (producer, 12/8/2026): the first break lands 28–40% of the
+  way into the show,** at a real story boundary. Estimate it before you place it:
+  tease + spoken copy (about 150 words a minute) + clip RUNS up to the break,
+  divided by the whole show. If the natural boundary falls outside the band, move
+  the break to the boundary that lands inside it, and rewrite the sponsor bridge
+  to come out of the story it now follows. On the 12/23 F2, after case 3 was
+  about 47%; after case 2 was about 30%. A second break is fine at the next real
+  story boundary. Disclose on
   air any guest who works for a sponsor or is related to staff.
 - **Friday deals are not scripted.** The live-request pitch with specific
   examples (`YOU WANT A DYSON? TELL US.`) goes **before** the guest intro, then

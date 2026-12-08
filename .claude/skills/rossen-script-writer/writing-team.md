@@ -139,7 +139,7 @@ without touching the previous one.
    can be found. A spelling or detail left as a question when a source settles it.
 8. **Structure.** Every case ends on `SO WHAT DO YOU DO?` and one rule (12/16);
    RED FLAG at most once a story. No tease promise and no closing protection
-   list. F2 uses the 12/16 sponsor setup; an F1 pre-sponsor tease names
+   list. The first break lands 28–40% of the way in (12/8). F2 uses the 12/16 sponsor setup; an F1 pre-sponsor tease names
    specifics. No `REMEMBER THAT` / `SAME SCAM` recaps, and no case that opens by
    recapping the last one: say what's new and worse (12/8). No generic reaction
    after a clip. `YOU'RE GOING TO MEET` only when that person is on camera in a

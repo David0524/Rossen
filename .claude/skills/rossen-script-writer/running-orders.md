@@ -16,7 +16,8 @@ show (`TOP 5 FACEBOOK SCAMS`). Confirm the story count first. The skeleton below
 shows the Ghost Tapping show (aired Sep 2, 2026, 1.2M views), which ran A, B and
 C — drop the C block and the expert-questions block for an A + B show. There is
 no required good-news closer. The sponsor is OmniWatch; a second break at a
-later story boundary is normal.
+later story boundary is normal. The first break lands 28–40% of the way into the
+show (producer, 12/8/2026; SKILL.md, "Break placement").
 
 ```
 **SHOW TITLE / DATE**
