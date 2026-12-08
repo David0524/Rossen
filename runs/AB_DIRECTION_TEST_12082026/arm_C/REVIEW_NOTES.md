@@ -13,3 +13,12 @@ Save as `arm_C/draft_v2.md`; don't touch v1. Notes are problems plus the move; t
 7. **Cues and notes.** The producer wants few cues. Move: drop the FBI scale-line cue (it's in the packet) and put the Seaford swap cue under the case 1 header, not above it. Four JEFF notes is a lot for two cases. Fold the driver note into the case 2 note, or cut it, since the copy already says only what police say.
 
 Re-run the checker and reply with the counts and what you changed per note.
+
+## Round 2 (on draft_v2.md)
+
+Save as `arm_C/draft_v3.md`. A tightening pass; two notes. The last round.
+
+1. **Case 2's header contradicts itself (line 33).** "They don't even come for your cash" is followed by someone coming for the cash. The driver does show up at her door, so the header is wrong on its face, and the walkthrough proves it wrong 6 lines later. Move: build the header on what really escalates (the person at the door is a stranger who doesn't know what he's carrying, or the money is gone and they keep calling), stated so it's true.
+2. **Case 1's header nearly repeats the tease header (lines 2 and 10).** Both are "a stranger… for your cash". Move: give case 1's header its own angle: the grandson in jail, or the "bondsman" at your door, without the tease's words.
+
+Re-run the checker and reply with the counts.

@@ -21,3 +21,6 @@ Arm C added mid-test (request relayed from the parent session, attributed to the
 | v1 | C (Opus) | 230,699 | 21 | 257 s | 0 / 5 (fixed 3 warnings itself) |
 
 Arm C round 1: 7 notes.
+| v2 (round 1, 7 notes) | C (Opus) | 245,582 | 24 | 349 s | 0 / 5 |
+
+Arm C round 2: 2 notes.
