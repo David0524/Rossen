@@ -1,7 +1,7 @@
 # Research packet, vTest2: F2 Wed 12/23 (addendum to ../bible_vtest/research_packet.md)
 
 ## What vTest2 is
-- A new file built on vTest (`base_vtest_v4.md`, its final draft with the new tease), applying TJ Cooney's notes (Head of Content, 12/9). Every rule in the vTest packet still holds unless changed here, including the producer's notes, the traps and the 28–40% break.
+- Delivered as **V3** (producer, 12/10): "F2 Wed 12/23 -- Caught on Camera Credit Card Scams V3", saved in the main 12/23 folder, not Test. A new file built on vTest (`base_vtest_v4.md`, its final draft with the new tease), applying TJ Cooney's notes (Head of Content, 12/9). Every rule in the vTest packet still holds unless changed here, including the producer's notes, the traps and the 28–40% break.
 - TJ's notes:
   1. **Delray ("you dropped a 20") is out.** We aired it on 11/25 ("They're Waiting For You In The Parking Lot", the CBS12 copy). Replace it with **the rideshare bank courier** (CBS 8 San Diego). TJ: "it builds on the coming to your door narrative."
   2. **McDonald's (2013) is out.** Replace it with **the gas-pump TikTok** (@the_journey76, Oct 27, 2026).
