@@ -1,0 +1,50 @@
+
+MECHANICAL PASS — /tmp/claude-0/s/893575636976/scratchpad/rev/draft_spoken.md  (stage: final)
+========================================================================
+  clip cues 7   protection beats 0   decidable findings 1B / 3W / 2N
+
+  [BLOCKER] structure — whole document
+      No protection / takeaways beat anywhere. Every story in the aired corpus lands on one.
+
+  [WARNING] structure — line 43
+      Three sound clips run with no takeaway between them. Each victim case should end with a one-line red flag (HERE'S YOUR RED FLAG: ...), not wait for the guest or the closing list.
+
+  [WARNING] voice — lines [71, 72, 99, 134, 159, 187]
+      7 spoken line(s) over 16 words. The bible is a reference for Jeff, not a script — split or cut.
+
+  [WARNING] voice — lines [214]
+      Stat-heavy copy with nothing on screen. Keep the one number that matters; move the rest to a graphic or a JEFF PLEASE NOTE comment.
+
+  [NOTE] clip source — all cues
+      7 clip cues total. None can be visually confirmed — this review works from titles, descriptions and transcripts only.
+
+  [NOTE] production — document
+      0 JEFF PLEASE NOTE comment(s). Judge whether any fact Jeff must know (a nuance guarding a line, a number's limits, something left out on purpose, who is speaking) is missing one.
+
+========================================================================
+CLAIM INVENTORY — 9 checkable items, in triage order
+========================================================================
+
+TIER 1  phone numbers, URLs, agency contacts — check every one, a wrong digit sends a victim nowhere
+  (7 items)
+       line 46  youtube.com/watch?v=ZLAonzAJ2tc
+       line 61  youtube.com/watch?v=kXmOgrvH06I
+       line 93  tiktok.com/@the_journey76/video/7701338749979921694
+      line 141  youtube.com/watch?v=eAkeHXc9Q5A
+      line 176  youtube.com/watch?v=FFE-m-TqDyw
+      line 210  youtube.com/watch?v=g5_NEjBuIlk
+      line 233  youtube.com/watch?v=6l5tMMJzKb8
+
+TIER 2  named entities and attributed quotes — check every one, this is where defamation and fabrication live
+  (1 items)
+      line 184  -HANG UP THE SECOND "YOUR BANK" SAYS IT'S SENDING SOMEONE FOR YOUR CARD.
+
+TIER 3  dollar figures and percentages — check every one, and pin each benchmark's scope and period before calling anything CONTRADICTED
+  (1 items)
+      line 214  $20,000
+
+TIER 4  dates and background framing — check if budget remains, else log as UNVERIFIED and say so
+  (0 items)
+
+Any Tier 3 or 4 item you did not fully search must appear in the source log as UNVERIFIED with a note saying the budget ran out — never as a silent omission.
+

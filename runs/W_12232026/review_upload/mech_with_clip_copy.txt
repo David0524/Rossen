@@ -1,0 +1,106 @@
+
+MECHANICAL PASS — draft.md  (stage: final)
+========================================================================
+  clip cues 7   protection beats 0   decidable findings 14B / 5W / 2N
+
+  [BLOCKER] structure — whole document
+      No protection / takeaways beat anywhere. Every story in the aired corpus lands on one.
+
+  [BLOCKER] copyright — line 50
+      154-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 63
+      64-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 95
+      68-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 95
+      30-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 95
+      35-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 143
+      176-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 178
+      111-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 178
+      26-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 178
+      35-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 212
+      137-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 212
+      115-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 235
+      78-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [BLOCKER] copyright — line 235
+      54-word verbatim quoted block staged for air. Paraphrase it — long verbatim lifts are reproduction risk, and Jeff will not read a block quote as written anyway.
+
+  [WARNING] voice — whole document
+      Off-register word 'ALLEGEDLY' x2. Near-absent from the aired spoken corpus; see rossen-script-writer/measurements.md.
+
+  [WARNING] voice — whole document
+      Off-register word 'REPORTEDLY' x1. Near-absent from the aired spoken corpus; see rossen-script-writer/measurements.md.
+
+  [WARNING] structure — line 43
+      Three sound clips run with no takeaway between them. Each victim case should end with a one-line red flag (HERE'S YOUR RED FLAG: ...), not wait for the guest or the closing list.
+
+  [WARNING] voice — lines [50, 63, 71, 72, 95, 99]
+      14 spoken line(s) over 16 words. The bible is a reference for Jeff, not a script — split or cut.
+
+  [WARNING] voice — lines [95, 143, 212, 214]
+      Stat-heavy copy with nothing on screen. Keep the one number that matters; move the rest to a graphic or a JEFF PLEASE NOTE comment.
+
+  [NOTE] clip source — all cues
+      7 clip cues total. None can be visually confirmed — this review works from titles, descriptions and transcripts only.
+
+  [NOTE] production — document
+      0 JEFF PLEASE NOTE comment(s). Judge whether any fact Jeff must know (a nuance guarding a line, a number's limits, something left out on purpose, who is speaking) is missing one.
+
+========================================================================
+CLAIM INVENTORY — 20 checkable items, in triage order
+========================================================================
+
+TIER 1  phone numbers, URLs, agency contacts — check every one, a wrong digit sends a victim nowhere
+  (7 items)
+       line 46  youtube.com/watch?v=ZLAonzAJ2tc
+       line 61  youtube.com/watch?v=kXmOgrvH06I
+       line 93  tiktok.com/@the_journey76/video/7701338749979921694
+      line 141  youtube.com/watch?v=eAkeHXc9Q5A
+      line 176  youtube.com/watch?v=FFE-m-TqDyw
+      line 210  youtube.com/watch?v=g5_NEjBuIlk
+      line 233  youtube.com/watch?v=6l5tMMJzKb8
+
+TIER 2  named entities and attributed quotes — check every one, this is where defamation and fabrication live
+  (8 items)
+       line 50  CLIP COPY – "Now this all happened last week. The Hillsborough County Sheriff's Office s
+       line 63  CLIP COPY – "Don't run. [unclear bodycam crosstalk] Face the car. Yeah. So you see right
+       line 95  CLIP COPY – "I woke up this morning to a depleted bank account. My debit card was fraudu
+      line 143  CLIP COPY – "Newly released aerial footage shows Martin County Sheriff deputies followin
+      line 178  CLIP COPY – "This is happening literally all over the United States. Including here in S
+      line 184  -HANG UP THE SECOND "YOUR BANK" SAYS IT'S SENDING SOMEONE FOR YOUR CARD.
+      line 212  CLIP COPY – "May 16th, you get a phone call that appears to be a Wells Fargo. That's cor
+      line 235  CLIP COPY – "…allegedly showed up to cut customers' Wells Fargo cards in half. Police sa
+
+TIER 3  dollar figures and percentages — check every one, and pin each benchmark's scope and period before calling anything CONTRADICTED
+  (5 items)
+      line 143  $3,180
+      line 143  $3,200
+      line 143  $3,180,
+      line 212  $20,000
+      line 214  $20,000
+
+TIER 4  dates and background framing — check if budget remains, else log as UNVERIFIED and say so
+  (0 items)
+
+Any Tier 3 or 4 item you did not fully search must appear in the source log as UNVERIFIED with a note saying the budget ran out — never as a silent omission.
+
