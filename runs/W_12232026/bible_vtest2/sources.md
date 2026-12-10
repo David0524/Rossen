@@ -1,6 +1,6 @@
 # F2 Wed 12/23 -- Caught on Camera Credit Card Scams V3 -- SOURCE LOG
 
-Bible draft: `draft_v3.md` (director round 1 and review round 1 applied) (vTest2: TJ Cooney's 12/9 notes on top of vTest draft_v4; FINAL stage; break after case 2). Facts are from the vTest research packet (F9–F13, F25–F31) and the vTest2 addendum (F33–F43).
+Bible: `draft.md` = draft_v3 plus CLIP COPY for all 7 clips (director round 1 and review round 1 applied) (vTest2: TJ Cooney's 12/9 notes on top of vTest draft_v4; FINAL stage; break after case 2). Facts are from the vTest research packet (F9–F13, F25–F31) and the vTest2 addendum (F33–F43).
 
 ## CLAIMS
 | Claim | Status | Source | Scope |
@@ -53,7 +53,11 @@ Bible draft: `draft_v3.md` (director round 1 and review round 1 applied) (vTest2
 | 7 | HORIZONTAL | charge report: the chip | https://www.youtube.com/watch?v=6l5tMMJzKb8 | 0:45 - 1:07 // 1:24 - 1:47 // 2:08 - 2:22 · RUNS 0:55 | vTest v1 transcript, not re-checked. Blur the victim's name ~1:28. CLIP COPY pending |
 
 ## NEEDS A HUMAN
-- CLIP COPY for clips 1, 2, 4, 6 and 7 is `[PENDING]`. The director sends it once YouTube transcripts can be pulled.
+- CLIP COPY: clips 2, 4, 6 and 7 are Whisper transcripts of the stations' own copies (same packages, timing matched to the YouTube out-points within about 0.2 s). Clip 1 is from FOX 13's YouTube captions only (medium confidence: the store is written as "Lowe's", and the first in-point may land one phrase later). Clips 3 and 5 are from TJ's transcripts. Suspect names are written as [suspect's name].
+- Clip 4: the 0:33 in-point lands partway through "Newly". Open the cut about half a second early.
+- Clip 7: the 0:45 in-point lands right after the charged woman's name. Check that the name and mugshot are off screen, or blur them.
+- Clip 5: check the background for rideshare app logos.
+- RUNS for clips 1, 4, 6 and 7 are 2–4 s shorter than their windows add up to. Re-time them in the edit.
 - Check every clip's in and out against the video before air. Clips 3 and 5 are from TJ's transcripts; the rest are from vTest v1's transcripts.
 - Clip 3 is a TikTok, so it's a manual pull (TikTok refuses requests from this container). TJ has the file.
 - Clip 1: cover FOX 13's ICE lower third (red cue in the bible).

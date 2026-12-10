@@ -37,3 +37,11 @@ Bible: `bible/F2 Wed 12_23 -- Caught on Camera Credit Card Scams.docx`, plus its
 - Drive, in folder 12/23 → Test (https://drive.google.com/drive/folders/15Sp4bDaJ-h2B957XDoGm4_oKpFdoGn1Q): Doc https://docs.google.com/document/d/1NfKCqPmmV8_aNklbAyfHctZHMecZboHCaEoTurZFDmQ/edit (v4, tease without cold open; the first upload was trashed) and SOURCE LOG https://docs.google.com/document/d/1cEzGjdo8jXFf8QGofATcJTwZqolefG2Tbk9LmGLPCZA/edit. The Doc has no JEFF notes (the .docx does).
 - [ ] Case 6 JEFF note: the reviewer says FOX 26 names the doorbell man as one of the charged woman's two victims. Check, and update the note if so.
 - [ ] Re-check the windows for clips 1, 3, 4, 7 and 8 against the video; clip 6's out before the names.
+
+## V3 (12/10) — TJ's 12/9 notes applied; latest version
+- Built in `bible_vtest2/` (draft.md = draft_v3 + CLIP COPY for all 7 clips). Saved in the main 12/23 folder, not Test.
+  - Bible Doc: https://docs.google.com/document/d/1_tStdQfuQa88kIxj9hxdcWn05jhLkAp5ysDBPSZUm4Q/edit
+  - Source log: https://docs.google.com/document/d/1kTc4y1YK7B3pV50ZUwy6QlvASvk7IG9TUhOMbEnh9kI/edit
+- Air order: Lowe's → gas-pump TikTok → break (~33%) → Martin County → rideshare courier → Houston → close.
+- Producer checks: clip 7 name/mugshot at the in-point; clip 5 app logos; clip 4 in-point 0.5 s early; RUNS for clips 1/4/6/7 run 2–4 s short; clip 1 CLIP COPY is from captions only; 1,013 body words with 7 clips.
+- F26 corrected: FOX 26 names the doorbell man as one of the charged woman's two alleged victims.
