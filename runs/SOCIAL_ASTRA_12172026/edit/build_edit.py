@@ -144,6 +144,11 @@ def clip_chain(seg, boxw, boxh, pre):
     """Filter chain turning input 0 into a boxw x boxh panel labelled [panel]."""
     c = seg["clip"]
     base = f"[0:v]{pre}fps={FPS},setpts=PTS-STARTPTS"
+    if c == "lie" and not seg.get("nat"):
+        # Jeff is talking: blur the clip's own hearing subtitles so they don't
+        # compete with his captions (producer call 12/17).
+        base += (",split[sm][sb];[sb]crop=890:82:24:503,boxblur=luma_radius=30:luma_power=6:chroma_radius=18:chroma_power=6[sbl];"
+                 "[sm][sbl]overlay=24:503")
     if c == "lie" and seg["layout"] == "CLIP":
         # Full screen: stack the program panel over the face cam + voice meter.
         return (base + ",split[la][lb];"
@@ -226,7 +231,7 @@ SOFT = {"a", "an", "the", "into", "on", "my", "your", "of", "to", "in", "for", "
 
 
 def chunks(text):
-    """TikTok-style chunks: 1-3 words, breaking at punctuation."""
+    """TikTok-style chunks: 2-4 words, breaking at punctuation. No lone words."""
     toks = text.split()
     out, cur = [], []
     for tok in toks:
@@ -237,7 +242,43 @@ def chunks(text):
             out.append(cur); cur = []
     if cur:
         out.append(cur)
-    return out
+    # Fold one-word chunks into a neighbour (previous if it has room, else next).
+    merged = []
+    for c in out:
+        if len(c) == 1 and merged and len(merged[-1]) <= 3:
+            merged[-1] = merged[-1] + c
+        else:
+            merged.append(c)
+    final = []
+    for i, c in enumerate(merged):
+        if len(c) == 1 and i + 1 < len(merged):
+            merged[i + 1] = c + merged[i + 1]
+        else:
+            final.append(c)
+    return final
+
+
+MIN_CAP = 0.6   # seconds a caption stays up, at least
+
+
+def chunk_times(cs, speak):
+    """Durations proportional to length, but never under MIN_CAP."""
+    w = [len(" ".join(c)) + 4 for c in cs]
+    d = [speak * x / sum(w) for x in w]
+    for _ in range(5):
+        short = [i for i, x in enumerate(d) if x < MIN_CAP]
+        if not short:
+            break
+        need = sum(MIN_CAP - d[i] for i in short)
+        pool = [i for i in range(len(d)) if i not in short]
+        give = sum(d[i] - MIN_CAP for i in pool)
+        if give <= 0:
+            break
+        for i in short:
+            d[i] = MIN_CAP
+        for i in pool:
+            d[i] -= need * (d[i] - MIN_CAP) / give
+    return d
 
 
 def ass_words(chunk):
@@ -276,10 +317,10 @@ def captions(timeline):
             continue
         cs = chunks(seg["text"])
         speak = dur - PAD - seg.get("hold", 0)
-        total = sum(len(" ".join(c)) for c in cs)
+        ds = chunk_times(cs, speak)
+        ds[-1] += PAD          # last caption stays up through the breath
         t = start
-        for c in cs:
-            d = speak * len(" ".join(c)) / total
+        for c, d in zip(cs, ds):
             ass.append(f"Dialogue: 0,{ts_ass(t)},{ts_ass(t + d)},Cap,,0,0,0,,{{\\pos(540,{y})}}{pop}{ass_words(c)}")
             n += 1; srt += [str(n), f"{ts_srt(t)} --> {ts_srt(t + d)}", " ".join(c).upper(), ""]
             t += d
