@@ -238,18 +238,24 @@ def ts_srt(t):
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)):03d}"
 
 
-SOFT = {"a", "an", "the", "into", "on", "my", "your", "of", "to", "in", "for", "who", "and", "it", "his", "what", "you"}
+SOFT = {"a", "an", "the", "into", "on", "my", "your", "of", "to", "in", "for", "who", "and", "it", "his", "what", "you", "like"}
+# Never split these pairs across two captions.
+KEEP = {("video", "call"), ("face", "id"), ("hang", "up"), ("first", "guess"), ("the", "code"), ("figured", "out")}
 
 
 def chunks(text):
     """TikTok-style chunks: 2-4 words, breaking at punctuation. No lone words."""
     toks = text.split()
     out, cur = [], []
-    for tok in toks:
+    norm = [re.sub(r"[^\w]", "", t).lower() for t in toks]
+    for i, tok in enumerate(toks):
         cur.append(tok)
         punct = re.search(r"[.,?!…:]$|—$", tok)
         weak = tok.lower() in SOFT
-        if punct or (len(cur) >= 3 and not weak) or len(cur) == 4:
+        glued = i + 1 < len(toks) and (norm[i], norm[i + 1]) in KEEP
+        if glued and not punct:
+            continue
+        if punct or (len(cur) >= 3 and not weak) or len(cur) >= 4:
             out.append(cur); cur = []
     if cur:
         out.append(cur)
