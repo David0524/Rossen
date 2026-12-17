@@ -1,6 +1,6 @@
 # Clips: Astra social video (downloaded 12/17/2026)
 
-Files are in `clips/` (not committed to git because of size, about 115 MB). Credit each creator on screen. These are other people's posts: get permission or rely on a fair-use call before posting.
+Files are in `clips/` (committed, about 115 MB). Credit each creator on screen. These are other people's posts: get permission or rely on a fair-use call before posting.
 
 | # | File | Use | Creator / post | Posted | Length | Format | Notes |
 |---|---|---|---|---|---|---|---|
