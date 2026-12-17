@@ -31,7 +31,7 @@ The still of Jeff is a **placeholder** for his selfie video (full frame, or the 
 11. Did you catch that? It's reading his face and voice for STRESS.
 12. Now picture a SCAMMER reading YOU like that on a video call.
 13. If a caller pushes the second you hesitate? HANG UP.
-14. Send this to someone who FaceTimes every day.
+14. Send this to someone you love.
 
 **Notes for Jeff:**
 - **"First guess"** is true of the clip shown (video 1 of DesignArena's 5-video test). Other videos took more guesses, and one missed. Don't say it always gets it on the first try.
@@ -57,6 +57,6 @@ The still of Jeff is a **placeholder** for his selfie video (full frame, or the 
 | 0:43.47 | CLIP | Lie detector 12.2s | Did you catch that? It's reading his face and voice for STRESS. | 0.2s dissolve |
 | 0:48.10 | SPLIT | Lie detector 21.5s | Now picture a SCAMMER reading YOU like that on a video call. | 0.2s dissolve |
 | 0:52.73 | JEFF | Jeff | If a caller pushes the second you hesitate? HANG UP. | cut |
-| 0:56.40 | JEFF | Jeff | Send this to someone who FaceTimes every day. |  |
+| 0:56.40 | JEFF | Jeff | Send this to someone you love. |  |
 
 **For the editor:** Shoot Jeff, lay in his take, and slide the cuts to it. The green reveal at about 0:15 should land on "THERE it is." Clip audio is muted everywhere except the Altman section. For clearance: get permission or a fair-use call on all three creators' clips, and note the camera-cover clip includes Rick Astley's music video unblurred. To rebuild the cut, run `python3 edit/build_edit.py`, then `python3 edit/make_doc.py`.

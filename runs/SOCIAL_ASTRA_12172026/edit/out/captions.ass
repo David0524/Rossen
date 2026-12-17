@@ -2,6 +2,7 @@
 ScriptType: v4.00+
 PlayResX: 1080
 PlayResY: 1920
+WrapStyle: 2
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
@@ -11,32 +12,39 @@ Style: Who,Inter Black,40,&H0000D2FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.97,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DO {\c&H00D2FF&}NOT{\c&HFFFFFF&} UNLOCK
-Dialogue: 0,0:00:00.97,0:00:02.34,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR PHONE ON CAMERA
-Dialogue: 0,0:00:02.34,0:00:04.00,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}UNTIL YOU SEE THIS.
-Dialogue: 0,0:00:04.00,0:00:05.01,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS IS CHATGPT'S
-Dialogue: 0,0:00:05.01,0:00:05.68,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NEW MODEL.
-Dialogue: 0,0:00:05.68,0:00:07.33,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT WATCHES {\c&H00D2FF&}AND{\c&HFFFFFF&} LISTENS.
-Dialogue: 0,0:00:07.33,0:00:08.47,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TESTERS HID THE SCREEN
-Dialogue: 0,0:00:08.47,0:00:09.40,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND FILMED PEOPLE
-Dialogue: 0,0:00:09.40,0:00:10.67,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}UNLOCKING PHONES.
-Dialogue: 0,0:00:10.67,0:00:12.23,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WATCH. IT TRACKS THE HAND...
-Dialogue: 0,0:00:12.23,0:00:13.70,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVERY SINGLE TAP...
-Dialogue: 0,0:00:14.60,0:00:15.71,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND {\c&H00D2FF&}THERE{\c&HFFFFFF&} IT IS.
-Dialogue: 0,0:00:15.71,0:00:17.03,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT CRACKED THE CODE.
-Dialogue: 0,0:00:17.03,0:00:18.27,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FIRST GUESS.
-Dialogue: 0,0:00:18.27,0:00:19.49,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}JUST FROM WATCHING
-Dialogue: 0,0:00:19.49,0:00:20.10,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A HAND.
+Dialogue: 0,0:00:00.00,0:00:00.93,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DO {\c&H00D2FF&}NOT{\c&HFFFFFF&} UNLOCK
+Dialogue: 0,0:00:00.93,0:00:01.69,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR PHONE
+Dialogue: 0,0:00:01.69,0:00:02.40,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON CAMERA
+Dialogue: 0,0:00:02.40,0:00:04.00,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}UNTIL YOU SEE THIS.
+Dialogue: 0,0:00:04.00,0:00:04.96,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THIS IS CHATGPT'S
+Dialogue: 0,0:00:04.96,0:00:05.61,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NEW MODEL.
+Dialogue: 0,0:00:05.61,0:00:06.25,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT WATCHES
+Dialogue: 0,0:00:06.25,0:00:07.33,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}{\c&H00D2FF&}AND{\c&HFFFFFF&} LISTENS.
+Dialogue: 0,0:00:07.33,0:00:07.96,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}TESTERS HID
+Dialogue: 0,0:00:07.96,0:00:08.56,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE SCREEN
+Dialogue: 0,0:00:08.56,0:00:09.44,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND FILMED PEOPLE
+Dialogue: 0,0:00:09.44,0:00:10.67,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}UNLOCKING PHONES.
+Dialogue: 0,0:00:10.67,0:00:11.59,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WATCH. IT TRACKS
+Dialogue: 0,0:00:11.59,0:00:12.29,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE HAND...
+Dialogue: 0,0:00:12.29,0:00:13.70,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}EVERY SINGLE TAP...
+Dialogue: 0,0:00:14.60,0:00:15.65,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND {\c&H00D2FF&}THERE{\c&HFFFFFF&} IT IS.
+Dialogue: 0,0:00:15.65,0:00:16.39,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT CRACKED
+Dialogue: 0,0:00:16.39,0:00:17.07,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE CODE.
+Dialogue: 0,0:00:17.07,0:00:18.27,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FIRST GUESS.
+Dialogue: 0,0:00:18.27,0:00:18.99,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}JUST FROM
+Dialogue: 0,0:00:18.99,0:00:20.10,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WATCHING A HAND.
 Dialogue: 0,0:00:20.10,0:00:21.04,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SO IN PUBLIC?
 Dialogue: 0,0:00:21.04,0:00:22.28,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}USE {\c&H00D2FF&}FACE{\c&HFFFFFF&} {\c&H00D2FF&}ID.{\c&HFFFFFF&}
-Dialogue: 0,0:00:22.53,0:00:23.93,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THINK COVERING YOUR {\c&H00D2FF&}WEBCAM{\c&HFFFFFF&}
-Dialogue: 0,0:00:23.93,0:00:24.82,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}KEEPS YOU SAFE?
-Dialogue: 0,0:00:24.82,0:00:25.87,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WATCH THIS.
-Dialogue: 0,0:00:25.87,0:00:26.84,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE TAPED PAPER
-Dialogue: 0,0:00:26.84,0:00:27.91,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OVER HIS CAMERA.
-Dialogue: 0,0:00:27.91,0:00:29.20,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00D2FF&}STILL{\c&HFFFFFF&} FIGURED OUT
-Dialogue: 0,0:00:29.20,0:00:30.55,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHAT HE WAS WATCHING.
-Dialogue: 0,0:00:30.55,0:00:31.87,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FROM THE {\c&H00D2FF&}GLOW.{\c&HFFFFFF&}
+Dialogue: 0,0:00:22.53,0:00:23.33,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THINK COVERING
+Dialogue: 0,0:00:23.33,0:00:24.00,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOUR {\c&H00D2FF&}WEBCAM{\c&HFFFFFF&}
+Dialogue: 0,0:00:24.00,0:00:24.85,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}KEEPS YOU SAFE?
+Dialogue: 0,0:00:24.85,0:00:25.87,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WATCH THIS.
+Dialogue: 0,0:00:25.87,0:00:26.80,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HE TAPED PAPER
+Dialogue: 0,0:00:26.80,0:00:27.85,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}OVER HIS CAMERA.
+Dialogue: 0,0:00:27.85,0:00:29.09,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT {\c&H00D2FF&}STILL{\c&HFFFFFF&} FIGURED OUT
+Dialogue: 0,0:00:29.09,0:00:29.69,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHAT HE
+Dialogue: 0,0:00:29.69,0:00:30.58,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WAS WATCHING.
+Dialogue: 0,0:00:30.58,0:00:31.87,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FROM THE {\c&H00D2FF&}GLOW.{\c&HFFFFFF&}
 Dialogue: 0,0:00:32.47,0:00:33.33,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}BUT THIS NEXT
 Dialogue: 0,0:00:33.33,0:00:34.25,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ONE'S SCARIER.
 Dialogue: 0,0:00:34.25,0:00:35.47,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT READS {\c&H00D2FF&}YOU.{\c&HFFFFFF&}
@@ -50,15 +58,18 @@ Dialogue: 1,0:00:39.47,0:00:40.97,Who,,0,0,0,,{\pos(540,1545)}ALTMAN
 Dialogue: 1,0:00:39.47,0:00:40.97,Nat,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I HAVE NO EQUITY IN OPENAI.
 Dialogue: 1,0:00:41.37,0:00:43.47,Who,,0,0,0,,{\pos(540,1545)}SLOW-MO REPLAY
 Dialogue: 1,0:00:41.37,0:00:43.47,Nat,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I MAKE…  NO.
-Dialogue: 0,0:00:43.47,0:00:44.72,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DID YOU CATCH THAT?
-Dialogue: 0,0:00:44.72,0:00:46.09,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S READING HIS FACE
-Dialogue: 0,0:00:46.09,0:00:47.80,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND VOICE FOR {\c&H00D2FF&}STRESS.{\c&HFFFFFF&}
-Dialogue: 0,0:00:48.10,0:00:49.52,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOW PICTURE A {\c&H00D2FF&}SCAMMER{\c&HFFFFFF&}
-Dialogue: 0,0:00:49.52,0:00:50.95,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}READING {\c&H00D2FF&}YOU{\c&HFFFFFF&} LIKE THAT
-Dialogue: 0,0:00:50.95,0:00:52.43,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON A VIDEO CALL.
-Dialogue: 0,0:00:52.73,0:00:53.50,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IF A CALLER
-Dialogue: 0,0:00:53.50,0:00:54.57,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PUSHES THE SECOND
+Dialogue: 0,0:00:43.47,0:00:44.07,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DID YOU
+Dialogue: 0,0:00:44.07,0:00:44.82,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CATCH THAT?
+Dialogue: 0,0:00:44.82,0:00:45.61,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S READING
+Dialogue: 0,0:00:45.61,0:00:46.70,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}HIS FACE AND VOICE
+Dialogue: 0,0:00:46.70,0:00:47.80,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}FOR {\c&H00D2FF&}STRESS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.10,0:00:48.92,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOW PICTURE
+Dialogue: 0,0:00:48.92,0:00:50.06,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H00D2FF&}SCAMMER{\c&HFFFFFF&} READING
+Dialogue: 0,0:00:50.06,0:00:50.99,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}{\c&H00D2FF&}YOU{\c&HFFFFFF&} LIKE THAT
+Dialogue: 0,0:00:50.99,0:00:52.43,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON A VIDEO CALL.
+Dialogue: 0,0:00:52.73,0:00:53.86,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IF A CALLER PUSHES
+Dialogue: 0,0:00:53.86,0:00:54.57,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THE SECOND
 Dialogue: 0,0:00:54.57,0:00:55.44,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU HESITATE?
 Dialogue: 0,0:00:55.44,0:00:56.40,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}{\c&H00D2FF&}HANG{\c&HFFFFFF&} {\c&H00D2FF&}UP.{\c&HFFFFFF&}
-Dialogue: 0,0:00:56.40,0:00:57.62,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SEND THIS TO SOMEONE
-Dialogue: 0,0:00:57.62,0:00:59.40,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WHO FACETIMES EVERY DAY.
+Dialogue: 0,0:00:56.40,0:00:57.27,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SEND THIS TO
+Dialogue: 0,0:00:57.27,0:00:58.77,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}SOMEONE YOU LOVE.

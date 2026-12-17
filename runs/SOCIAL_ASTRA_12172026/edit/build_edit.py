@@ -61,7 +61,7 @@ SEGMENTS = [
     dict(id=13, layout="JEFF",
          text="If a caller pushes the second you hesitate? HANG UP."),
     dict(id=14, layout="JEFF", hold=0.2,
-         text="Send this to someone who FaceTimes every day."),
+         text="Send this to someone you love."),
 ]
 
 TARGET = 60.0   # exact running time; the last segment's hold absorbs the difference
@@ -238,41 +238,106 @@ def ts_srt(t):
     return f"{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)):03d}"
 
 
-SOFT = {"a", "an", "the", "into", "on", "my", "your", "of", "to", "in", "for", "who", "and", "it", "his", "what", "you", "like"}
+SOFT = {"until", "a", "an", "the", "into", "on", "my", "your", "of", "to", "in", "for", "who", "and", "it", "his", "what", "you", "like"}
 # Never split these pairs across two captions.
 KEEP = {("video", "call"), ("face", "id"), ("hang", "up"), ("first", "guess"), ("the", "code"), ("figured", "out")}
 
 
-def chunks(text):
-    """TikTok-style chunks: 2-4 words, breaking at punctuation. No lone words."""
-    toks = text.split()
-    out, cur = [], []
-    norm = [re.sub(r"[^\w]", "", t).lower() for t in toks]
-    for i, tok in enumerate(toks):
-        cur.append(tok)
-        punct = re.search(r"[.,?!…:]$|—$", tok)
-        weak = tok.lower() in SOFT
-        glued = i + 1 < len(toks) and (norm[i], norm[i + 1]) in KEEP
-        if glued and not punct:
+PUNCT = re.compile(r"[.,?!…:]$|—$")
+
+
+def _splits(n):
+    """All ways to cut n words into consecutive non-empty runs."""
+    if n == 0:
+        yield []
+        return
+    for k in range(1, n + 1):
+        for rest in _splits(n - k):
+            yield [k] + rest
+
+
+def _best_lines(words):
+    """Fewest one-line captions for one sentence, then: no lone words, no weak
+    word at a line end, no split KEEP pair, most even widths."""
+    norm = [re.sub(r"[^\w]", "", t).lower() for t in words]
+    best = None
+    for cut in _splits(len(words)):
+        lines, i, ok, pen = [], 0, True, 0
+        for k in cut:
+            ln = words[i:i + k]
+            if len(ln) > 4 or (len(ln) > 1 and cap_width(ln) > MAX_CAP_W):
+                ok = False; break
+            j = i + k
+            if j < len(words) and (norm[j - 1], norm[j]) in KEEP:
+                pen += 10
+            if j < len(words) and words[j - 1].lower() in SOFT:
+                pen += 2
+            if k == 1 and len(words) > 1:
+                pen += 5
+            lines.append(ln); i = j
+        if not ok:
             continue
-        if punct or (len(cur) >= 3 and not weak) or len(cur) >= 4:
-            out.append(cur); cur = []
+        score = (len(lines), pen, max(cap_width(l) for l in lines))
+        if best is None or score < best[0]:
+            best = (score, lines)
+    return best[1]
+
+
+def chunks(text):
+    """TikTok-style captions: one line each at full size (never wraps), broken at
+    sentence/phrase punctuation, balanced by measured width. A one-word phrase
+    joins a neighbour when the pair still fits on one line."""
+    toks, sents, cur = text.split(), [], []
+    for t in toks:
+        cur.append(t)
+        if PUNCT.search(t):
+            sents.append(cur); cur = []
     if cur:
-        out.append(cur)
-    # Fold one-word chunks into a neighbour (previous if it has room, else next).
-    merged = []
-    for c in out:
-        if len(c) == 1 and merged and len(merged[-1]) <= 3:
-            merged[-1] = merged[-1] + c
-        else:
-            merged.append(c)
-    final = []
-    for i, c in enumerate(merged):
-        if len(c) == 1 and i + 1 < len(merged):
-            merged[i + 1] = c + merged[i + 1]
-        else:
-            final.append(c)
-    return final
+        sents.append(cur)
+    out = []
+    for snt in sents:
+        out += _best_lines(snt)
+    changed = True
+    while changed:
+        changed = False
+        for k, c in enumerate(out):
+            if len(c) != 1 or len(out) == 1:
+                continue
+            opts = []
+            if k > 0 and cap_width(out[k - 1] + c) <= MAX_CAP_W:
+                opts.append((cap_width(out[k - 1] + c), k - 1))
+            if k + 1 < len(out) and cap_width(c + out[k + 1]) <= MAX_CAP_W:
+                opts.append((cap_width(c + out[k + 1]), k + 1))
+            if opts:
+                j = min(opts)[1]
+                out[j] = out[j] + c if j < k else c + out[j]
+                del out[k]; changed = True; break
+    return out
+
+
+CAP_FONT = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 92)
+LIBASS_SCALE = 0.90   # libass draws an ASS size-92 font ~90% as wide as PIL size 92 (measured on a frame)
+MAX_CAP_W = 940       # px; frame is 1080 with 60px margins and a 7px outline
+
+
+def cap_width(c):
+    return CAP_FONT.getlength(" ".join(c).upper()) * LIBASS_SCALE
+
+
+def fit(c):
+    if cap_width(c) <= MAX_CAP_W or len(c) < 2:
+        return [c]
+    norm = [re.sub(r"[^\w]", "", t).lower() for t in c]
+    best = None
+    for k in range(1, len(c)):
+        if (norm[k - 1], norm[k]) in KEEP:
+            continue
+        lone = (k == 1) + (len(c) - k == 1)          # avoid one-word captions
+        score = (lone, max(cap_width(c[:k]), cap_width(c[k:])))
+        if best is None or score < best[0]:
+            best = (score, k)
+    k = best[1]
+    return fit(c[:k]) + fit(c[k:])
 
 
 MIN_CAP = 0.6   # seconds a caption stays up, at least
@@ -312,7 +377,7 @@ CAPTION_Y = {"JEFF": 1340, "SPLIT": 960, "CLIP": 1640}
 
 
 def captions(timeline):
-    ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "",
+    ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 2", "",
            "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, "
            "Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, "
