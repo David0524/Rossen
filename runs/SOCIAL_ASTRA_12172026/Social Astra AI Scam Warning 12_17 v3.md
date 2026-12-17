@@ -108,3 +108,26 @@ Each entry gives what was shown, the scam angle for a 55+ viewer, and how solid 
 Astra is OpenAI's GPT-6.3 Astra, released Dec. 11 for paid ChatGPT plans. It takes in sound and motion in video directly, rather than converting video to a transcript and still frames. ([Unite.AI](https://www.unite.ai/openai-launches-gpt-6-3-astra-with-native-audio-and-video-perception/)) Arena.ai reported it scored **lower on alignment** than the previous version (81.4 vs. 85.2) even as capability jumped. ([Arena.ai](https://x.com/arena/status/2132576183242183067))
 
 **Overall caveat:** Every example above is a social-media test, mostly from Dec. 12–16. None has been independently verified, and OpenAI hasn't commented on any of them. Use on-screen attribution ("one tester," "in one test") and show the actual posts.
+
+---
+
+## Added 12/17: less-viral picks that fit the scam angle
+
+**A. The "lie detector" (top pick: it fits phone and video-call scams)**
+- **Shown:** Developer @HoodieFade_ built a "lie detector" on Astra. It flags pauses, changes in voice pitch and facial expressions. He ran it on interviews with Sam Altman (flagged a pause and pitch change on a money question) and Dario Amodei (flagged a pitch rise). Others shared prompts for adding a live "analysis meter" on top of the video.
+  - [Hoodie (Altman)](https://x.com/HoodieFade_/status/2131672469563965539) · [Hoodie (Amodei)](https://x.com/HoodieFade_/status/2132812007896174781) · [宝玉 (prompt)](https://x.com/dotey/status/2131604945707397377) · [OpenAI: "connect a shift in someone's tone… to what's happening on screen"](https://x.com/OpenAI/status/2131478217202823298)
+- **Scam angle:** It doesn't need to catch lies. It needs to catch **doubt**. A scammer who records a call, or has you on FaceTime, can have AI flag the exact moment your voice wavers or you pause, the "wait, is this real?" moment, and coach them to push harder right there.
+- **Strength:** Unproven as a lie detector (no blind tests, and critics note nerves or ADHD look the same). Reading tone is the official capability, so frame it as "reads your hesitation," not "detects lies."
+- **Script beat (about 10 sec):** "One developer turned it into a lie detector. It watches for pauses, a change in your voice, a flicker on your face. Now picture a scammer using that on a FaceTime call to see the exact moment you start to doubt them."
+
+**B. A covered webcam still leaked the screen** (Tier 2 above, and an even better fit here)
+- **Scam angle:** A "tech support" caller tells you it's fine to leave the camera on because it's covered. It isn't. The glow of your screen gives away what's on it.
+
+**C. Passwords in your eyes? Disputed**
+- [Yev Marusenko](https://x.com/DoctorYev/status/2132540568379220366) posted Astra reading a screen from eye reflections. A community note says the text on screen was about 100-point type, and the poster disputes the note. **Don't use it as proof.**
+
+**D. Sorting out crosstalk**
+- [Kai @hqmank](https://x.com/hqmank/status/2131993802176876843) gave it a five-person roundtable where people talked over each other, and it tracked who said what. **Scam angle:** Your conversation at the bank counter or pharmacy, picked up in the background of someone else's video, can be pulled out and attributed to you. It's a weaker link.
+
+**E. Finding where a video was shot: weak**
+- [Shant](https://x.com/shantbuilds/status/2132949620452147616) used Astra on an unidentified 1906 street film and got "70% confidence, Chennai." That's not proof it can place your vacation video. Skip it.
