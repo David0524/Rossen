@@ -7,7 +7,7 @@ Files in `edit/out/`:
 - `astra_rough_cut_CLEAN.mp4`: the same edit with no captions.
 - `captions.srt` / `captions.ass`: caption files to import and re-time to Jeff's take.
 
-Every blue dot screen with the Rossen logo is a **placeholder for Jeff**.
+The still of Jeff is a **placeholder** for his selfie video (full frame, or the bottom half on split screens).
 
 ## Structure
 - **Passcodes:** Jeff sets it up, cues the clip ("Watch."), narrates the hand tracking, and calls the green reveal on the beat ("And THERE it is… First guess."). Then the button and the tip, on camera: "Just from watching a hand. So in public? Use FACE ID." The tracking shot runs straight into the reveal as one continuous shot.

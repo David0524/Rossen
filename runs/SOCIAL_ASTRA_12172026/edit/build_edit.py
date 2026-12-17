@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the vertical rough cut for the Astra social video.
 
-Jeff's on-camera parts are placeholders: a blue dot screen with the Rossen logo.
+Jeff's on-camera parts are placeholders: a still of Jeff (assets/jeff_placeholder.jpg).
 Run with no arguments. Output goes to ./out/.
 Timing assumes Jeff reads at about 190 words a minute (the measured pace in
 rossen-voice.md). The editor re-times everything to his real take.
@@ -126,6 +126,17 @@ def placeholder(w, h, path, logo_w, label):
     d.rounded_rectangle((x0 - 22, y0 - 12, x0 + tw + 22, y0 + 48), 12, fill=BLUE)
     d.text((x0, y0), label, font=f, fill="white")
     bg.save(path)
+
+
+def jeff_still(w, h, path, focus_y=0.47):
+    """Jeff placeholder from a selfie still; crops toward his face (focus_y = face
+    centre as a fraction of the photo's height)."""
+    im = Image.open(os.path.join(HERE, "assets", "jeff_placeholder.jpg")).convert("RGB")
+    sc = max(w / im.width, h / im.height)
+    im = im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS)
+    left = (im.width - w) // 2
+    top = min(max(round(im.height * focus_y - h / 2), 0), im.height - h)
+    im.crop((left, top, left + w, top + h)).save(path)
 
 
 # ------------------------------------------------------------- video parts
@@ -370,8 +381,8 @@ def assemble(timeline, out):
 
 def main():
     os.makedirs(TMP, exist_ok=True)
-    placeholder(W, H, os.path.join(OUT, "jeff_full.png"), 640, "JEFF ON CAMERA (SELFIE)")
-    placeholder(W, H // 2, os.path.join(OUT, "jeff_half.png"), 430, "JEFF ON CAMERA")
+    jeff_still(W, H, os.path.join(OUT, "jeff_full.png"))
+    jeff_still(W, H // 2, os.path.join(OUT, "jeff_half.png"), focus_y=0.40)
     fix_durations()
     for a, b in zip(SEGMENTS, SEGMENTS[1:]):
         a["_extra"] = transition(a, b)[1]
