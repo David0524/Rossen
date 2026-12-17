@@ -25,20 +25,25 @@ BLUE = (30, 87, 197)
 # CAPS words in text are highlighted yellow in the captions.
 SEGMENTS = [
     # hold = extra seconds with no talking, so the picture can land.
-    dict(id=1, layout="SPLIT", clip="pw", src_in=1.6, src_max=5.2, hold=0.3,
+    # --- Example 1: passcodes. Setup, cue, narrate the clip, call the result, tip.
+    dict(id=1, layout="JEFF",
          text="Do NOT unlock your phone on camera until you see this."),
-    dict(id=2, layout="SPLIT", clip="pw", src_in=10.6,
-         text="It guessed passcodes... without SEEING the screen."),
-    dict(id=3, layout="JEFF",
+    dict(id=2, layout="JEFF",
          text="This is ChatGPT's new model. It watches AND listens."),
-    dict(id=4, layout="CLIP", clip="pw", src_in=22.6, src_max=27.4, hold=0.9,
-         text="Testers hid the screen. Watch this."),
+    dict(id=3, layout="SPLIT", clip="pw", src_in=10.6,
+         text="Testers hid the screen and filmed people unlocking phones."),
+    dict(id=4, layout="CLIP", clip="pw", src_in=0.0, hold=0.9,
+         text="Watch. It tracks the hand... every single tap..."),
+    dict(id=5, layout="CLIP", clip="pw", src_in=3.9, src_max=5.0,
+         text="And THERE it is. It cracked the code. First guess."),
     dict(id=6, layout="JEFF", hold=0.25,
-         text="In public? Use FACE ID."),
+         text="Just from watching a hand. So in public? Use FACE ID."),
+    # --- Example 2: covered webcam.
     dict(id=7, layout="JEFF",
          text="Think covering your WEBCAM keeps you safe? Watch this."),
-    dict(id=8, layout="SPLIT", clip="cam", src_in=2.5, hold=0.8,
+    dict(id=8, layout="SPLIT", clip="cam", src_in=2.5, hold=0.6,
          text="He taped paper over his camera. It STILL figured out what he was watching. From the GLOW."),
+    # --- Example 3: lie detector.
     dict(id=9, layout="JEFF", hold=0.2,
          text="But this next one's scarier. It reads YOU."),
     dict(id=10, layout="CLIP", clip="lie", src_in=4.4, nat=7.8,
@@ -49,11 +54,12 @@ SEGMENTS = [
                        (5.7, 7.8, "SLOW-MO REPLAY", "I MAKE…  NO.")],
          text=""),
     dict(id=11, layout="CLIP", clip="lie", src_in=12.2, hold=0.3,
-         text="Did you catch that? A developer built a LIE DETECTOR with it. Every pause. Every change in your voice."),
+         text="Did you catch that? A developer built a LIE DETECTOR with it."),
     dict(id=12, layout="SPLIT", clip="lie", src_in=21.5, hold=0.3,
-         text="Now picture a SCAMMER using that on a video call, watching for the second you doubt them."),
+         text="Now picture a SCAMMER using that on you, on a video call."),
+    # --- Close.
     dict(id=13, layout="JEFF",
-         text="So never type a password on camera. And if a caller pushes when you hesitate? HANG UP."),
+         text="If a caller pushes the second you hesitate? HANG UP."),
     dict(id=14, layout="JEFF", hold=0.2,
          text="Send this to someone who FaceTimes every day."),
 ]
@@ -289,6 +295,9 @@ def transition(a, b):
     """(kind, seconds) for the cut from segment a to segment b."""
     if (a["id"], b["id"]) in BOUNDARIES or (a["layout"] == "JEFF" and b["layout"] == "JEFF"):
         return "cut", 0.0
+    if (a.get("clip") and a.get("clip") == b.get("clip") and a["layout"] == b["layout"]
+            and abs(a["src_in"] + duration(a) - b["src_in"]) < 0.15):
+        return "cut", 0.0   # same shot continuing: no dissolve
     return "dissolve", DISSOLVE
 
 
@@ -298,7 +307,7 @@ def assemble(timeline, out):
     for i in range(1, n + 1):
         ins += ["-i", os.path.join(TMP, f"seg{i:02d}.mp4")]
     for i in range(n):
-        fc.append(f"[{i}:v]fps={FPS},settb=1/15360,setpts=PTS-STARTPTS[v{i}]")
+        fc.append(f"[{i}:v]fps={FPS},setsar=1,settb=1/15360,setpts=PTS-STARTPTS[v{i}]")
     prev = "[v0]"
     for k in range(1, n):
         seg_a, start_b = timeline[k - 1][0], timeline[k][1]
