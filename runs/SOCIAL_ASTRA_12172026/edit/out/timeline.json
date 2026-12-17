@@ -1,0 +1,128 @@
+[
+ {
+  "id": 1,
+  "layout": "SPLIT",
+  "clip": "pw",
+  "src_in": 1.6,
+  "start": 0.0,
+  "dur": 4.88,
+  "text": "Do NOT unlock your phone on camera until you see this."
+ },
+ {
+  "id": 2,
+  "layout": "SPLIT",
+  "clip": "pw",
+  "src_in": 10.6,
+  "start": 4.88,
+  "dur": 3.45,
+  "text": "This AI guessed passcodes... without SEEING the screen."
+ },
+ {
+  "id": 3,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 8.33,
+  "dur": 4.95,
+  "text": "It's OpenAI's new Astra. It watches AND listens. Number three scared me."
+ },
+ {
+  "id": 4,
+  "layout": "CLIP",
+  "clip": "pw",
+  "src_in": 22.6,
+  "start": 13.28,
+  "dur": 5.03,
+  "text": "Number one. Testers hid the phone screen. Watch this."
+ },
+ {
+  "id": 5,
+  "layout": "CLIP",
+  "clip": "pw",
+  "src_in": 27.5,
+  "start": 18.31,
+  "dur": 4.6,
+  "text": "It cracked 4 out of 5. 4 OUT OF 5."
+ },
+ {
+  "id": 6,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 22.91,
+  "dur": 2.33,
+  "text": "In public? Use FACE ID."
+ },
+ {
+  "id": 7,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 25.24,
+  "dur": 3.45,
+  "text": "Number two. You cover your WEBCAM? Watch this."
+ },
+ {
+  "id": 8,
+  "layout": "SPLIT",
+  "clip": "cam",
+  "src_in": 2.5,
+  "start": 28.69,
+  "dur": 8.0,
+  "text": "He taped paper over his camera. It STILL figured out what was on his screen. From the GLOW."
+ },
+ {
+  "id": 9,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 36.69,
+  "dur": 2.53,
+  "text": "Number three. This one's CREEPY."
+ },
+ {
+  "id": 10,
+  "layout": "CLIP",
+  "clip": "lie",
+  "src_in": 4.4,
+  "start": 39.22,
+  "dur": 3.8,
+  "text": ""
+ },
+ {
+  "id": 11,
+  "layout": "CLIP",
+  "clip": "lie",
+  "src_in": 10.0,
+  "start": 43.02,
+  "dur": 7.23,
+  "text": "A developer turned it into a LIE DETECTOR. It flags every pause. Every change in your voice."
+ },
+ {
+  "id": 12,
+  "layout": "SPLIT",
+  "clip": "lie",
+  "src_in": 23.0,
+  "start": 50.25,
+  "dur": 4.5,
+  "text": "Now picture a SCAMMER using that on a video call."
+ },
+ {
+  "id": 13,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 54.75,
+  "dur": 6.08,
+  "text": "Never type a password on camera. And if someone pushes when you hesitate? HANG UP."
+ },
+ {
+  "id": 14,
+  "layout": "JEFF",
+  "clip": null,
+  "src_in": null,
+  "start": 60.83,
+  "dur": 3.65,
+  "text": "Send this to someone who FaceTimes every day."
+ }
+]
