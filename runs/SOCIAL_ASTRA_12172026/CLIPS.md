@@ -1,0 +1,11 @@
+# Clips: Astra social video (downloaded 12/17/2026)
+
+Files are in `clips/` (not committed to git because of size, about 115 MB). Credit each creator on screen. These are other people's posts: get permission or rely on a fair-use call before posting.
+
+| # | File | Use | Creator / post | Posted | Length | Format | Notes |
+|---|---|---|---|---|---|---|---|
+| 1 | `password_designarena.mp4` | Password (lead) | Intelligence / DesignArena (@Intelligence_ai), https://x.com/Intelligence_ai/status/2132995321836052915 | 12/16 | 29.8s | 1920×1080 | Results graphics: Astra's 10 guesses next to the real PIN (e.g., 8419 "found on guess 1"). Claim: 4 of 5 videos cracked within 10 tries, screen hidden. |
+| 2 | `typing_trungphan.mp4` | Password (backup: typing by sound) | Reposted by Trung Phan (@TrungTPhan), https://x.com/TrungTPhan/status/2131925071069663676 | 12/13 | 1:42.9 | 1080×1920 vertical | Phone recording of a screen showing the Astra chat working. **Trung Phan is not the original creator**: it's a Reddit user's test. Find and credit the original before use. Long: needs a cut. |
+| 3 | `camera_cover.mp4` | Camera cover | Hanzhi (@trackoor), https://x.com/trackoor/status/2132669826766414203 | 12/15 | 15.0s | 1792×1152, **no audio** | Four-panel layout: webcam covered by paper, original screen, 2×2 reconstruction, original at 2×2. **The "original screen" panel plays Rick Astley's "Never Gonna Give You Up" video**: copyrighted footage inside the clip. Blur or crop that panel, or clear it. Single, unreplicated test. |
+| 4 | `lie_detector_altman.mp4` | Lie detector (lead) | Hoodie (@HoodieFade_), https://x.com/HoodieFade_/status/2131672469563965539 | 12/12 | 28.7s | 1920×1080 | "Scrubber" interface: face-cam tracking, voice pitch meter, stress score, timeline. Source footage is a Senate hearing (Sen. Kennedy asking Altman about money), which is public-record. Not validated as a lie detector. |
+| 5 | `lie_detector_amodei.mp4` | Lie detector (alternate) | Hoodie (@HoodieFade_), https://x.com/HoodieFade_/status/2132812007896174781 | 12/15 | 44.0s | 1920×1080 | Same tool, run on Dario Amodei interview footage (the "10% chance AI kills all humans" question). The source interview's broadcaster owns that footage, so check clearance. |
