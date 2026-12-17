@@ -43,7 +43,7 @@ SEGMENTS = [
          text="Think covering your WEBCAM keeps you safe? Watch this."),
     dict(id=8, layout="SPLIT", clip="cam", src_in=2.5, hold=0.6,
          text="He taped paper over his camera. It STILL figured out what he was watching. From the GLOW."),
-    # --- Example 3: lie detector.
+    # --- Example 3: the stress reader (a developer built it as a "lie detector"; we call it what it measures).
     dict(id=9, layout="JEFF", hold=0.2,
          text="But this next one's scarier. It reads YOU."),
     dict(id=10, layout="CLIP", clip="lie", src_in=4.4, nat=7.8,
@@ -54,9 +54,9 @@ SEGMENTS = [
                        (5.7, 7.8, "SLOW-MO REPLAY", "I MAKE…  NO.")],
          text=""),
     dict(id=11, layout="CLIP", clip="lie", src_in=12.2, hold=0.3,
-         text="Did you catch that? A developer built a LIE DETECTOR with it."),
+         text="Did you catch that? It's reading his face and voice for STRESS."),
     dict(id=12, layout="SPLIT", clip="lie", src_in=21.5, hold=0.3,
-         text="Now picture a SCAMMER using that on you, on a video call."),
+         text="Now picture a SCAMMER reading YOU like that on a video call."),
     # --- Close.
     dict(id=13, layout="JEFF",
          text="If a caller pushes the second you hesitate? HANG UP."),

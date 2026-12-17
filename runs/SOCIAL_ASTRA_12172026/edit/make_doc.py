@@ -18,7 +18,7 @@ L = ["# Astra social video: script and edit plan\n",
      "## Structure",
      "- **Passcodes:** Jeff sets it up, cues the clip (\"Watch.\"), narrates the hand tracking, and calls the green reveal on the beat (\"And THERE it is… First guess.\"). Then the button and the tip, on camera: \"Just from watching a hand. So in public? Use FACE ID.\" The tracking shot runs straight into the reveal as one continuous shot.",
      "- **Covered webcam:** opens on a hard cut to Jeff with the objection line: \"Think covering your WEBCAM keeps you safe? Watch this.\"",
-     "- **Lie detector:** opens on a hard cut to Jeff with the escalation line: \"But this next one's scarier. It reads YOU.\" Then the real sound and the slow-motion replay, and the button: \"Did you catch that?\"",
+     "- **Stress reader:** opens on a hard cut to Jeff with the escalation line: \"But this next one's scarier. It reads YOU.\" Then the real sound and the slow-motion replay, and the button: \"Did you catch that? It's reading his face and voice for STRESS.\" On air we call it a stress reader, not a lie detector, so the viewer is someone being watched for fear and doubt, never someone suspected of lying.",
      "- **Close:** the scam payoff, the tip, and the share request.",
      "- **Transitions:** quick 0.2-second dissolves between clips and Jeff inside each example, and hard cuts between Jeff lines. No whoosh, wipes or tags.\n",
      "## The script\n"]
@@ -28,7 +28,8 @@ for n, d in enumerate(tl, 1):
 L += ["\n**Notes for Jeff:**",
       "- **\"First guess\"** is true of the clip shown (video 1 of DesignArena's 5-video test). Other videos took more guesses, and one missed. Don't say it always gets it on the first try.",
       "- **The webcam test** is one person's post, not repeated by anyone else.",
-      "- **Altman:** The tool flagged him **correcting himself**. Don't say it caught him lying. Nobody has shown it can detect lies, and calling a real person a liar is a legal risk.",
+      "- **Altman:** The tool is reading his stress, and it flagged him **correcting himself**. Don't call it a lie detector or say it caught him lying. The developer markets it that way, but nobody has shown it detects lies, and calling a real person a liar is a legal risk.",
+      "- **Why stress matters:** A scammer doesn't care whether you're lying. He wants to see when you're scared or starting to doubt him, so he knows when to push.",
       "- **The scammer line** is a \"picture this.\" No scammer has been reported using it yet.\n",
       "## Edit plan (as cut)\n",
       "| Time | Layout | Picture (source, in point) | Jeff says | Into next |", "|---|---|---|---|---|"]

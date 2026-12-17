@@ -51,13 +51,13 @@ Dialogue: 1,0:00:39.47,0:00:40.97,Who,,0,0,0,,{\pos(540,1545)}ALTMAN
 Dialogue: 1,0:00:39.47,0:00:40.97,Nat,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I HAVE NO EQUITY IN OPENAI.
 Dialogue: 1,0:00:41.37,0:00:43.47,Who,,0,0,0,,{\pos(540,1545)}SLOW-MO REPLAY
 Dialogue: 1,0:00:41.37,0:00:43.47,Nat,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}I MAKE…  NO.
-Dialogue: 0,0:00:43.47,0:00:44.70,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DID YOU CATCH THAT?
-Dialogue: 0,0:00:44.70,0:00:45.84,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A DEVELOPER BUILT
-Dialogue: 0,0:00:45.84,0:00:46.80,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}A {\c&H00D2FF&}LIE{\c&HFFFFFF&} {\c&H00D2FF&}DETECTOR{\c&HFFFFFF&}
-Dialogue: 0,0:00:46.80,0:00:47.80,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}WITH IT.
-Dialogue: 0,0:00:48.10,0:00:49.59,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOW PICTURE A {\c&H00D2FF&}SCAMMER{\c&HFFFFFF&}
-Dialogue: 0,0:00:49.59,0:00:50.89,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}USING THAT ON YOU,
-Dialogue: 0,0:00:50.89,0:00:52.43,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}ON A VIDEO CALL.
+Dialogue: 0,0:00:43.47,0:00:44.72,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}DID YOU CATCH THAT?
+Dialogue: 0,0:00:44.72,0:00:46.09,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IT'S READING HIS FACE
+Dialogue: 0,0:00:46.09,0:00:47.80,Cap,,0,0,0,,{\pos(540,1640)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}AND VOICE FOR {\c&H00D2FF&}STRESS.{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.10,0:00:49.41,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}NOW PICTURE A {\c&H00D2FF&}SCAMMER{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.41,0:00:50.47,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}READING {\c&H00D2FF&}YOU{\c&HFFFFFF&} LIKE
+Dialogue: 0,0:00:50.47,0:00:51.48,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}THAT ON A VIDEO
+Dialogue: 0,0:00:51.48,0:00:52.43,Cap,,0,0,0,,{\pos(540,960)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}CALL.
 Dialogue: 0,0:00:52.73,0:00:53.50,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}IF A CALLER
 Dialogue: 0,0:00:53.50,0:00:54.57,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}PUSHES THE SECOND
 Dialogue: 0,0:00:54.57,0:00:55.44,Cap,,0,0,0,,{\pos(540,1340)}{\fscx80\fscy80\t(0,90,\fscx100\fscy100)}YOU HESITATE?

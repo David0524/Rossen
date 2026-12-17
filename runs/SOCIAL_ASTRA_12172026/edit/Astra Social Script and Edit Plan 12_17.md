@@ -12,7 +12,7 @@ Every blue dot screen with the Rossen logo is a **placeholder for Jeff**.
 ## Structure
 - **Passcodes:** Jeff sets it up, cues the clip ("Watch."), narrates the hand tracking, and calls the green reveal on the beat ("And THERE it is… First guess."). Then the button and the tip, on camera: "Just from watching a hand. So in public? Use FACE ID." The tracking shot runs straight into the reveal as one continuous shot.
 - **Covered webcam:** opens on a hard cut to Jeff with the objection line: "Think covering your WEBCAM keeps you safe? Watch this."
-- **Lie detector:** opens on a hard cut to Jeff with the escalation line: "But this next one's scarier. It reads YOU." Then the real sound and the slow-motion replay, and the button: "Did you catch that?"
+- **Stress reader:** opens on a hard cut to Jeff with the escalation line: "But this next one's scarier. It reads YOU." Then the real sound and the slow-motion replay, and the button: "Did you catch that? It's reading his face and voice for STRESS." On air we call it a stress reader, not a lie detector, so the viewer is someone being watched for fear and doubt, never someone suspected of lying.
 - **Close:** the scam payoff, the tip, and the share request.
 - **Transitions:** quick 0.2-second dissolves between clips and Jeff inside each example, and hard cuts between Jeff lines. No whoosh, wipes or tags.
 
@@ -28,15 +28,16 @@ Every blue dot screen with the Rossen logo is a **placeholder for Jeff**.
 8. He taped paper over his camera. It STILL figured out what he was watching. From the GLOW.
 9. But this next one's scarier. It reads YOU.
 10. *(NAT SOUND, Senate hearing: KENNEDY "You make a lot of money, do you?" ALTMAN "I make— no. I paid enough for health insurance. I have no equity in OpenAI." Then the tool's slow-motion replay of "I make… no" with its SELF-CORRECTION flag.)*
-11. Did you catch that? A developer built a LIE DETECTOR with it.
-12. Now picture a SCAMMER using that on you, on a video call.
+11. Did you catch that? It's reading his face and voice for STRESS.
+12. Now picture a SCAMMER reading YOU like that on a video call.
 13. If a caller pushes the second you hesitate? HANG UP.
 14. Send this to someone who FaceTimes every day.
 
 **Notes for Jeff:**
 - **"First guess"** is true of the clip shown (video 1 of DesignArena's 5-video test). Other videos took more guesses, and one missed. Don't say it always gets it on the first try.
 - **The webcam test** is one person's post, not repeated by anyone else.
-- **Altman:** The tool flagged him **correcting himself**. Don't say it caught him lying. Nobody has shown it can detect lies, and calling a real person a liar is a legal risk.
+- **Altman:** The tool is reading his stress, and it flagged him **correcting himself**. Don't call it a lie detector or say it caught him lying. The developer markets it that way, but nobody has shown it detects lies, and calling a real person a liar is a legal risk.
+- **Why stress matters:** A scammer doesn't care whether you're lying. He wants to see when you're scared or starting to doubt him, so he knows when to push.
 - **The scammer line** is a "picture this." No scammer has been reported using it yet.
 
 ## Edit plan (as cut)
@@ -53,8 +54,8 @@ Every blue dot screen with the Rossen logo is a **placeholder for Jeff**.
 | 0:25.87 | SPLIT | Camera cover 2.5s | He taped paper over his camera. It STILL figured out what he was watching. From the GLOW. | hard cut (new example) |
 | 0:32.47 | JEFF | Jeff | But this next one's scarier. It reads YOU. | 0.2s dissolve |
 | 0:35.67 | CLIP | Lie detector 4.4s | *(NAT sound)* | cut |
-| 0:43.47 | CLIP | Lie detector 12.2s | Did you catch that? A developer built a LIE DETECTOR with it. | 0.2s dissolve |
-| 0:48.10 | SPLIT | Lie detector 21.5s | Now picture a SCAMMER using that on you, on a video call. | 0.2s dissolve |
+| 0:43.47 | CLIP | Lie detector 12.2s | Did you catch that? It's reading his face and voice for STRESS. | 0.2s dissolve |
+| 0:48.10 | SPLIT | Lie detector 21.5s | Now picture a SCAMMER reading YOU like that on a video call. | 0.2s dissolve |
 | 0:52.73 | JEFF | Jeff | If a caller pushes the second you hesitate? HANG UP. | cut |
 | 0:56.40 | JEFF | Jeff | Send this to someone who FaceTimes every day. |  |
 
