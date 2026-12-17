@@ -5,7 +5,7 @@
   "clip": "pw",
   "src_in": 1.6,
   "start": 0.0,
-  "dur": 4.88,
+  "dur": 4.333333333333333,
   "text": "Do NOT unlock your phone on camera until you see this."
  },
  {
@@ -13,44 +13,35 @@
   "layout": "SPLIT",
   "clip": "pw",
   "src_in": 10.6,
-  "start": 4.88,
-  "dur": 3.45,
-  "text": "This AI guessed passcodes... without SEEING the screen."
+  "start": 4.33,
+  "dur": 2.6666666666666665,
+  "text": "It guessed passcodes... without SEEING the screen."
  },
  {
   "id": 3,
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 8.33,
-  "dur": 4.95,
-  "text": "It's OpenAI's new Astra. It watches AND listens. Number three scared me."
+  "start": 7.0,
+  "dur": 3.3333333333333335,
+  "text": "This is ChatGPT's new model. It watches AND listens."
  },
  {
   "id": 4,
   "layout": "CLIP",
   "clip": "pw",
   "src_in": 22.6,
-  "start": 13.28,
-  "dur": 5.03,
-  "text": "Number one. Testers hid the phone screen. Watch this."
- },
- {
-  "id": 5,
-  "layout": "CLIP",
-  "clip": "pw",
-  "src_in": 27.5,
-  "start": 18.31,
-  "dur": 4.6,
-  "text": "It cracked 4 out of 5. 4 OUT OF 5."
+  "start": 10.33,
+  "dur": 3.2666666666666666,
+  "text": "Testers hid the screen. Watch this."
  },
  {
   "id": 6,
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 22.91,
-  "dur": 2.33,
+  "start": 13.6,
+  "dur": 2.2666666666666666,
   "text": "In public? Use FACE ID."
  },
  {
@@ -58,71 +49,71 @@
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 25.24,
-  "dur": 3.45,
-  "text": "Number two. You cover your WEBCAM? Watch this."
+  "start": 15.87,
+  "dur": 3.3333333333333335,
+  "text": "Think covering your WEBCAM keeps you safe? Watch this."
  },
  {
   "id": 8,
   "layout": "SPLIT",
   "clip": "cam",
   "src_in": 2.5,
-  "start": 28.69,
-  "dur": 8.0,
-  "text": "He taped paper over his camera. It STILL figured out what was on his screen. From the GLOW."
+  "start": 19.2,
+  "dur": 6.8,
+  "text": "He taped paper over his camera. It STILL figured out what he was watching. From the GLOW."
  },
  {
   "id": 9,
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 36.69,
-  "dur": 2.53,
-  "text": "Number three. This one's CREEPY."
+  "start": 26.0,
+  "dur": 3.2,
+  "text": "But this next one's scarier. It reads YOU."
  },
  {
   "id": 10,
   "layout": "CLIP",
   "clip": "lie",
   "src_in": 4.4,
-  "start": 39.22,
-  "dur": 3.8,
+  "start": 29.2,
+  "dur": 7.8,
   "text": ""
  },
  {
   "id": 11,
   "layout": "CLIP",
   "clip": "lie",
-  "src_in": 10.0,
-  "start": 43.02,
-  "dur": 7.23,
-  "text": "A developer turned it into a LIE DETECTOR. It flags every pause. Every change in your voice."
+  "src_in": 12.2,
+  "start": 37.0,
+  "dur": 6.966666666666667,
+  "text": "Did you catch that? A developer built a LIE DETECTOR with it. Every pause. Every change in your voice."
  },
  {
   "id": 12,
   "layout": "SPLIT",
   "clip": "lie",
-  "src_in": 23.0,
-  "start": 50.25,
-  "dur": 4.5,
-  "text": "Now picture a SCAMMER using that on a video call."
+  "src_in": 21.5,
+  "start": 43.97,
+  "dur": 6.333333333333333,
+  "text": "Now picture a SCAMMER using that on a video call, watching for the second you doubt them."
  },
  {
   "id": 13,
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 54.75,
-  "dur": 6.08,
-  "text": "Never type a password on camera. And if someone pushes when you hesitate? HANG UP."
+  "start": 50.3,
+  "dur": 6.0,
+  "text": "So never type a password on camera. And if a caller pushes when you hesitate? HANG UP."
  },
  {
   "id": 14,
   "layout": "JEFF",
   "clip": null,
   "src_in": null,
-  "start": 60.83,
-  "dur": 3.65,
+  "start": 56.3,
+  "dur": 3.7,
   "text": "Send this to someone who FaceTimes every day."
  }
 ]

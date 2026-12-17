@@ -14,8 +14,8 @@ CLIPS = os.path.join(HERE, "..", "clips")
 OUT = os.path.join(HERE, "out")
 TMP = os.path.join(OUT, "segments")
 W, H, FPS = 1080, 1920, 30
-WPS = 160 / 60.0          # slower than live (190): social viewers read captions too
-PAD = 0.45                # breath after each line
+WPS = 180 / 60.0          # producer call 12/17: 180 wpm
+PAD = 0.35                # breath after each line
 FONT_BLACK = "/usr/share/fonts/opentype/inter/Inter-Black.otf"
 FONT_BOLD = "/usr/share/fonts/opentype/inter/Inter-Bold.otf"
 BLUE = (30, 87, 197)
@@ -28,35 +28,37 @@ SEGMENTS = [
     dict(id=1, layout="SPLIT", clip="pw", src_in=1.6, src_max=5.2, hold=0.3,
          text="Do NOT unlock your phone on camera until you see this."),
     dict(id=2, layout="SPLIT", clip="pw", src_in=10.6,
-         text="This AI guessed passcodes... without SEEING the screen."),
+         text="It guessed passcodes... without SEEING the screen."),
     dict(id=3, layout="JEFF",
-         text="It's OpenAI's new Astra. It watches AND listens. Number three scared me."),
-    dict(id=4, layout="CLIP", clip="pw", src_in=22.6, src_max=27.4, hold=1.2,
-         text="Number one. Testers hid the phone screen. Watch this."),
-    dict(id=5, layout="CLIP", clip="pw", src_in=27.5, hold=0.4,
-         text="It cracked 4 out of 5. 4 OUT OF 5."),
-    dict(id=6, layout="JEFF",
+         text="This is ChatGPT's new model. It watches AND listens."),
+    dict(id=4, layout="CLIP", clip="pw", src_in=22.6, src_max=27.4, hold=0.9,
+         text="Testers hid the screen. Watch this."),
+    dict(id=6, layout="JEFF", hold=0.25,
          text="In public? Use FACE ID."),
     dict(id=7, layout="JEFF",
-         text="Number two. You cover your WEBCAM? Watch this."),
+         text="Think covering your WEBCAM keeps you safe? Watch this."),
     dict(id=8, layout="SPLIT", clip="cam", src_in=2.5, hold=0.8,
-         text="He taped paper over his camera. It STILL figured out what was on his screen. From the GLOW."),
+         text="He taped paper over his camera. It STILL figured out what he was watching. From the GLOW."),
     dict(id=9, layout="JEFF", hold=0.2,
-         text="Number three. This one's CREEPY."),
-    dict(id=10, layout="CLIP", clip="lie", src_in=4.4, nat=3.8,
+         text="But this next one's scarier. It reads YOU."),
+    dict(id=10, layout="CLIP", clip="lie", src_in=4.4, nat=7.8,
          nat_captions=[(0.0, 1.35, "KENNEDY", "YOU MAKE A LOT OF MONEY, DO YOU?"),
                        (1.4, 2.4, "ALTMAN", "I MAKE— NO."),
-                       (2.4, 3.8, "ALTMAN", "I PAID ENOUGH FOR HEALTH INSURANCE.")],
+                       (2.4, 3.8, "ALTMAN", "I PAID ENOUGH FOR HEALTH INSURANCE."),
+                       (3.8, 5.3, "ALTMAN", "I HAVE NO EQUITY IN OPENAI."),
+                       (5.7, 7.8, "SLOW-MO REPLAY", "I MAKE…  NO.")],
          text=""),
-    dict(id=11, layout="CLIP", clip="lie", src_in=10.0, hold=0.4,
-         text="A developer turned it into a LIE DETECTOR. It flags every pause. Every change in your voice."),
-    dict(id=12, layout="SPLIT", clip="lie", src_in=23.0, hold=0.3,
-         text="Now picture a SCAMMER using that on a video call."),
+    dict(id=11, layout="CLIP", clip="lie", src_in=12.2, hold=0.3,
+         text="Did you catch that? A developer built a LIE DETECTOR with it. Every pause. Every change in your voice."),
+    dict(id=12, layout="SPLIT", clip="lie", src_in=21.5, hold=0.3,
+         text="Now picture a SCAMMER using that on a video call, watching for the second you doubt them."),
     dict(id=13, layout="JEFF",
-         text="Never type a password on camera. And if someone pushes when you hesitate? HANG UP."),
+         text="So never type a password on camera. And if a caller pushes when you hesitate? HANG UP."),
     dict(id=14, layout="JEFF", hold=0.2,
          text="Send this to someone who FaceTimes every day."),
 ]
+
+TARGET = 60.0   # exact running time; the last segment's hold absorbs the difference
 
 
 CLIPFILES = {"pw": "password_designarena.mp4", "cam": "camera_cover.mp4",
@@ -76,9 +78,26 @@ def words(t):
 
 
 def duration(seg):
+    if "_dur" in seg:
+        return seg["_dur"]
     if seg.get("nat"):
         return seg["nat"]
-    return round(words(seg["text"]) / WPS + PAD + seg.get("hold", 0), 2)
+    return words(seg["text"]) / WPS + PAD + seg.get("hold", 0)
+
+
+def fix_durations():
+    """Frame-align every segment and make the total exactly TARGET seconds."""
+    frames = [round(duration(s) * FPS) for s in SEGMENTS]
+    short = round(TARGET * FPS) - sum(frames)
+    last = SEGMENTS[-1]
+    speech = round((words(last["text"]) / WPS + PAD) * FPS)
+    if frames[-1] + short < speech:
+        raise SystemExit(f"script runs {sum(frames)/FPS:.2f}s: cut words to fit {TARGET}s")
+    frames[-1] += short
+    SEGMENTS[-1]["hold"] = SEGMENTS[-1].get("hold", 0) + short / FPS
+    for s, f in zip(SEGMENTS, frames):
+        s["_dur"] = f / FPS
+    print(f"last segment hold adjusted by {short/FPS:+.2f}s")
 
 
 # ---------------------------------------------------------- placeholders
@@ -119,10 +138,6 @@ def clip_chain(seg, boxw, boxh, pre):
     """Filter chain turning input 0 into a boxw x boxh panel labelled [panel]."""
     c = seg["clip"]
     base = f"[0:v]{pre}fps={FPS},setpts=PTS-STARTPTS"
-    if c == "cam":
-        # Blur the 'Original' panel: it shows a copyrighted music video.
-        base += (",split[cm][cb];[cb]crop=912:570:880:0,boxblur=40:5[bl];"
-                 "[cm][bl]overlay=880:0")
     if c == "lie" and seg["layout"] == "CLIP":
         # Full screen: stack the program panel over the face cam + voice meter.
         return (base + ",split[la][lb];"
@@ -146,7 +161,8 @@ def credit(seg, y):
 
 
 def render(seg, i):
-    dur = duration(seg)
+    base = duration(seg)
+    dur = base + seg.get("_extra", 0)
     out = os.path.join(TMP, f"seg{i:02d}.mp4")
     silent = ["-f", "lavfi", "-t", str(dur), "-i", "anullsrc=r=48000:cl=stereo"]
     vopts = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -173,7 +189,7 @@ def render(seg, i):
         maps = ["-map", "[v]"]
         if seg.get("nat"):
             fc += (f";[0:a]atrim=0:{dur},asetpts=PTS-STARTPTS,afade=t=in:d=0.08,"
-                   f"afade=t=out:st={dur-0.15}:d=0.15,loudnorm=I=-16:TP=-1.5[a]")
+                   f"afade=t=out:st={base-0.15}:d=0.15,loudnorm=I=-16:TP=-1.5[a]")
             maps += ["-map", "[a]"]
             run(["ffmpeg", "-y", *inp, "-filter_complex", fc, *maps, *vopts, out])
         else:
@@ -264,28 +280,65 @@ def captions(timeline):
     return "\n".join(ass) + "\n", "\n".join(srt)
 
 
+# Example boundaries: a hard cut to Jeff (his setup line opens the next example).
+BOUNDARIES = {(6, 7), (8, 9)}
+DISSOLVE = 0.2
+
+
+def transition(a, b):
+    """(kind, seconds) for the cut from segment a to segment b."""
+    if (a["id"], b["id"]) in BOUNDARIES or (a["layout"] == "JEFF" and b["layout"] == "JEFF"):
+        return "cut", 0.0
+    return "dissolve", DISSOLVE
+
+
+def assemble(timeline, out):
+    n = len(timeline)
+    ins, fc = [], []
+    for i in range(1, n + 1):
+        ins += ["-i", os.path.join(TMP, f"seg{i:02d}.mp4")]
+    for i in range(n):
+        fc.append(f"[{i}:v]fps={FPS},settb=1/15360,setpts=PTS-STARTPTS[v{i}]")
+    prev = "[v0]"
+    for k in range(1, n):
+        seg_a, start_b = timeline[k - 1][0], timeline[k][1]
+        kind, dur = transition(seg_a, timeline[k][0])
+        tag = f"[x{k}]"
+        if kind == "cut":
+            fc.append(f"{prev}[v{k}]concat=n=2:v=1:a=0,settb=1/15360{tag}")
+        else:
+            fc.append(f"{prev}[v{k}]xfade=transition=fade:duration={dur:.4f}:offset={start_b:.4f}{tag}")
+        prev = tag
+    fc.append(f"{prev}format=yuv420p[v]")
+    for i, (seg, _, d) in enumerate(timeline):
+        fc.append(f"[{i}:a]atrim=0:{d:.4f},asetpts=PTS-STARTPTS[a{i}]")
+    fc.append("".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1[a]")
+    run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+         "-c:a", "aac", "-b:a", "160k", "-t", str(TARGET), out])
+
+
 def main():
     os.makedirs(TMP, exist_ok=True)
     placeholder(W, H, os.path.join(OUT, "jeff_full.png"), 640, "JEFF ON CAMERA (SELFIE)")
     placeholder(W, H // 2, os.path.join(OUT, "jeff_half.png"), 430, "JEFF ON CAMERA")
+    fix_durations()
+    for a, b in zip(SEGMENTS, SEGMENTS[1:]):
+        a["_extra"] = transition(a, b)[1]
     timeline, t = [], 0.0
     for i, seg in enumerate(SEGMENTS, 1):
-        d = render(seg, i)
+        render(seg, i)
+        d = duration(seg)
         timeline.append((seg, t, d)); t += d
         print(f"seg {seg['id']:2d} {seg['layout']:5s} {d:5.2f}s  ends {t:5.2f}")
-    with open(os.path.join(TMP, "list.txt"), "w") as f:
-        for i in range(1, len(SEGMENTS) + 1):
-            f.write(f"file 'seg{i:02d}.mp4'\n")
     clean = os.path.join(OUT, "astra_rough_cut_CLEAN.mp4")
-    run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(TMP, "list.txt"),
-         "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-         "-c:a", "aac", "-b:a", "160k", clean])
+    assemble(timeline, clean)
     ass, srt = captions(timeline)
     open(os.path.join(OUT, "captions.ass"), "w").write(ass)
     open(os.path.join(OUT, "captions.srt"), "w").write(srt)
     run(["ffmpeg", "-y", "-i", clean, "-vf", f"ass={os.path.join(OUT, 'captions.ass')}",
          "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-         "-c:a", "copy", os.path.join(OUT, "astra_rough_cut_CAPTIONED.mp4")])
+         "-c:a", "copy", "-t", str(TARGET), os.path.join(OUT, "astra_rough_cut_CAPTIONED.mp4")])
     json.dump([dict(id=s["id"], layout=s["layout"], clip=s.get("clip"), src_in=s.get("src_in"),
                     start=round(a, 2), dur=d, text=s["text"]) for s, a, d in timeline],
               open(os.path.join(OUT, "timeline.json"), "w"), indent=1)

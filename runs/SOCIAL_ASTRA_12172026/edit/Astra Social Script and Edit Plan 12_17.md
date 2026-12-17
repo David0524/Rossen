@@ -1,98 +1,68 @@
 # Astra social video: script and edit plan
 
-Vertical 9:16 · about 64 seconds · Jeff holding the phone, selfie style · rough cut v1, 12/17/2026
+Vertical 9:16 · **exactly 60.00 seconds** · Jeff holding the phone, selfie style · rough cut v2, 12/17/2026
 
 Files in `edit/out/`:
-- `astra_rough_cut_CAPTIONED.mp4`: the edit with TikTok-style captions burned in.
-- `astra_rough_cut_CLEAN.mp4`: the same edit with no captions, for the editor.
-- `captions.srt` / `captions.ass`: caption files to import (CapCut, Premiere) and re-time to Jeff's real take.
+- `astra_rough_cut_CAPTIONED.mp4`: the edit with captions burned in.
+- `astra_rough_cut_CLEAN.mp4`: the same edit with no captions.
+- `captions.srt` / `captions.ass`: caption files to import and re-time to Jeff's take.
 
-Every blue dot screen with the Rossen logo is a **placeholder for Jeff**. "JEFF ON CAMERA (SELFIE)" means the full frame is Jeff. "JEFF ON CAMERA" in the bottom half means a split screen, with the clip on top.
+Every blue dot screen with the Rossen logo is a **placeholder for Jeff**.
 
----
+## Producer calls (12/17)
+- **Pace:** Jeff reads at about 180 words a minute.
+- **Length:** the cut runs exactly 60 seconds.
+- **4/5 card:** cut.
+- **Rick Astley panel:** shown, not blurred.
+- **No counting or teasers:** no "number three" lines.
+- **"ChatGPT's new model,"** not "OpenAI's new Astra."
+- **Altman audio:** plays longer, through the slow-motion replay.
+- **Transitions:** smooth, with each example clearly set off by a bridge line. No whoosh, no wipe, no topic tags.
 
-## Framing: three new tricks, not a story
+## How the three examples connect
+Each example opens on a **hard cut to full-frame Jeff** with a bridge line that names what's coming. A short held beat closes the example before it. Inside each example, the moves between clips and Jeff are quick 0.2-second dissolves.
+1. **Passcodes:** opens cold on the command hook.
+2. **Covered webcam:** "Think covering your WEBCAM keeps you safe? Watch this." (Jeff's habit of heading off an objection.)
+3. **Lie detector:** "But this next one's scarier. It reads YOU." (His escalation move, and it tells viewers what they're about to watch before the real sound plays.) The post-clip button: "Did you catch that?"
 
-I'd frame it as **a numbered list of new tricks, opened with Jeff's command hook**. Why:
-- **No real victim yet.** Nobody has reported a scammer using Astra. A story would need an invented one, and that's the claim viewers would call out in the comments.
-- **Numbers keep people watching.** "Number three scared me" opens a loop that only closes in the last 20 seconds. Jeff numbers things on every show ("Number one. Number two.").
-- **The command hook is Jeff's signature open** ("Do not ___ until you see this"), and it gives a scrolling thumb an order.
-- **The scam lands as one payoff at the end.** The lie detector turns the tech demo into a scam warning: "Now picture a scammer using that on a video call."
-
-## How it's built to hold viewers
-
-| Second | What it does |
-|---|---|
-| 0:00 | **Movement and proof in frame one.** The hand-tracking clip is already playing under the command hook, so there's no talking-head warm-up. |
-| 0:00–0:08 | **A curiosity gap.** "Guessed passcodes without seeing the screen" raises a "how?" that the clip answers. |
-| 0:11 | **An open loop.** "Number three scared me" gives a reason to stay to the end. |
-| 0:18 | **The killer number, said twice.** "4 out of 5. 4 out of 5." That's Jeff's habit of repeating the big number. |
-| 0:25 | **Heading off the objection.** "You cover your webcam?" Viewers think they're already safe, and the clip shows they aren't. |
-| 0:39 | **A pattern break.** The only real sound in the video: Kennedy and Altman, "I make— no." A change in audio pulls people back. |
-| 0:50 | **The scam payoff.** The demo becomes the threat. |
-| 1:01 | **A reason to share.** "Send this to someone who FaceTimes every day." Shares tell the algorithm the video is worth spreading, and 55+ viewers forward warnings to family. |
-
-**Pacing:** the voiceover is timed at **about 160 words a minute**, slower than Jeff's live pace of about 190, with a breath after every line. Clips get extra time with no talking where the picture needs to land: the passcode reveal, the 4/5 card and the screen-glow comparison. The video runs about 64 seconds instead of 60 to make room for that. If it has to be 60, cut line 7's "Watch this." and line 14, and move the share request into the caption.
-
----
-
-## The script (what Jeff says)
-
-Words in CAPS are hit harder and turn yellow in the captions.
+## The script
 
 1. Do NOT unlock your phone on camera until you see this.
-2. This AI guessed passcodes... without SEEING the screen.
-3. It's OpenAI's new Astra. It watches AND listens. Number three scared me.
-4. Number one. Testers hid the phone screen. Watch this.
-5. It cracked 4 out of 5. 4 OUT OF 5.
-6. In public? Use FACE ID.
-7. Number two. You cover your WEBCAM? Watch this.
-8. He taped paper over his camera. It STILL figured out what was on his screen. From the GLOW.
-9. Number three. This one's CREEPY.
-10. *(NAT SOUND: Senate hearing. KENNEDY: "You make a lot of money, do you?" ALTMAN: "I make— no. I paid enough for health insurance.")*
-11. A developer turned it into a LIE DETECTOR. It flags every pause. Every change in your voice.
-12. Now picture a SCAMMER using that on a video call.
-13. Never type a password on camera. And if someone pushes when you hesitate? HANG UP.
-14. Send this to someone who FaceTimes every day.
+2. It guessed passcodes... without SEEING the screen.
+3. This is ChatGPT's new model. It watches AND listens.
+4. Testers hid the screen. Watch this.
+5. In public? Use FACE ID.
+6. Think covering your WEBCAM keeps you safe? Watch this.
+7. He taped paper over his camera. It STILL figured out what he was watching. From the GLOW.
+8. But this next one's scarier. It reads YOU.
+9. *(NAT SOUND, Senate hearing: KENNEDY "You make a lot of money, do you?" ALTMAN "I make— no. I paid enough for health insurance. I have no equity in OpenAI." Then the tool's slow-motion replay of "I make… no" with its SELF-CORRECTION flag.)*
+10. Did you catch that? A developer built a LIE DETECTOR with it. Every pause. Every change in your voice.
+11. Now picture a SCAMMER using that on a video call, watching for the second you doubt them.
+12. So never type a password on camera. And if a caller pushes when you hesitate? HANG UP.
+13. Send this to someone who FaceTimes every day.
 
 **Notes for Jeff:**
-- **Line 2:** "Guessed" is right. It got the code within 10 tries, not on the first try every time: 1 of 5 on the first guess, the others on guesses 3, 4 and 8, and one miss.
-- **Line 5:** One tester's small test, 5 videos (DesignArena). Don't call it "proven."
-- **Line 8:** One person's post, not repeated by anyone else yet. "He taped paper" keeps it about that one guy.
-- **Lines 10–11:** The tool flagged Altman **correcting himself**. Don't say it caught him lying. Nobody has shown it can detect lies.
-- **Line 12:** This is a "picture this." No scammer has been reported using it yet.
-
----
+- **Altman:** The tool flagged him **correcting himself**. Don't say it caught him lying. Nobody has shown it can detect lies, and calling a real person a liar is a legal risk.
+- **The passcode test** is one tester's small test (5 videos, DesignArena).
+- **The webcam test** is one person's post, not repeated by anyone else.
+- **The scammer line** is a "picture this." No scammer has been reported using it yet.
 
 ## Edit plan (as cut)
 
-Layouts: **JEFF** = full-frame Jeff · **CLIP** = full-frame clip · **SPLIT** = clip on top, Jeff on the bottom (yellow line at the seam).
-
-| # | Time | Layout | Picture (source clip, in point) | Jeff says |
+| Time | Layout | Picture (source, in point) | Jeff says | Into next |
 |---|---|---|---|---|
-| 1 | 0:00.0 | SPLIT | Passcode test 0:01.6: hand tracking → "8419 found on guess 1" | Do NOT unlock your phone on camera until you see this. |
-| 2 | 0:04.9 | SPLIT | Passcode test 0:10.6: video 3, taps tracked | This AI guessed passcodes... without SEEING the screen. |
-| 3 | 0:08.3 | JEFF | n/a | It's OpenAI's new Astra. It watches AND listens. Number three scared me. |
-| 4 | 0:13.3 | CLIP | Passcode test 0:22.6: video 5 tracking → "1002 found on guess 4" (hold) | Number one. Testers hid the phone screen. Watch this. |
-| 5 | 0:18.3 | CLIP | Passcode test 0:27.5: "4/5" summary card (hold) | It cracked 4 out of 5. 4 OUT OF 5. |
-| 6 | 0:22.9 | JEFF | n/a | In public? Use FACE ID. |
-| 7 | 0:25.2 | JEFF | n/a | Number two. You cover your WEBCAM? Watch this. |
-| 8 | 0:28.7 | SPLIT | Camera cover 0:02.5: paper-covered webcam vs. reconstruction. **The "Original" panel is blurred** because it plays a copyrighted music video | He taped paper over his camera… From the GLOW. |
-| 9 | 0:36.7 | JEFF | n/a | Number three. This one's CREEPY. |
-| 10 | 0:39.2 | CLIP | Lie detector 0:04.4–0:08.2, **with real sound**: program panel stacked over face cam and voice meter | *(NAT SOUND: Kennedy / Altman)* |
-| 11 | 0:43.0 | CLIP | Lie detector 0:10.0: slow-motion replay, "SELF-CORRECTION" and "BROWS UP" flags | A developer turned it into a LIE DETECTOR… |
-| 12 | 0:50.3 | SPLIT | Lie detector 0:23.0: "RESTART" flag, stress meter climbing | Now picture a SCAMMER using that on a video call. |
-| 13 | 0:54.8 | JEFF | n/a | Never type a password on camera… HANG UP. |
-| 14 | 1:00.8 | JEFF | n/a | Send this to someone who FaceTimes every day. |
+| 0:00.00 | SPLIT | Passcode test 1.6s | Do NOT unlock your phone on camera until you see this. | 0.2s dissolve |
+| 0:04.33 | SPLIT | Passcode test 10.6s | It guessed passcodes... without SEEING the screen. | 0.2s dissolve |
+| 0:07.00 | JEFF | Jeff | This is ChatGPT's new model. It watches AND listens. | 0.2s dissolve |
+| 0:10.33 | CLIP | Passcode test 22.6s | Testers hid the screen. Watch this. | 0.2s dissolve |
+| 0:13.60 | JEFF | Jeff | In public? Use FACE ID. | hard cut (new example) |
+| 0:15.87 | JEFF | Jeff | Think covering your WEBCAM keeps you safe? Watch this. | 0.2s dissolve |
+| 0:19.20 | SPLIT | Camera cover 2.5s | He taped paper over his camera. It STILL figured out what he was watching. From the GLOW. | hard cut (new example) |
+| 0:26.00 | JEFF | Jeff | But this next one's scarier. It reads YOU. | 0.2s dissolve |
+| 0:29.20 | CLIP | Lie detector 4.4s | *(NAT sound)* | 0.2s dissolve |
+| 0:37.00 | CLIP | Lie detector 12.2s | Did you catch that? A developer built a LIE DETECTOR with it. Every pause. Every change in your voice. | 0.2s dissolve |
+| 0:43.97 | SPLIT | Lie detector 21.5s | Now picture a SCAMMER using that on a video call, watching for the second you doubt them. | 0.2s dissolve |
+| 0:50.30 | JEFF | Jeff | So never type a password on camera. And if a caller pushes when you hesitate? HANG UP. | cut |
+| 0:56.30 | JEFF | Jeff | Send this to someone who FaceTimes every day. |  |
 
-Each clip carries a creator credit in the corner: @Intelligence_ai / DesignArena, @trackoor, @HoodieFade_.
-
-**For the editor:**
-- **Re-timing:** Shoot Jeff first, then lay his take in and slide the cuts to it. Every cut sits on a sentence end, and the timings assume about 160 words a minute.
-- **Captions:** Import `captions.srt`, or run CapCut auto-captions on his take and match the style: Inter Black, white with a thick black outline, 1–3 words at a time, key words in Rossen yellow, a quick pop-in.
-- **Audio:** Clip audio is muted everywhere except row 10. Put a low music bed under Jeff and drop it out for row 10, so the pattern break lands.
-- **Clearance before posting:**
-  - Permission or a fair-use call on all three creators' clips.
-  - The camera-cover clip's music video panel stays blurred.
-  - The Senate hearing footage is public record.
-- **Rebuild:** `python3 edit/build_edit.py` regenerates the cut. The script lines and in points are at the top of the file.
+**For the editor:** Shoot Jeff, lay in his take, and slide the cuts to it. Clip audio is muted everywhere except the Altman section. For clearance: get permission or a fair-use call on all three creators' clips, and note the camera-cover clip includes Rick Astley's music video unblurred. To rebuild the cut, run `python3 edit/build_edit.py`.
