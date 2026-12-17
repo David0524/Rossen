@@ -320,6 +320,23 @@ LIBASS_SCALE = 0.90   # libass draws an ASS size-92 font ~90% as wide as PIL siz
 MAX_CAP_W = 940       # px; frame is 1080 with 60px margins and a 7px outline
 
 
+NAT_MAX_W = 880   # px; a little narrower than Jeff captions, the clip frame is busier
+NAT_FONT = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Black.otf", 70)
+
+
+def nat_lines(line):
+    """Hearing captions: one line if it fits, else two balanced lines (auto-wrap is off)."""
+    w = lambda ws: NAT_FONT.getlength(" ".join(ws)) * LIBASS_SCALE
+    ws = line.split()
+    if w(ws) <= NAT_MAX_W:
+        return [line]
+    # Prefer breaking after punctuation when both halves fit; else most even split.
+    k = min(range(1, len(ws)), key=lambda k: (max(w(ws[:k]), w(ws[k:])) > NAT_MAX_W,
+                                              not PUNCT.search(ws[k - 1]),
+                                              max(w(ws[:k]), w(ws[k:]))))
+    return [" ".join(ws[:k]), " ".join(ws[k:])]
+
+
 def cap_width(c):
     return CAP_FONT.getlength(" ".join(c).upper()) * LIBASS_SCALE
 
@@ -393,8 +410,10 @@ def captions(timeline):
         if seg.get("nat"):
             for a, b, who, line in seg["nat_captions"]:
                 s, e = start + a, start + b
-                ass.append(f"Dialogue: 1,{ts_ass(s)},{ts_ass(e)},Who,,0,0,0,,{{\\pos(540,{y-95})}}{who}")
-                ass.append(f"Dialogue: 1,{ts_ass(s)},{ts_ass(e)},Nat,,0,0,0,,{{\\pos(540,{y})}}{pop}{line}")
+                ls = nat_lines(line)
+                lift = 42 * (len(ls) - 1)          # two lines grow up and down from y
+                ass.append(f"Dialogue: 1,{ts_ass(s)},{ts_ass(e)},Who,,0,0,0,,{{\\pos(540,{y-95-lift})}}{who}")
+                ass.append(f"Dialogue: 1,{ts_ass(s)},{ts_ass(e)},Nat,,0,0,0,,{{\\pos(540,{y})}}{pop}{'\\N'.join(ls)}")
                 n += 1; srt += [str(n), f"{ts_srt(s)} --> {ts_srt(e)}", f"{who}: {line}", ""]
             continue
         cs = chunks(seg["text"])
